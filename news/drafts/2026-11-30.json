@@ -1,0 +1,208 @@
+{
+  "id": "2026-11-30",
+  "domain": "business",
+  "title": "Big Stores Get Tax Money Back, but Shoppers Do Not",
+  "source": {
+    "url": "https://fortune.com/2026/11/27/tariff-refunds-target-best-buy-kohls-shoppers/",
+    "outlet": "Fortune",
+    "author": "Bilin Lin",
+    "title": "Shoppers helped pay Trump’s tariffs. Now Target, Best Buy, and Kohl’s are booking $387 million in refunds",
+    "date": "2026-11-27",
+    "accessed": "2026-11-30",
+    "note": "Single source. 'Tariffs' (out of level) rendered as 'taxes on goods from overseas'; 'recognized refund benefits' as 'counted refunds as a benefit'; 'certified' as 'approved'; 'Treasury Department' as 'the treasury'. Comparable sales kept as 'comparable sales'. 'Critics complain' summarises Warren's accusation (f17) together with the source's own point in f25.",
+    "figures": [
+      {
+        "id": "f1",
+        "text": "consumers helped pay Trump's tariffs through price increases; refunds show up in profits, not shoppers' accounts",
+        "quote": "Now the refunds are flowing back, and they are showing up in retailers’ profits rather than in shoppers’ bank accounts."
+      },
+      {
+        "id": "f2",
+        "text": "Best Buy and Kohl's better-than-expected results Tuesday; Target beat expectations last week",
+        "quote": "Best Buy and Kohl’s both reported better-than-expected quarterly results on Tuesday, after Target beat expectations last week."
+      },
+      {
+        "id": "f3",
+        "text": "three retailers together recognized $387 million in tariff refund benefits",
+        "quote": "Together, the three retailers recognized $387 million in tariff refund benefits in their latest quarters."
+      },
+      {
+        "id": "f4",
+        "text": "February Supreme Court ruling: IEEPA did not authorize the tariffs; significant portion invalidated",
+        "quote": "the Supreme Court ruled that the International Emergency Economic Powers Act (IEEPA) did not authorize the president to impose tariffs, invalidating a significant portion"
+      },
+      {
+        "id": "f5",
+        "text": "as of Nov. 5, about $128.4 billion in refunds incl. interest certified and sent to Treasury for payment",
+        "quote": "As of Nov. 5, U.S. Customs and Border Protection (CBP) had certified approximately $128.4 billion in tariff refunds, including interest"
+      },
+      {
+        "id": "f5b",
+        "text": "sent them to the Treasury Department for payment",
+        "quote": "and sent them to the Treasury Department for payment"
+      },
+      {
+        "id": "f6",
+        "text": "Kohl's comp sales +1.2%; net income $254M from $8M",
+        "quote": "Kohl’s reported third-quarter comparable sales growth of just 1.2%, yet its net income jumped to $254 million from $8 million a year earlier."
+      },
+      {
+        "id": "f7",
+        "text": "Kohl's one-time items incl. $45M tariff refund benefits",
+        "quote": "Much of that came from one-time items: a $137 million tax benefit, a $61 million gain from the sale of two properties, and $45 million in tariff refund benefits"
+      },
+      {
+        "id": "f8",
+        "text": "Best Buy comp sales +6.1%, strongest in five years; net income $353M from $140M",
+        "quote": "Best Buy reported comparable sales growth of 6.1%, its strongest in five years"
+      },
+      {
+        "id": "f8b",
+        "text": "Best Buy net income more than doubled",
+        "quote": "Net income more than doubled to $353 million from $140 million"
+      },
+      {
+        "id": "f9",
+        "text": "Best Buy $41M refund benefits helped profitability",
+        "quote": "the company recorded $41 million in tariff refund benefits, which helped lift profitability."
+      },
+      {
+        "id": "f10",
+        "text": "May 2025: Best Buy's then-CEO said it had raised prices on some products",
+        "quote": "In May 2025, Best Buy’s then-CEO Corie Barry said the electronics retailer had already raised prices on some products"
+      },
+      {
+        "id": "f11",
+        "text": "Target $301M refunds in Q3; net income $1.2B from $689M",
+        "quote": "including $301 million in the third quarter alone. Its quarterly net income rose to $1.2 billion from $689 million"
+      },
+      {
+        "id": "f12",
+        "text": "refunds boost profits without selling an extra product",
+        "quote": "But the refunds are boosting profits without requiring them to sell a single extra product."
+      },
+      {
+        "id": "f13",
+        "text": "Harvard Business School: consumers up to 43% of tariff costs in first seven months",
+        "quote": "estimated that consumers shouldered up to 43% of the tariff costs in the first seven months after the new tariffs were imposed."
+      },
+      {
+        "id": "f14",
+        "text": "Tax Foundation: average tax increase of $1,000 per household in 2025",
+        "quote": "Trump’s tariffs amounted to an average tax increase of $1,000 per U.S. household in 2025, according to estimates from the Tax Foundation."
+      },
+      {
+        "id": "f15",
+        "text": "Goldman Sachs: tariffs raised the Fed's preferred inflation gauge",
+        "quote": "tariffs had raised core PCE prices, the Federal Reserve’s preferred inflation gauge, by about 0.7% through January."
+      },
+      {
+        "id": "f16",
+        "text": "earlier this month Warren and Democratic senators asked FTC to investigate whether keeping refunds violated federal law",
+        "quote": "Sen. Elizabeth Warren (D-Mass.) and fellow Democratic senators asked the Federal Trade Commission to investigate whether companies that raised prices in response to tariffs and then kept the refunds violated federal law."
+      },
+      {
+        "id": "f17",
+        "text": "Warren's office accused corporations of pocketing refunds after raising prices",
+        "quote": "Warren’s office accused corporations of “pocketing tariff refunds after raising prices on consumers.”"
+      },
+      {
+        "id": "f18",
+        "text": "Walmart: in August, using refunds to lower prices; received nearly all of $2.9 billion owed",
+        "quote": "In August, Walmart said it was using its tariff refunds to lower prices, having received nearly all of the $2.9 billion it was owed."
+      },
+      {
+        "id": "f19",
+        "text": "Target lowered prices on nearly 2,000 products in Q3",
+        "quote": "it had lowered prices on nearly 2,000 home, apparel, and accessories products during the third quarter"
+      },
+      {
+        "id": "f20",
+        "text": "lowering future prices differs from compensating past customers; TV example",
+        "quote": "A shopper who paid more for a television or a piece of furniture last year may have no reason to buy another one this holiday season, even if it is now cheaper."
+      },
+      {
+        "id": "f21",
+        "text": "those who paid customs charges directly on overseas purchases get refunds via FedEx, UPS, DHL; no relief for local store shoppers",
+        "quote": "Some Americans who paid customs charges directly on overseas purchases are receiving refunds through shipping companies including FedEx, UPS, and DHL."
+      },
+      {
+        "id": "f22",
+        "text": "federal refund system offers no relief to shoppers at local stores",
+        "quote": "The federal refund system offers no such relief to shoppers who paid higher prices at their local stores."
+      },
+      {
+        "id": "f23",
+        "text": "tariffs imposed since early 2025",
+        "quote": "than they would have been without the tariffs imposed since early 2025."
+      },
+      {
+        "id": "f24",
+        "text": "Target doing the same as Walmart (lowering prices)",
+        "quote": "Target is doing the same."
+      },
+      {
+        "id": "f25",
+        "text": "lowering future prices differs from compensating past customers",
+        "quote": "But lowering prices for future purchases is different from compensating customers for past ones."
+      }
+    ]
+  },
+  "paragraphs": [
+    "Last year, President Donald Trump imposed a new tax on many goods that the United States buys from overseas. Stores raised their prices to cover the tax, so shoppers paid part of the cost. Now some of that money is coming back. But it is going into the profits of big stores, not into the pockets of shoppers.",
+    "The refunds began with a court ruling in February. The Supreme Court decided that an old emergency law did not give the president the power to impose this tax. As a result, a large part of Trump's tax regime ended. By November 5, the government had approved about 128.4 billion dollars in refunds, including interest. It sent the money to the treasury, the part of the government that makes payments. The treasury then pays the companies.",
+    "Three big American chains have now reported their results. Best Buy and Kohl's reported on Tuesday, and Target reported a week earlier. Together, they counted 387 million dollars in refunds as a benefit in the quarter.",
+    "At Kohl's, a chain of department stores, net income jumped to 254 million dollars from 8 million dollars a year earlier. Refunds of 45 million dollars helped. At Best Buy, which sells electronics, net income more than doubled to 353 million dollars, with 41 million dollars from refunds. Target counted 301 million dollars in refunds in the third quarter alone.",
+    "The refunds are generous for these companies. They raise profits without the sale of a single extra product. But nobody has been so generous to shoppers. Researchers at Harvard estimated that consumers paid up to 43 percent of the cost of the tax regime in the first seven months. According to the Tax Foundation, it cost an average American household 1,000 dollars in 2025. It also added to inflation.",
+    "This has created a controversy. Earlier this month, Senator Elizabeth Warren and other senators asked a government agency to investigate. They want to know whether keeping the refunds is a violation of the law. Warren's office complained that companies were keeping the refunds after they raised prices on consumers. In other words, the senators question whether this is legitimate, not only whether it is a violation. At the center of the controversy is a simple question: shoppers paid, so is it legitimate for stores to keep the money?",
+    "The big stores say their intent is different. Walmart said it was using its refunds to lower prices. Target has the same intent. It lowered prices on nearly 2,000 products in the third quarter. Critics complain that lower prices tomorrow do not pay people back for yesterday.",
+    "Some people do get money back. Shoppers who paid customs charges directly on orders from overseas are receiving refunds through delivery companies such as FedEx, UPS and DHL. But shoppers who paid higher prices in their local stores cannot rely on any such help from the government."
+  ],
+  "names": {
+    "Donald Trump": {
+      "vi": "tổng thống Mỹ"
+    },
+    "Trump": {
+      "vi": "Donald Trump, tổng thống Mỹ"
+    },
+    "United States": {
+      "vi": "nước Mỹ"
+    },
+    "Supreme Court": {
+      "vi": "Tòa án Tối cao Mỹ"
+    },
+    "Best Buy": {
+      "vi": "chuỗi cửa hàng đồ điện tử lớn của Mỹ"
+    },
+    "Kohl's": {
+      "vi": "chuỗi cửa hàng bách hóa của Mỹ"
+    },
+    "Target": {
+      "vi": "chuỗi siêu thị bán lẻ lớn của Mỹ"
+    },
+    "Harvard": {
+      "vi": "Đại học Harvard (trường kinh doanh Harvard), Mỹ"
+    },
+    "Tax Foundation": {
+      "vi": "viện nghiên cứu về thuế ở Mỹ"
+    },
+    "Elizabeth Warren": {
+      "vi": "thượng nghị sĩ Mỹ, đảng Dân chủ"
+    },
+    "Warren": {
+      "vi": "Elizabeth Warren, thượng nghị sĩ Mỹ"
+    },
+    "Walmart": {
+      "vi": "chuỗi siêu thị bán lẻ lớn nhất nước Mỹ"
+    },
+    "FedEx": {
+      "vi": "hãng chuyển phát nhanh của Mỹ"
+    },
+    "UPS": {
+      "vi": "hãng chuyển phát nhanh của Mỹ"
+    },
+    "DHL": {
+      "vi": "hãng chuyển phát nhanh của Đức"
+    }
+  }
+}
