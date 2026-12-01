@@ -1,0 +1,179 @@
+{
+ "id": "2026-12-02",
+ "domain": "travel",
+ "title": "Plane Tickets Cost More, So Americans Embrace the Bus and Train",
+ "source": {
+  "url": "https://fortune.com/2026/12/01/thanksgiving-airfare-prices-holiday-travel/",
+  "outlet": "Fortune",
+  "author": "Tatiana Sataua",
+  "title": "Airlines charged 39% more for Thanksgiving. Greyhound held off on a fare hike—and Amtrak just had its first $4 billion year",
+  "date": "2026-12-01",
+  "accessed": "2026-12-02",
+  "note": "Single source. Left out: Kayak's $469 average fare / 57% rise (reported second-hand via Reuters, measured differently from Hopper's 39%), the FAA ground stop, Amtrak's adjusted operating loss, and the other bus routes (Las Vegas–Los Angeles, Dallas–Houston, Atlanta–Nashville). 'Lead economist' is simplified to 'specialist'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "a Greyhound bus home for Thanksgiving is not everyone's idea of a good time; plane ticket price at a decade high; a few extra hours on the gray bus looks a bit more appealing",
+    "quote": "with the price of a plane ticket reaching a decade high this holiday season, spending a few extra hours on the humble gray bus starts to look a bit more appealing"
+   },
+   {
+    "id": "f2",
+    "text": "domestic round-trip Thanksgiving airfares up 39% from a year earlier; airlines scheduled 2.2% more flights; data from Hopper, a travel booking platform, shared with Fortune",
+    "quote": "Domestic roundtrip airfares for Thanksgiving jumped 39% from a year earlier, despite airlines scheduling 2.2% more flights for the holiday travel period"
+   },
+   {
+    "id": "f3",
+    "text": "Hayley Berg, lead economist at Hopper: months of high jet fuel costs tied to the conflict in Iran pushed Thanksgiving and Christmas airfares to 10-year highs",
+    "quote": "“Months of elevated jet fuel costs tied to the conflict in Iran have helped push Thanksgiving and Christmas airfares to 10-year highs,” Hayley Berg, lead economist at Hopper"
+   },
+   {
+    "id": "f4",
+    "text": "travelers are booking weeks earlier than in previous years",
+    "quote": "“Travelers are responding by booking weeks earlier than in previous years.”"
+   },
+   {
+    "id": "f5",
+    "text": "despite the sticker shock Americans keep traveling; Nov. 22–29 TSA screened 0.5% fewer passengers than the comparable period last year, roughly 100,000 people",
+    "quote": "Between Nov. 22 and Nov. 29, the Transportation Security Administration screened just 0.5% fewer passengers than during the comparable period last year—a difference of roughly 100,000 people"
+   },
+   {
+    "id": "f6",
+    "text": "Thanksgiving demand across Greyhound and FlixBus's network passed the previous two years and the company's own expectations, according to its CEO",
+    "quote": "Thanksgiving demand across Greyhound and FlixBus’s network surpassed both the previous two years and the company’s own expectations, according to its CEO"
+   },
+   {
+    "id": "f7",
+    "text": "Kai Boysan, CEO of Flix North America, parent of Greyhound and FlixBus: rising gas prices, higher air and rail fares and airline disruptions likely encouraged more people, including first-time riders, to consider bus travel",
+    "quote": "rising gas prices, higher air and rail fares, and continued disruptions across the aviation sector have likely encouraged even more people, including first-time riders, to consider bus travel"
+   },
+   {
+    "id": "f8",
+    "text": "largest year-over-year increases on routes connecting New York with Boston, Washington, D.C., and Philadelphia",
+    "quote": "Routes connecting New York with Boston, Washington, D.C., and Philadelphia saw some of the largest year-over-year increases, Boysan said"
+   },
+   {
+    "id": "f9",
+    "text": "the company could not yet share final Thanksgiving ridership figures",
+    "quote": "The company was not yet able to share final Thanksgiving ridership figures."
+   },
+   {
+    "id": "f10",
+    "text": "airlines face high fuel costs; Flix bets on affordability; affordable fares are a core part of its strategy; no broad fare increase in response to inflation",
+    "quote": "“Maintaining affordable fares is a core part of our strategy ... we have not implemented a broad-based fare increase in response to inflation,” Boysan said."
+   },
+   {
+    "id": "f11",
+    "text": "Flix North America's network covers more than 1,800 destinations across the U.S., Canada and Mexico",
+    "quote": "Flix North America, whose network spans more than 1,800 destinations across the U.S., Canada, and Mexico"
+   },
+   {
+    "id": "f12",
+    "text": "no relief in sight for high gas prices and rising airfares; the company expects more passengers to consider bus travel this December",
+    "quote": "with no relief in sight for high gas prices and rising airfares, we expect more passengers to consider bus travel this December"
+   },
+   {
+    "id": "f13",
+    "text": "Amtrak, America's national passenger railroad: 37.1 million passenger trips in fiscal 2026, up 7.4%, third consecutive record year; preliminary results released last week",
+    "quote": "Amtrak recorded 37.1 million passenger trips in its 2026 fiscal year, up 7.4% from the previous year and marking its third consecutive year of record ridership, according to preliminary financial results released last week"
+   },
+   {
+    "id": "f14",
+    "text": "Amtrak's annual operating revenue passed $4 billion for the first time; Northeast Regional is the first Amtrak route to make $1 billion in annual revenue",
+    "quote": "Its annual operating revenue surpassed $4 billion for the first time ... Its Northeast Regional service also became the first Amtrak route to generate $1 billion in annual revenue."
+   },
+   {
+    "id": "f15",
+    "text": "Amtrak board chair Tony Coscia: when you invest in passenger rail, Americans show up",
+    "quote": "“This year proved what we’ve believed for a long time: When you invest in passenger rail, Americans show up,” Amtrak board chair Tony Coscia said"
+   },
+   {
+    "id": "f16",
+    "text": "Amtrak did not respond to Fortune's request for updated holiday figures",
+    "quote": "did not respond to Fortune‘s request for updated holiday ridership figures"
+   },
+   {
+    "id": "f17",
+    "text": "Christmas airfares are climbing to a 10-year high; bus and rail operators have an opportunity to win over travelers who might not have considered either option",
+    "quote": "As Christmas airfares climb to a 10-year high, America’s bus and rail operators have an opportunity to win over travelers who might not have considered either option"
+   }
+  ]
+ },
+ "paragraphs": [
+  "A long bus ride home for Thanksgiving may not sound pleasant. Few people would call the old gray bus a pleasant way to travel. But this holiday season, the price of a plane ticket reached its highest level in ten years. For many Americans, a few extra hours on a bus started to look a bit better.",
+  "Tickets for flights inside the United States cost 39% more this Thanksgiving than a year earlier. The airlines had even planned 2.2% more flights for the holiday. These numbers come from Hopper, a travel booking company, which shared its data with Fortune.",
+  "Why are prices so high? Hayley Berg, a specialist at Hopper, pointed to jet fuel. Fuel has been expensive for months because of the conflict in Iran. According to the specialist, this helped push Thanksgiving and Christmas ticket prices to ten-year highs. High prices also motivate people to plan early. Travelers are in a hurry. They hurry to book weeks earlier than in past years.",
+  "The prices alarm travelers. Nevertheless, despite the alarm, Americans keep flying. Between November 22 and November 29, the number of passengers at airport security was only a bit lower than in the similar period last year. It fell by just 0.5%, or about 100,000 people.",
+  "Some Americans, however, embraced the bus. Greyhound and FlixBus belong to one company, Flix North America. Its chief, Kai Boysan, said Thanksgiving demand was higher than in the past two years and higher than the company expected. He said rising gas prices and higher air and rail prices likely motivated more people to consider the bus. Some of them were first-time riders. The biggest increases were on routes between New York and Boston, Washington, and Philadelphia.",
+  "Airlines are fighting high fuel costs, but their cheaper rival has a different plan. Boysan said affordable prices are a core part of the company's strategy. It has not made a broad price increase in response to inflation. Its buses reach more than 1,800 destinations across the United States, Canada, and Mexico. Boysan sees no relief from high gas prices and rising plane ticket prices. So he expects more passengers to skip other options and consider the bus this December.",
+  "Americans embrace the train, too. Amtrak is the national passenger railroad. According to preliminary results released last week, it recorded 37.1 million passenger trips in its 2026 fiscal year. That was 7.4% more than the year before and the third consecutive record year. Its yearly revenue passed 4 billion dollars for the first time, the preliminary numbers show. One route, the Northeast Regional, became the first to bring in 1 billion dollars in a year. Amtrak did not answer when Fortune asked for holiday numbers.",
+  "\"When you invest in passenger rail, Americans show up,\" said Tony Coscia, the head of Amtrak's board. Christmas plane tickets are also climbing to a ten-year high. That gives bus and train companies a chance to win over travelers who once would skip them."
+ ],
+ "names": {
+  "Thanksgiving": {
+   "vi": "Lễ Tạ ơn ở Mỹ (thứ Năm cuối tháng 11), dịp cả nhà về sum họp nên rất đông người đi lại"
+  },
+  "Americans": {
+   "vi": "người Mỹ"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "Hopper": {
+   "vi": "ứng dụng đặt vé máy bay, khách sạn của Mỹ"
+  },
+  "Fortune": {
+   "vi": "tạp chí kinh doanh của Mỹ"
+  },
+  "Hayley Berg": {
+   "vi": "nhà kinh tế trưởng của Hopper"
+  },
+  "Iran": {
+   "vi": "nước Iran, ở Trung Đông"
+  },
+  "Christmas": {
+   "vi": "lễ Giáng sinh"
+  },
+  "Greyhound": {
+   "vi": "hãng xe buýt đường dài lâu đời của Mỹ"
+  },
+  "FlixBus": {
+   "vi": "hãng xe buýt đường dài giá rẻ, gốc Đức"
+  },
+  "Flix North America": {
+   "vi": "công ty mẹ của Greyhound và FlixBus ở Bắc Mỹ"
+  },
+  "Kai Boysan": {
+   "vi": "tổng giám đốc (CEO) của Flix North America"
+  },
+  "Boysan": {
+   "vi": "Kai Boysan, tổng giám đốc Flix North America"
+  },
+  "New York": {
+   "vi": "thành phố New York, Mỹ"
+  },
+  "Boston": {
+   "vi": "thành phố ở đông bắc nước Mỹ"
+  },
+  "Washington": {
+   "vi": "thủ đô Washington, D.C. của Mỹ"
+  },
+  "Philadelphia": {
+   "vi": "thành phố lớn ở đông bắc nước Mỹ"
+  },
+  "Canada": {
+   "vi": "nước Canada"
+  },
+  "Mexico": {
+   "vi": "nước Mexico"
+  },
+  "Amtrak": {
+   "vi": "công ty đường sắt chở khách quốc gia của Mỹ"
+  },
+  "Northeast Regional": {
+   "vi": "tuyến tàu Amtrak chạy dọc vùng đông bắc nước Mỹ (Boston – New York – Washington)"
+  },
+  "Tony Coscia": {
+   "vi": "chủ tịch hội đồng quản trị Amtrak"
+  }
+ }
+}

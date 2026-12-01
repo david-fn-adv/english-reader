@@ -1,0 +1,3490 @@
+{
+ "id": "2026-12-02",
+ "domain": "travel",
+ "title": "Plane Tickets Cost More, So Americans Embrace the Bus and Train",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/01/thanksgiving-airfare-prices-holiday-travel/",
+  "outlet": "Fortune",
+  "author": "Tatiana Sataua",
+  "title": "Airlines charged 39% more for Thanksgiving. Greyhound held off on a fare hike—and Amtrak just had its first $4 billion year",
+  "date": "2026-12-01",
+  "accessed": "2026-12-02",
+  "note": "Single source. Left out: Kayak's $469 average fare / 57% rise (reported second-hand via Reuters, measured differently from Hopper's 39%), the FAA ground stop, Amtrak's adjusted operating loss, and the other bus routes (Las Vegas–Los Angeles, Dallas–Houston, Atlanta–Nashville). 'Lead economist' is simplified to 'specialist'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "a Greyhound bus home for Thanksgiving is not everyone's idea of a good time; plane ticket price at a decade high; a few extra hours on the gray bus looks a bit more appealing",
+    "quote": "with the price of a plane ticket reaching a decade high this holiday season, spending a few extra hours on the humble gray bus starts to look a bit more appealing"
+   },
+   {
+    "id": "f2",
+    "text": "domestic round-trip Thanksgiving airfares up 39% from a year earlier; airlines scheduled 2.2% more flights; data from Hopper, a travel booking platform, shared with Fortune",
+    "quote": "Domestic roundtrip airfares for Thanksgiving jumped 39% from a year earlier, despite airlines scheduling 2.2% more flights for the holiday travel period"
+   },
+   {
+    "id": "f3",
+    "text": "Hayley Berg, lead economist at Hopper: months of high jet fuel costs tied to the conflict in Iran pushed Thanksgiving and Christmas airfares to 10-year highs",
+    "quote": "“Months of elevated jet fuel costs tied to the conflict in Iran have helped push Thanksgiving and Christmas airfares to 10-year highs,” Hayley Berg, lead economist at Hopper"
+   },
+   {
+    "id": "f4",
+    "text": "travelers are booking weeks earlier than in previous years",
+    "quote": "“Travelers are responding by booking weeks earlier than in previous years.”"
+   },
+   {
+    "id": "f5",
+    "text": "despite the sticker shock Americans keep traveling; Nov. 22–29 TSA screened 0.5% fewer passengers than the comparable period last year, roughly 100,000 people",
+    "quote": "Between Nov. 22 and Nov. 29, the Transportation Security Administration screened just 0.5% fewer passengers than during the comparable period last year—a difference of roughly 100,000 people"
+   },
+   {
+    "id": "f6",
+    "text": "Thanksgiving demand across Greyhound and FlixBus's network passed the previous two years and the company's own expectations, according to its CEO",
+    "quote": "Thanksgiving demand across Greyhound and FlixBus’s network surpassed both the previous two years and the company’s own expectations, according to its CEO"
+   },
+   {
+    "id": "f7",
+    "text": "Kai Boysan, CEO of Flix North America, parent of Greyhound and FlixBus: rising gas prices, higher air and rail fares and airline disruptions likely encouraged more people, including first-time riders, to consider bus travel",
+    "quote": "rising gas prices, higher air and rail fares, and continued disruptions across the aviation sector have likely encouraged even more people, including first-time riders, to consider bus travel"
+   },
+   {
+    "id": "f8",
+    "text": "largest year-over-year increases on routes connecting New York with Boston, Washington, D.C., and Philadelphia",
+    "quote": "Routes connecting New York with Boston, Washington, D.C., and Philadelphia saw some of the largest year-over-year increases, Boysan said"
+   },
+   {
+    "id": "f9",
+    "text": "the company could not yet share final Thanksgiving ridership figures",
+    "quote": "The company was not yet able to share final Thanksgiving ridership figures."
+   },
+   {
+    "id": "f10",
+    "text": "airlines face high fuel costs; Flix bets on affordability; affordable fares are a core part of its strategy; no broad fare increase in response to inflation",
+    "quote": "“Maintaining affordable fares is a core part of our strategy ... we have not implemented a broad-based fare increase in response to inflation,” Boysan said."
+   },
+   {
+    "id": "f11",
+    "text": "Flix North America's network covers more than 1,800 destinations across the U.S., Canada and Mexico",
+    "quote": "Flix North America, whose network spans more than 1,800 destinations across the U.S., Canada, and Mexico"
+   },
+   {
+    "id": "f12",
+    "text": "no relief in sight for high gas prices and rising airfares; the company expects more passengers to consider bus travel this December",
+    "quote": "with no relief in sight for high gas prices and rising airfares, we expect more passengers to consider bus travel this December"
+   },
+   {
+    "id": "f13",
+    "text": "Amtrak, America's national passenger railroad: 37.1 million passenger trips in fiscal 2026, up 7.4%, third consecutive record year; preliminary results released last week",
+    "quote": "Amtrak recorded 37.1 million passenger trips in its 2026 fiscal year, up 7.4% from the previous year and marking its third consecutive year of record ridership, according to preliminary financial results released last week"
+   },
+   {
+    "id": "f14",
+    "text": "Amtrak's annual operating revenue passed $4 billion for the first time; Northeast Regional is the first Amtrak route to make $1 billion in annual revenue",
+    "quote": "Its annual operating revenue surpassed $4 billion for the first time ... Its Northeast Regional service also became the first Amtrak route to generate $1 billion in annual revenue."
+   },
+   {
+    "id": "f15",
+    "text": "Amtrak board chair Tony Coscia: when you invest in passenger rail, Americans show up",
+    "quote": "“This year proved what we’ve believed for a long time: When you invest in passenger rail, Americans show up,” Amtrak board chair Tony Coscia said"
+   },
+   {
+    "id": "f16",
+    "text": "Amtrak did not respond to Fortune's request for updated holiday figures",
+    "quote": "did not respond to Fortune‘s request for updated holiday ridership figures"
+   },
+   {
+    "id": "f17",
+    "text": "Christmas airfares are climbing to a 10-year high; bus and rail operators have an opportunity to win over travelers who might not have considered either option",
+    "quote": "As Christmas airfares climb to a 10-year high, America’s bus and rail operators have an opportunity to win over travelers who might not have considered either option"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.908,
+  "effective": 0.953,
+  "tokens": 496,
+  "new_core": 9
+ },
+ "vocab": [
+  "embrace",
+  "pleasant",
+  "a bit",
+  "specialist",
+  "motivate",
+  "hurry",
+  "alarm",
+  "skip",
+  "preliminary",
+  "because of",
+  "according to",
+  "bring in",
+  "show up"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Plane",
+      "l": "plane",
+      "k": "known"
+     },
+     {
+      "w": "Tickets",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "Cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "More",
+      "nsp": 1,
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "Americans",
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": "Embrace",
+      "l": "embrace",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Train",
+      "l": "train",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "long",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "ride",
+      "l": "ride",
+      "k": "known"
+     },
+     {
+      "w": "home",
+      "l": "home",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "Thanksgiving",
+      "n": "Thanksgiving",
+      "k": "name"
+     },
+     {
+      "w": "may",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "sound",
+      "l": "sound",
+      "k": "known"
+     },
+     {
+      "w": "pleasant",
+      "nsp": 1,
+      "l": "pleasant",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Few",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "call",
+      "l": "call",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "old",
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": "gray",
+      "l": "gray",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "pleasant",
+      "l": "pleasant",
+      "k": "core"
+     },
+     {
+      "w": "way",
+      "l": "way",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "nsp": 1,
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "holiday",
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": "season",
+      "nsp": 1,
+      "l": "season",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "plane",
+      "l": "plane",
+      "k": "known"
+     },
+     {
+      "w": "ticket",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "reached",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "highest",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "level",
+      "l": "level",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "ten",
+      "l": "ten",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "For",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "Americans",
+      "nsp": 1,
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "few",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "extra",
+      "l": "extra",
+      "k": "known"
+     },
+     {
+      "w": "hours",
+      "l": "hour",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "started",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "look",
+      "l": "look",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "bit",
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "better",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Tickets",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "inside",
+      "l": "inside",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "States",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "39",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "Thanksgiving",
+      "n": "Thanksgiving",
+      "k": "name"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "planned",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "2.2",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "holiday",
+      "nsp": 1,
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "Hopper",
+      "nsp": 1,
+      "n": "Hopper",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "booking",
+      "l": "booking",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "which",
+      "l": "which",
+      "k": "known"
+     },
+     {
+      "w": "shared",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "data",
+      "l": "data",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "Fortune",
+      "nsp": 1,
+      "n": "Fortune",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Why",
+      "l": "why",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "nsp": 1,
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Hayley",
+      "n": "Hayley Berg",
+      "k": "name"
+     },
+     {
+      "w": "Berg",
+      "nsp": 1,
+      "n": "Hayley Berg",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "specialist",
+      "l": "specialist",
+      "k": "core"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "Hopper",
+      "nsp": 1,
+      "n": "Hopper",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "pointed",
+      "l": "point",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "jet",
+      "l": "jet",
+      "k": "core"
+     },
+     {
+      "w": "fuel",
+      "nsp": 1,
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Fuel",
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "been",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "expensive",
+      "l": "expensive",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "months",
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": "because",
+      "l": "because of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "because of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "conflict",
+      "l": "conflict",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Iran",
+      "nsp": 1,
+      "n": "Iran",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "specialist",
+      "nsp": 1,
+      "l": "specialist",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "helped",
+      "l": "help",
+      "k": "known"
+     },
+     {
+      "w": "push",
+      "l": "push",
+      "k": "known"
+     },
+     {
+      "w": "Thanksgiving",
+      "n": "Thanksgiving",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Christmas",
+      "n": "Christmas",
+      "k": "name"
+     },
+     {
+      "w": "ticket",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "ten-year",
+      "l": "ten-year",
+      "k": "known"
+     },
+     {
+      "w": "highs",
+      "nsp": 1,
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "High",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "motivate",
+      "l": "motivate",
+      "k": "core"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "plan",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "early",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "hurry",
+      "nsp": 1,
+      "l": "hurry",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "hurry",
+      "l": "hurry",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "book",
+      "l": "book",
+      "k": "known"
+     },
+     {
+      "w": "weeks",
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "past",
+      "l": "past",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "alarm",
+      "l": "alarm",
+      "k": "core"
+     },
+     {
+      "w": "travelers",
+      "nsp": 1,
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "despite",
+      "l": "despite",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "alarm",
+      "nsp": 1,
+      "l": "alarm",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Americans",
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": "keep",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "flying",
+      "nsp": 1,
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Between",
+      "l": "between",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "22",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "29",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "number",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "passengers",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "airport",
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": "security",
+      "l": "security",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "bit",
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "lower",
+      "l": "low",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "similar",
+      "l": "similar",
+      "k": "known"
+     },
+     {
+      "w": "period",
+      "l": "period",
+      "k": "known"
+     },
+     {
+      "w": "last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "just",
+      "l": "just",
+      "k": "known"
+     },
+     {
+      "w": "0.5",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "%",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "100,000",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "people",
+      "nsp": 1,
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "Americans",
+      "nsp": 1,
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "embraced",
+      "l": "embrace",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "nsp": 1,
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Greyhound",
+      "n": "Greyhound",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "FlixBus",
+      "n": "FlixBus",
+      "k": "name"
+     },
+     {
+      "w": "belong",
+      "l": "belong",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Flix",
+      "n": "Flix North America",
+      "k": "name"
+     },
+     {
+      "w": "North",
+      "n": "Flix North America",
+      "k": "name"
+     },
+     {
+      "w": "America",
+      "nsp": 1,
+      "n": "Flix North America",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "chief",
+      "nsp": 1,
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Kai",
+      "n": "Kai Boysan",
+      "k": "name"
+     },
+     {
+      "w": "Boysan",
+      "nsp": 1,
+      "n": "Kai Boysan",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Thanksgiving",
+      "n": "Thanksgiving",
+      "k": "name"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "past",
+      "l": "past",
+      "k": "known"
+     },
+     {
+      "w": "two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "expected",
+      "nsp": 1,
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "rising",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "gas",
+      "l": "gas",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "air",
+      "l": "air",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "rail",
+      "l": "rail",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "likely",
+      "l": "likely",
+      "k": "known"
+     },
+     {
+      "w": "motivated",
+      "l": "motivate",
+      "k": "core"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "consider",
+      "l": "consider",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "nsp": 1,
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "first-time",
+      "l": "first-time",
+      "k": "known"
+     },
+     {
+      "w": "riders",
+      "nsp": 1,
+      "l": "rider",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "biggest",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "increases",
+      "l": "increase",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "between",
+      "l": "between",
+      "k": "known"
+     },
+     {
+      "w": "New",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "York",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Boston",
+      "nsp": 1,
+      "n": "Boston",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Washington",
+      "nsp": 1,
+      "n": "Washington",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Philadelphia",
+      "nsp": 1,
+      "n": "Philadelphia",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "fighting",
+      "l": "fight",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "fuel",
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": "costs",
+      "nsp": 1,
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "but",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "cheaper",
+      "l": "cheap",
+      "k": "known"
+     },
+     {
+      "w": "rival",
+      "l": "rival",
+      "k": "core"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "different",
+      "l": "different",
+      "k": "known"
+     },
+     {
+      "w": "plan",
+      "nsp": 1,
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Boysan",
+      "n": "Boysan",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "affordable",
+      "l": "affordable",
+      "k": "core"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "core",
+      "l": "core",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "strategy",
+      "nsp": 1,
+      "l": "strategy",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "broad",
+      "l": "broad",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "increase",
+      "l": "increase",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "response",
+      "l": "response",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "inflation",
+      "nsp": 1,
+      "l": "inflation",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "buses",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "reach",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "1,800",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "destinations",
+      "l": "destination",
+      "k": "core"
+     },
+     {
+      "w": "across",
+      "l": "across",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "States",
+      "nsp": 1,
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Canada",
+      "nsp": 1,
+      "n": "Canada",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Mexico",
+      "nsp": 1,
+      "n": "Mexico",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Boysan",
+      "n": "Boysan",
+      "k": "name"
+     },
+     {
+      "w": "sees",
+      "l": "see",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no",
+      "k": "known"
+     },
+     {
+      "w": "relief",
+      "l": "relief",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "gas",
+      "l": "gas",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "rising",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "plane",
+      "l": "plane",
+      "k": "known"
+     },
+     {
+      "w": "ticket",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "expects",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "passengers",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "skip",
+      "l": "skip",
+      "k": "core"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "options",
+      "l": "option",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "consider",
+      "l": "consider",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "nsp": 1,
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Americans",
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": "embrace",
+      "l": "embrace",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "train",
+      "nsp": 1,
+      "l": "train",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "too",
+      "nsp": 1,
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Amtrak",
+      "n": "Amtrak",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "national",
+      "l": "national",
+      "k": "known"
+     },
+     {
+      "w": "passenger",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "railroad",
+      "nsp": 1,
+      "l": "railroad",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "preliminary",
+      "l": "preliminary",
+      "k": "core"
+     },
+     {
+      "w": "results",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "released",
+      "l": "release",
+      "k": "known"
+     },
+     {
+      "w": "last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "week",
+      "nsp": 1,
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "recorded",
+      "l": "record",
+      "k": "known"
+     },
+     {
+      "w": "37.1",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "passenger",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "trips",
+      "l": "trip",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "2026",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "fiscal",
+      "l": "fiscal",
+      "k": "core"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "7.4",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "third",
+      "l": "third",
+      "k": "known"
+     },
+     {
+      "w": "consecutive",
+      "l": "consecutive",
+      "k": "core"
+     },
+     {
+      "w": "record",
+      "l": "record",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "yearly",
+      "l": "yearly",
+      "k": "known"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "passed",
+      "l": "pass",
+      "k": "known"
+     },
+     {
+      "w": "4",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "preliminary",
+      "l": "preliminary",
+      "k": "core"
+     },
+     {
+      "w": "numbers",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "show",
+      "nsp": 1,
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "One",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "route",
+      "nsp": 1,
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Northeast",
+      "n": "Northeast Regional",
+      "k": "name"
+     },
+     {
+      "w": "Regional",
+      "nsp": 1,
+      "n": "Northeast Regional",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "became",
+      "l": "become",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "bring",
+      "l": "bring in",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "bring in",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "1",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Amtrak",
+      "n": "Amtrak",
+      "k": "name"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "answer",
+      "l": "answer",
+      "k": "known"
+     },
+     {
+      "w": "when",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "Fortune",
+      "n": "Fortune",
+      "k": "name"
+     },
+     {
+      "w": "asked",
+      "l": "ask",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "holiday",
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "nsp": 1,
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "When",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "you",
+      "l": "you",
+      "k": "known"
+     },
+     {
+      "w": "invest",
+      "l": "invest",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "passenger",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "rail",
+      "nsp": 1,
+      "l": "rail",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Americans",
+      "n": "Americans",
+      "k": "name"
+     },
+     {
+      "w": "show",
+      "l": "show up",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "up",
+      "nsp": 1,
+      "l": "show up",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Tony",
+      "n": "Tony Coscia",
+      "k": "name"
+     },
+     {
+      "w": "Coscia",
+      "nsp": 1,
+      "n": "Tony Coscia",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "head",
+      "l": "head",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Amtrak",
+      "nsp": 1,
+      "n": "Amtrak",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "board",
+      "nsp": 1,
+      "l": "board",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Christmas",
+      "n": "Christmas",
+      "k": "name"
+     },
+     {
+      "w": "plane",
+      "l": "plane",
+      "k": "known"
+     },
+     {
+      "w": "tickets",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "climbing",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "ten-year",
+      "l": "ten-year",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "nsp": 1,
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "gives",
+      "l": "give",
+      "k": "known"
+     },
+     {
+      "w": "bus",
+      "l": "bus",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "train",
+      "l": "train",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "chance",
+      "l": "chance",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "win",
+      "l": "win",
+      "k": "known"
+     },
+     {
+      "w": "over",
+      "l": "over",
+      "k": "known"
+     },
+     {
+      "w": "travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "once",
+      "l": "once",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "skip",
+      "l": "skip",
+      "k": "core"
+     },
+     {
+      "w": "them",
+      "nsp": 1,
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "embrace": {
+   "ipa": "ɛmˈbreɪs",
+   "pos": "v",
+   "en": "to accept something new gladly; to hold someone in your arms",
+   "vi": "đón nhận, chọn dùng; ôm",
+   "band": 4
+  },
+  "bus": {
+   "ipa": "bʌs",
+   "pos": "n",
+   "en": "a large road car that carries many people",
+   "vi": "xe buýt, xe khách",
+   "band": 2
+  },
+  "train": {
+   "ipa": "treɪn",
+   "pos": "n",
+   "en": "a line of cars that moves on a railroad",
+   "vi": "tàu hỏa",
+   "band": 1
+  },
+  "ride": {
+   "ipa": "raɪd",
+   "pos": "n",
+   "en": "a trip in a car, bus or train",
+   "vi": "chuyến đi (bằng xe, tàu)",
+   "band": 2
+  },
+  "pleasant": {
+   "ipa": "ˈplɛzənt",
+   "pos": "adj",
+   "en": "nice; giving you a good feeling",
+   "vi": "dễ chịu, thoải mái",
+   "band": 4
+  },
+  "gray": {
+   "ipa": "ɡreɪ",
+   "pos": "adj",
+   "en": "having the color between black and white",
+   "vi": "màu xám",
+   "band": 3
+  },
+  "a bit": {
+   "ipa": "ə bɪt",
+   "pos": "phr",
+   "en": "a little",
+   "vi": "một chút, hơi",
+   "band": 4
+  },
+  "specialist": {
+   "ipa": "ˈspɛʃələst",
+   "pos": "n",
+   "en": "a person who knows a lot about one subject",
+   "vi": "chuyên gia",
+   "band": 4
+  },
+  "ten-year": {
+   "ipa": "ˈtɛnˌjɪr",
+   "pos": "adj",
+   "en": "covering a period of ten years",
+   "vi": "(trong) mười năm"
+  },
+  "motivate": {
+   "ipa": "ˈmoʊtəˌveɪt",
+   "pos": "v",
+   "en": "to give someone a reason to do something",
+   "vi": "thúc đẩy, tạo động lực",
+   "band": 4
+  },
+  "hurry": {
+   "ipa": "ˈhɝi",
+   "pos": "n",
+   "en": "the need to do something quickly; (verb) to do something quickly",
+   "vi": "sự vội vàng; (động từ) vội, gấp rút",
+   "band": 4
+  },
+  "alarm": {
+   "ipa": "əˈlɑrm",
+   "pos": "v",
+   "en": "to make someone feel afraid that something bad may happen; (noun) sudden fear",
+   "vi": "làm lo lắng, làm hoảng; (danh từ) nỗi lo",
+   "band": 4
+  },
+  "despite": {
+   "ipa": "dɪˈspaɪt",
+   "pos": "prep",
+   "en": "used to say something happens even though another thing could stop it",
+   "vi": "mặc dù, bất chấp",
+   "band": 1
+  },
+  "security": {
+   "ipa": "sɪˈkjʊrəti",
+   "pos": "n",
+   "en": "the place at an airport where people and bags are checked; safety",
+   "vi": "khu kiểm tra an ninh; an ninh",
+   "band": 1
+  },
+  "belong": {
+   "ipa": "bɪˈlɔŋ",
+   "pos": "v",
+   "en": "to be owned by someone; to be part of a group",
+   "vi": "thuộc về",
+   "band": 3
+  },
+  "gas": {
+   "ipa": "ɡæs",
+   "pos": "n",
+   "en": "the fuel that most cars use",
+   "vi": "xăng",
+   "band": 1
+  },
+  "rail": {
+   "ipa": "reɪl",
+   "pos": "n",
+   "en": "the system of trains; travel by train",
+   "vi": "đường sắt",
+   "band": 3
+  },
+  "consider": {
+   "ipa": "kənˈsɪdɚ",
+   "pos": "v",
+   "en": "to think about something as a possible choice",
+   "vi": "cân nhắc, xem xét",
+   "band": 1
+  },
+  "first-time": {
+   "ipa": "ˈfɝstˌtaɪm",
+   "pos": "adj",
+   "en": "doing something for the first time",
+   "vi": "lần đầu (làm việc gì)"
+  },
+  "rider": {
+   "ipa": "ˈraɪdɚ",
+   "pos": "n",
+   "en": "a person who travels on a bus, train or bike",
+   "vi": "hành khách (đi xe, tàu); người đi xe",
+   "band": 5
+  },
+  "fight": {
+   "ipa": "faɪt",
+   "pos": "v",
+   "en": "to try hard to stop or beat something",
+   "vi": "chống chọi, đấu tranh",
+   "band": 1
+  },
+  "strategy": {
+   "ipa": "ˈstrætədʒi",
+   "pos": "n",
+   "en": "a plan for reaching a goal over a long time",
+   "vi": "chiến lược",
+   "band": 2
+  },
+  "broad": {
+   "ipa": "brɔd",
+   "pos": "adj",
+   "en": "wide; covering many things or people",
+   "vi": "rộng, trên diện rộng",
+   "band": 3
+  },
+  "response": {
+   "ipa": "rɪˈspɑns",
+   "pos": "n",
+   "en": "an answer; something you do because of another thing",
+   "vi": "sự phản ứng, sự đáp lại",
+   "band": 1
+  },
+  "relief": {
+   "ipa": "rɪˈlif",
+   "pos": "n",
+   "en": "the end of a problem or pain; the good feeling after it",
+   "vi": "sự giảm bớt (khó khăn); sự nhẹ nhõm",
+   "band": 3
+  },
+  "skip": {
+   "ipa": "skɪp",
+   "pos": "v",
+   "en": "to choose not to do or use something",
+   "vi": "bỏ qua, không dùng",
+   "band": 4
+  },
+  "option": {
+   "ipa": "ˈɑpʃən",
+   "pos": "n",
+   "en": "one thing that you can choose",
+   "vi": "lựa chọn",
+   "band": 2
+  },
+  "national": {
+   "ipa": "ˈnæʃənəl",
+   "pos": "adj",
+   "en": "of a whole country",
+   "vi": "(thuộc) quốc gia",
+   "band": 1
+  },
+  "railroad": {
+   "ipa": "ˈreɪlˌroʊd",
+   "pos": "n",
+   "en": "a company or system that runs trains",
+   "vi": "đường sắt, công ty đường sắt",
+   "band": 3
+  },
+  "preliminary": {
+   "ipa": "prɪˈlɪməˌnɛri",
+   "pos": "adj",
+   "en": "early and not yet final",
+   "vi": "sơ bộ, ban đầu",
+   "band": 4
+  },
+  "bring in": {
+   "ipa": "brɪŋ ɪn",
+   "pos": "phr",
+   "en": "to earn an amount of money",
+   "vi": "thu về, kiếm được (tiền)",
+   "band": 1
+  },
+  "show up": {
+   "ipa": "ʃoʊ ʌp",
+   "pos": "phr",
+   "en": "to come to a place",
+   "vi": "xuất hiện, có mặt, đến",
+   "band": 1
+  },
+  "board": {
+   "ipa": "bɔrd",
+   "pos": "n",
+   "en": "the group of people who control a company",
+   "vi": "hội đồng quản trị",
+   "band": 1
+  },
+  "chance": {
+   "ipa": "tʃæns",
+   "pos": "n",
+   "en": "a time when you can do something good; how likely something is",
+   "vi": "cơ hội; khả năng",
+   "band": 1
+  }
+ },
+ "names": {
+  "Thanksgiving": {
+   "vi": "Lễ Tạ ơn ở Mỹ (thứ Năm cuối tháng 11), dịp cả nhà về sum họp nên rất đông người đi lại"
+  },
+  "Americans": {
+   "vi": "người Mỹ"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "Hopper": {
+   "vi": "ứng dụng đặt vé máy bay, khách sạn của Mỹ"
+  },
+  "Fortune": {
+   "vi": "tạp chí kinh doanh của Mỹ"
+  },
+  "Hayley Berg": {
+   "vi": "nhà kinh tế trưởng của Hopper"
+  },
+  "Iran": {
+   "vi": "nước Iran, ở Trung Đông"
+  },
+  "Christmas": {
+   "vi": "lễ Giáng sinh"
+  },
+  "Greyhound": {
+   "vi": "hãng xe buýt đường dài lâu đời của Mỹ"
+  },
+  "FlixBus": {
+   "vi": "hãng xe buýt đường dài giá rẻ, gốc Đức"
+  },
+  "Flix North America": {
+   "vi": "công ty mẹ của Greyhound và FlixBus ở Bắc Mỹ"
+  },
+  "Kai Boysan": {
+   "vi": "tổng giám đốc (CEO) của Flix North America"
+  },
+  "Boysan": {
+   "vi": "Kai Boysan, tổng giám đốc Flix North America"
+  },
+  "New York": {
+   "vi": "thành phố New York, Mỹ"
+  },
+  "Boston": {
+   "vi": "thành phố ở đông bắc nước Mỹ"
+  },
+  "Washington": {
+   "vi": "thủ đô Washington, D.C. của Mỹ"
+  },
+  "Philadelphia": {
+   "vi": "thành phố lớn ở đông bắc nước Mỹ"
+  },
+  "Canada": {
+   "vi": "nước Canada"
+  },
+  "Mexico": {
+   "vi": "nước Mexico"
+  },
+  "Amtrak": {
+   "vi": "công ty đường sắt chở khách quốc gia của Mỹ"
+  },
+  "Northeast Regional": {
+   "vi": "tuyến tàu Amtrak chạy dọc vùng đông bắc nước Mỹ (Boston – New York – Washington)"
+  },
+  "Tony Coscia": {
+   "vi": "chủ tịch hội đồng quản trị Amtrak"
+  }
+ }
+}
