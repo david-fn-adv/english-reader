@@ -1,0 +1,198 @@
+{
+  "id": "2026-12-07",
+  "domain": "business",
+  "title": "America Wants More Sandwiches Than Smucker Can Make",
+  "source": {
+    "url": "https://fortune.com/2026/12/02/uncrustables-smucker-company-shortage-pbj-sandwich-demand/",
+    "outlet": "Fortune",
+    "author": "Catherina Gioino",
+    "title": "‘We will not have enough capacity’: Smucker’s CFO says America’s appetite for its $1 billion Uncrustables is outrunning its factories until spring",
+    "date": "2026-12-02",
+    "accessed": "2026-12-07",
+    "note": "Single source. Out-of-level words rendered: 'peanut butter and jelly' as 'nut butter and jam'; 'crust' as 'the hard brown outside part'; 'analysts' as 'financial experts' / 'an expert'; 'exceeding' as 'higher than'; 'grocery stores' as 'food stores'; 'frozen handheld and spreads business' and 'Away From Home' channel as 'segment'; 'lifetime supply' as 'a supply for life'. 'Under strain' renders 'spreading thin the outputs' (f14). 'Needed patience' summarises the decade of losses (f7); 'patience until spring' follows the source headline ('until spring') and f3/f13.",
+    "figures": [
+      {
+        "id": "f1",
+        "text": "Uncrustables: premade peanut butter and jelly sandwich without a crust, taken from the freezer by busy moms, thawed by lunchtime",
+        "quote": "the premade peanut butter and jelly sandwich that doesn’t have a crust and gets pulled out of the freezer by moms too busy to make something fresh"
+      },
+      {
+        "id": "f1b",
+        "text": "it thaws in the kids' lunchbox by lunchtime",
+        "quote": "thawing in their kids’ lunchbox by lunchtime"
+      },
+      {
+        "id": "f2",
+        "text": "CFO Tucker Marshall: not enough capacity to meet demand; brand still grows approximately 10% year over year",
+        "quote": "we will not have enough capacity on Uncrustables to meet ongoing demand, although we will still grow the Uncrustables brand approximately 10% year over year"
+      },
+      {
+        "id": "f2b",
+        "text": "Smucker CFO Tucker Marshall told analysts",
+        "quote": "Smucker CFO Tucker Marshall told analysts."
+      },
+      {
+        "id": "f3",
+        "text": "said on Nov. 24 earnings call; gap lasts for the rest of the fiscal year, which ends April 30",
+        "quote": "said on its Nov. 24 earnings call that demand for the sandwiches has outrun its factories, and that the gap will last for the rest of its fiscal year, which ends April 30."
+      },
+      {
+        "id": "f4",
+        "text": "CEO Mark Smucker: demand is exceeding available supply",
+        "quote": "“Demand is exceeding our available supply, and we are now capacity constrained.”"
+      },
+      {
+        "id": "f5",
+        "text": "Bank of America analyst Peter Galbo: a relatively high-class problem",
+        "quote": "“It seems like a relatively high-class problem,” Bank of America analyst Peter Galbo told him on the call."
+      },
+      {
+        "id": "f6",
+        "text": "1998: J.M. Smucker paid about $1 million for a Fargo, N.D., company making these sandwiches for school lunchrooms",
+        "quote": "In 1998, J.M. Smucker paid about $1 million for a Fargo, N.D., company that made crustless peanut butter and jelly sandwiches for school lunchrooms."
+      },
+      {
+        "id": "f7",
+        "text": "product lost money for more than a decade while the company worked out how to make the sealed bread at scale",
+        "quote": "the product lost money for more than a decade after the deal, CEO Mark Smucker said in 2024, while the company worked out how to make the sealed bread at scale."
+      },
+      {
+        "id": "f8",
+        "text": "brand has passed $1 billion in annual sales",
+        "quote": "In 2023, the brand was on its way to $1 billion in annual sales, and it has since passed that mark."
+      },
+      {
+        "id": "f9",
+        "text": "Uncrustables sales rose 15% in the quarter; U.S. frozen handheld and spreads business up 7% to $491.4 million",
+        "quote": "Uncrustables sales rose 15% in the quarter, driven by a double-digit rise in volume, and helped push sales in Smucker’s U.S. frozen handheld and spreads business up 7% to $491.4 million."
+      },
+      {
+        "id": "f10",
+        "text": "No. 2 brand in the total freezer aisle in the latest 13-week period",
+        "quote": "“The Uncrustables brand is now the No. 2 brand in the total freezer aisle in the latest 13-week period, and net sales is growing faster than we anticipated,”"
+      },
+      {
+        "id": "f11",
+        "text": "made at plants in Kentucky, Colorado and Alabama",
+        "quote": "Uncrustables are made at plants in Scottsville, Ky.; Longmont, Colo.; and McCalla, Ala."
+      },
+      {
+        "id": "f12",
+        "text": "2021: $1.1 billion investment in McCalla plant, three phases, up to 750 jobs, opened November 2024",
+        "quote": "In 2021 the company announced a $1.1 billion investment in the 900,000-square-foot McCalla plant, to be built in three phases and to create up to 750 jobs, that opened in November 2024."
+      },
+      {
+        "id": "f13",
+        "text": "speeding up the plant's second phase to come online toward the end of the fiscal year",
+        "quote": "Smucker said in August it was speeding up the plant’s second phase so it can come online toward the end of the fiscal year."
+      },
+      {
+        "id": "f14",
+        "text": "meanwhile the output of the other two plants is spread thin",
+        "quote": "In the meantime, the company is spreading thin the outputs from Longmont and Scottsville."
+      },
+      {
+        "id": "f15",
+        "text": "steps to ensure broad product availability, including making its most popular items first",
+        "quote": "“taking near-term steps to help ensure broad product availability for consumers,” including making its most popular items first."
+      },
+      {
+        "id": "f16",
+        "text": "Marshall: a little bit of softness in Away From Home",
+        "quote": "Marshall also flagged “a little bit of softness in Away From Home from a top-line standpoint due to the Uncrustables capacity constraints.”"
+      },
+      {
+        "id": "f17",
+        "text": "that channel = food sold outside grocery stores: schools, stadiums, team facilities",
+        "quote": "That channel covers food sold outside grocery stores, such as in schools, stadiums, and team facilities."
+      },
+      {
+        "id": "f18",
+        "text": "team facilities include some of the most devoted customers; NFL teams at least 80,000 a year (The Athletic)",
+        "quote": "NFL teams go through at least 80,000 Uncrustables a year, according to The Athletic."
+      },
+      {
+        "id": "f18b",
+        "text": "team facilities include some of the brand's most devoted customers",
+        "quote": "Those team facilities include some of the brand’s most devoted customers."
+      },
+      {
+        "id": "f19",
+        "text": "Artemis II crew this spring asked the Navy for Uncrustables on return",
+        "quote": "the crew members aboard the Artemis II this spring. Upon their return, they made one request to the Navy: some Uncrustables."
+      },
+      {
+        "id": "f20",
+        "text": "Smucker promised the crew a lifetime supply",
+        "quote": "Smucker then promised the crew a lifetime supply of the PB&J treat."
+      },
+      {
+        "id": "f21",
+        "text": "perfectly circular sandwiches",
+        "quote": "Those perfectly circular sandwiches also matter more to Smucker than they used to."
+      },
+      {
+        "id": "f22",
+        "text": "an all-American success story; the company is spread thin trying to keep up",
+        "quote": "America’s appetite is voracious for Smucker’s Uncrustables, and the company says it’s spread thin trying to keep up."
+      }
+    ]
+  },
+  "paragraphs": [
+    "The Uncrustable is a round sandwich filled with nut butter and jam. The edges of the bread are sealed, and the hard brown outside part is cut off. The sandwiches are kept in the freezer. A busy mom takes one out in the morning for a young pupil. By lunch, it is soft and ready to eat. For families, this is very convenient.",
+    "Now this popular lunch has a remarkable problem. American demand for it seems endless, and the Smucker company cannot manufacture enough. On November 24, chief financial officer Tucker Marshall told financial experts that the company will not have enough capacity to meet demand. The gap will last for the rest of its fiscal year, which ends on April 30. Nevertheless, he said the brand will still grow approximately 10 percent year over year.",
+    "Chief executive Mark Smucker agreed that demand is now higher than the supply the company has. Peter Galbo, an expert at Bank of America, told him that it seemed like a rather high-class problem.",
+    "The story did not start so well. In 1998, Smucker paid about 1 million dollars for a company that made sandwiches with nut butter and jam for pupils' lunches at school. The product then lost money for more than a decade. The company needed patience. It first had to invent a way to seal the bread in very large numbers. After it invented one, sales climbed. Today the brand has sales of more than 1 billion dollars a year.",
+    "In the latest quarter, sales of Uncrustables rose 15 percent. According to Mark Smucker, it is now the number two brand in the whole freezer section of stores. It helped sales in its segment of the company rise 7 percent to 491.4 million dollars.",
+    "The sandwiches are manufactured at three plants, in Kentucky, Colorado and Alabama. In 2021, Smucker announced an investment of 1.1 billion dollars in the Alabama plant, which has been operational since November 2024. The plant is being built in three phases and may create up to 750 jobs. The company is now speeding up the second phase, which should be operational toward the end of the fiscal year. Until then, the other two plants are under strain.",
+    "The strain is already showing. Smucker says it will make its most popular products first, so that availability stays widespread. Marshall also said that sales are a bit weak in one segment. That segment is food sold outside food stores, in places such as schools and stadiums.",
+    "It includes some very loyal customers. Teams in the NFL eat at least 80,000 Uncrustables a year, according to The Athletic. The sandwich is popular even far from home. This spring, the crew of Artemis II came back and asked the Navy for one thing: some Uncrustables. Smucker then promised the crew a supply for life. It was a generous promise from a company with endless demand. Other buyers will need patience until spring."
+  ],
+  "names": {
+    "Uncrustable": {
+      "vi": "bánh sandwich bơ đậu phộng và mứt, cắt bỏ viền, để ngăn đá — sản phẩm của hãng Smucker"
+    },
+    "Uncrustables": {
+      "vi": "bánh sandwich bơ đậu phộng và mứt, cắt bỏ viền, để ngăn đá — sản phẩm của hãng Smucker"
+    },
+    "Smucker": {
+      "vi": "J.M. Smucker, công ty thực phẩm Mỹ ở bang Ohio (mứt, bơ đậu phộng)"
+    },
+    "Tucker Marshall": {
+      "vi": "giám đốc tài chính của Smucker"
+    },
+    "Marshall": {
+      "vi": "Tucker Marshall, giám đốc tài chính của Smucker"
+    },
+    "Mark Smucker": {
+      "vi": "tổng giám đốc của công ty Smucker"
+    },
+    "Peter Galbo": {
+      "vi": "chuyên gia phân tích của ngân hàng Bank of America"
+    },
+    "Bank of America": {
+      "vi": "một trong những ngân hàng lớn nhất nước Mỹ"
+    },
+    "Kentucky": {
+      "vi": "bang ở miền đông nam nước Mỹ"
+    },
+    "Colorado": {
+      "vi": "bang ở miền tây nước Mỹ"
+    },
+    "Alabama": {
+      "vi": "bang ở miền nam nước Mỹ"
+    },
+    "NFL": {
+      "vi": "giải bóng bầu dục nhà nghề Mỹ"
+    },
+    "The Athletic": {
+      "vi": "trang báo thể thao của Mỹ"
+    },
+    "Artemis II": {
+      "vi": "chuyến bay của NASA đưa phi hành gia bay vòng quanh Mặt Trăng"
+    },
+    "Navy": {
+      "vi": "Hải quân Mỹ"
+    }
+  }
+}
