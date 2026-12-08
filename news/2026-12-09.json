@@ -1,0 +1,3327 @@
+{
+ "id": "2026-12-09",
+ "domain": "travel",
+ "title": "Holiday Travelers Watch Washington as Money Runs Out",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/07/shutdown-deadline-december-11-holiday-travel/",
+  "outlet": "Fortune",
+  "author": "Fernanda Tronco",
+  "title": "‘Costly, disruptive, and unnecessary’: New government shutdown deadline looms over holiday travel—last year’s cost $6.1 billion",
+  "date": "2026-12-07",
+  "accessed": "2026-12-09",
+  "note": "Single source. Left out: the Democrats' pressure to block war funding (CBS News, second-hand), the CRS report detail, and the 'appropriations' and 'continuing resolution' terms. The figures for the earlier shutdown are those the article gives for the 43-day lapse of Oct. 1 – Nov. 12, 2025.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "federal funding expires Dec. 11; partial shutdown could begin Dec. 12 if Congress and the White House fail to enact a spending measure; in one of the year's busiest travel periods",
+    "quote": "Federal funding expires Dec. 11, and if Congress and the White House fail to enact another spending measure by then, a partial government shutdown could begin Dec. 12"
+   },
+   {
+    "id": "f2",
+    "text": "millions of Americans heading out for the holidays could face another headache at the airport",
+    "quote": "Millions of Americans heading out for the holidays could face another headache at the airport."
+   },
+   {
+    "id": "f3",
+    "text": "the last shutdown lasted 43 days, Oct. 1 to Nov. 12, 2025, the longest in modern history, according to the Committee for a Responsible Federal Budget",
+    "quote": "The 43-day lapse from Oct. 1 through Nov. 12, 2025, the longest in modern history, according to the Committee for a Responsible Federal Budget"
+   },
+   {
+    "id": "f4",
+    "text": "it cost travel and related sectors an estimated $6.1 billion, according to an analysis by the U.S. Travel Association and Tourism Economics",
+    "quote": "cost travel and related sectors an estimated $6.1 billion, according to an analysis by the U.S. Travel Association and Tourism Economics"
+   },
+   {
+    "id": "f5",
+    "text": "two ways to avoid a repeat: a full-year spending package, or another temporary extension to buy time for a long-term deal",
+    "quote": "pass a full-year spending package, or approve another temporary extension, known as a continuing resolution, to buy time for a long-term deal"
+   },
+   {
+    "id": "f6",
+    "text": "the Iran war complicates both; Senate Majority Leader John Thune has said preventing a shutdown is a priority",
+    "quote": "The Iran war complicates both. … Senate Majority Leader John Thune has said preventing a shutdown is a priority."
+   },
+   {
+    "id": "f7",
+    "text": "12 annual spending bills covering areas such as defense, transportation and education; not all 12 enacted for fiscal 2027; a stopgap signed in September keeps agencies operating through Dec. 11",
+    "quote": "Lawmakers have not enacted all 12 for fiscal 2027. Instead, a stopgap signed in September keeps agencies operating through Dec. 11"
+   },
+   {
+    "id": "f8",
+    "text": "some federal employees would be furloughed; others deemed essential would keep working, potentially without immediate pay",
+    "quote": "some federal employees would be furloughed. Others deemed essential would keep working, potentially without immediate pay."
+   },
+   {
+    "id": "f9",
+    "text": "aviation is especially exposed; air traffic controllers and TSA officers are generally required to work through a shutdown even when their paychecks are delayed",
+    "quote": "Air traffic controllers and Transportation Security Administration officers are generally required to work through a shutdown even when their paychecks are delayed."
+   },
+   {
+    "id": "f10",
+    "text": "last time some TSA officers stopped reporting to work, security checkpoints closed, travelers faced longer lines (Committee for a Responsible Federal Budget)",
+    "quote": "some TSA officers stopped reporting to work, security checkpoints closed, and travelers faced longer lines"
+   },
+   {
+    "id": "f11",
+    "text": "controllers called out sick as the financial strain mounted; in November the FAA ordered airlines to cut 10% of flights at 40 of the nation's busiest airports",
+    "quote": "Controllers called out sick as the financial strain mounted, and in November the Federal Aviation Administration ordered airlines to cut 10% of flights at 40 of the nation’s busiest airports"
+   },
+   {
+    "id": "f12",
+    "text": "American Airlines CEO Robert Isom said the shutdown was weighing on holiday travel bookings",
+    "quote": "American Airlines CEO Robert Isom said the shutdown was weighing on holiday travel bookings"
+   },
+   {
+    "id": "f13",
+    "text": "the damage reached beyond the airport; losses had topped $4 billion by the time the FAA's cuts took effect",
+    "quote": "The damage reached well beyond the airport. Losses had already topped $4 billion by the time the FAA’s cuts took effect"
+   },
+   {
+    "id": "f14",
+    "text": "average of 88,044 fewer trips per day, $61.5 million in lost direct travel spending daily; flight delays added $183.3 million, the value of passengers' lost time",
+    "quote": "an average of 88,044 fewer trips per day, or $61.5 million in lost direct travel spending daily. Flight delays added another $183.3 million"
+   },
+   {
+    "id": "f16",
+    "text": "Joshua Friedlander, U.S. Travel's vice president of research: shutdowns are costly, disruptive, and unnecessary",
+    "quote": "“The takeaway is clear: Government shutdowns are costly, disruptive, and unnecessary,” Joshua Friedlander, U.S. Travel’s vice president of research"
+   },
+   {
+    "id": "f17",
+    "text": "reopening wouldn't fix things right away; the FAA said its flight cuts would stay until its safety data improved",
+    "quote": "Reopening wouldn’t fix things right away, either. Last year, the FAA said its flight cuts would stay in place until its safety data improved"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.928,
+  "effective": 0.957,
+  "tokens": 492,
+  "new_core": 9
+ },
+ "vocab": [
+  "calendar",
+  "congressional",
+  "agenda",
+  "deem",
+  "chaos",
+  "inspection",
+  "terminal",
+  "restriction",
+  "departure",
+  "run out",
+  "shut down",
+  "according to",
+  "call in"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Holiday",
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": "Travelers",
+      "k": "name"
+     },
+     {
+      "w": "Watch",
+      "l": "watch",
+      "k": "known"
+     },
+     {
+      "w": "Washington",
+      "k": "name"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "Money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "Runs",
+      "l": "run",
+      "k": "known"
+     },
+     {
+      "w": "Out",
+      "l": "out",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Millions",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Americans",
+      "k": "name"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "holidays",
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "month",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "may",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "face",
+      "l": "face",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "problem",
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "airport",
+      "nsp": 1,
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "federal",
+      "l": "federal",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "runs",
+      "l": "run out",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "out",
+      "l": "run out",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "after",
+      "l": "after",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "11",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Congress",
+      "n": "Congress",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "White",
+      "n": "White House",
+      "k": "name"
+     },
+     {
+      "w": "House",
+      "n": "White House",
+      "k": "name"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "agree",
+      "l": "agree",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": "plan",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "then",
+      "nsp": 1,
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "If",
+      "l": "if",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "do",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "nsp": 1,
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "shut",
+      "l": "shut down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "down",
+      "l": "shut down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "date",
+      "l": "date",
+      "k": "known"
+     },
+     {
+      "w": "sits",
+      "l": "sit",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "middle",
+      "l": "middle",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "busiest",
+      "l": "busy",
+      "k": "known"
+     },
+     {
+      "w": "times",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "calendar",
+      "nsp": 1,
+      "l": "calendar",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "shut",
+      "l": "shut",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "43",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "days",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": "1",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Committee",
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": "for",
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": "a",
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": "Responsible",
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": "Federal",
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": "Budget",
+      "nsp": 1,
+      "n": "Committee for a Responsible Federal Budget",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "longest",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "such",
+      "l": "such",
+      "k": "known"
+     },
+     {
+      "w": "stop",
+      "l": "stop",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "modern",
+      "l": "modern",
+      "k": "known"
+     },
+     {
+      "w": "history",
+      "nsp": 1,
+      "l": "history",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "An",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "analysis",
+      "l": "analysis",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "U.S.",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Travel",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Association",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Tourism",
+      "n": "Tourism Economics",
+      "k": "name"
+     },
+     {
+      "w": "Economics",
+      "n": "Tourism Economics",
+      "k": "name"
+     },
+     {
+      "w": "found",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "businesses",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "around",
+      "l": "around",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "6.1",
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Congressional",
+      "l": "congressional",
+      "k": "core"
+     },
+     {
+      "w": "leaders",
+      "l": "leader",
+      "k": "known"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "options",
+      "nsp": 1,
+      "l": "option",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "pass",
+      "l": "pass",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": "package",
+      "l": "package",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "full",
+      "l": "full",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "approve",
+      "l": "approve",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "temporary",
+      "l": "temporary",
+      "k": "known"
+     },
+     {
+      "w": "extension",
+      "l": "extension",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "buy",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "long-term",
+      "l": "long-term",
+      "k": "known"
+     },
+     {
+      "w": "deal",
+      "nsp": 1,
+      "l": "deal",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "war",
+      "l": "war",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "Iran",
+      "n": "Iran",
+      "k": "name"
+     },
+     {
+      "w": "makes",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "both",
+      "l": "both",
+      "k": "known"
+     },
+     {
+      "w": "options",
+      "l": "option",
+      "k": "known"
+     },
+     {
+      "w": "harder",
+      "nsp": 1,
+      "l": "hard",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Senate",
+      "n": "Senate",
+      "k": "name"
+     },
+     {
+      "w": "Majority",
+      "l": "majority",
+      "k": "known"
+     },
+     {
+      "w": "Leader",
+      "l": "leader",
+      "k": "known"
+     },
+     {
+      "w": "John",
+      "n": "John Thune",
+      "k": "name"
+     },
+     {
+      "w": "Thune",
+      "n": "John Thune",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "keeping",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "open",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "priority",
+      "l": "priority",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "his",
+      "l": "his",
+      "k": "known"
+     },
+     {
+      "w": "agenda",
+      "nsp": 1,
+      "l": "agenda",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "congressional",
+      "l": "congressional",
+      "k": "core"
+     },
+     {
+      "w": "deal",
+      "l": "deal",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "certain",
+      "l": "certain",
+      "k": "known"
+     },
+     {
+      "w": "yet",
+      "nsp": 1,
+      "l": "yet",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "date",
+      "l": "date",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "calendar",
+      "l": "calendar",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "getting",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "close",
+      "nsp": 1,
+      "l": "close",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Congress",
+      "n": "Congress",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "spending",
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": "bills",
+      "l": "bill",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "agenda",
+      "nsp": 1,
+      "l": "agenda",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "passed",
+      "l": "pass",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "fiscal",
+      "l": "fiscal",
+      "k": "core"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Instead",
+      "nsp": 1,
+      "l": "instead",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "temporary",
+      "l": "temporary",
+      "k": "known"
+     },
+     {
+      "w": "law",
+      "l": "law",
+      "k": "known"
+     },
+     {
+      "w": "signed",
+      "l": "sign",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "September",
+      "l": "september",
+      "k": "known"
+     },
+     {
+      "w": "keeps",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "agencies",
+      "l": "agency",
+      "k": "known"
+     },
+     {
+      "w": "running",
+      "l": "run",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "11",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "If",
+      "l": "if",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "runs",
+      "l": "run out",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "out",
+      "nsp": 1,
+      "l": "run out",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "federal",
+      "l": "federal",
+      "k": "known"
+     },
+     {
+      "w": "workers",
+      "l": "worker",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "sent",
+      "l": "send",
+      "k": "known"
+     },
+     {
+      "w": "home",
+      "nsp": 1,
+      "l": "home",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Others",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "deemed",
+      "l": "deem",
+      "k": "core"
+     },
+     {
+      "w": "essential",
+      "nsp": 1,
+      "l": "essential",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "keep",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "working",
+      "nsp": 1,
+      "l": "work",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "perhaps",
+      "l": "perhaps",
+      "k": "known"
+     },
+     {
+      "w": "without",
+      "l": "without",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Air",
+      "l": "air",
+      "k": "known"
+     },
+     {
+      "w": "traffic",
+      "l": "traffic",
+      "k": "known"
+     },
+     {
+      "w": "controllers",
+      "l": "controller",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "airport",
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": "security",
+      "l": "security",
+      "k": "known"
+     },
+     {
+      "w": "officers",
+      "l": "officer",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "usually",
+      "l": "usually",
+      "k": "known"
+     },
+     {
+      "w": "deemed",
+      "l": "deem",
+      "k": "core"
+     },
+     {
+      "w": "essential",
+      "nsp": 1,
+      "l": "essential",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "caused",
+      "l": "cause",
+      "k": "known"
+     },
+     {
+      "w": "chaos",
+      "nsp": 1,
+      "l": "chaos",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "security",
+      "l": "security",
+      "k": "known"
+     },
+     {
+      "w": "officers",
+      "l": "officer",
+      "k": "known"
+     },
+     {
+      "w": "stopped",
+      "l": "stop",
+      "k": "known"
+     },
+     {
+      "w": "coming",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "work",
+      "nsp": 1,
+      "l": "work",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "inspection",
+      "l": "inspection",
+      "k": "core"
+     },
+     {
+      "w": "points",
+      "l": "point",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "airport",
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": "terminals",
+      "l": "terminal",
+      "k": "core"
+     },
+     {
+      "w": "closed",
+      "nsp": 1,
+      "l": "close",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "waited",
+      "l": "wait",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "lines",
+      "l": "line",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "security",
+      "l": "security",
+      "k": "known"
+     },
+     {
+      "w": "inspection",
+      "nsp": 1,
+      "l": "inspection",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Controllers",
+      "l": "controller",
+      "k": "known"
+     },
+     {
+      "w": "called",
+      "l": "call in",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "call in",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "sick",
+      "l": "sick",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "financial",
+      "l": "financial",
+      "k": "known"
+     },
+     {
+      "w": "strain",
+      "l": "strain",
+      "k": "core"
+     },
+     {
+      "w": "grew",
+      "nsp": 1,
+      "l": "grow",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "nsp": 1,
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Federal",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "Aviation",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "Administration",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "ordered",
+      "l": "order",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "cut",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "10",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "40",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "busiest",
+      "l": "busy",
+      "k": "known"
+     },
+     {
+      "w": "airports",
+      "nsp": 1,
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "restrictions",
+      "l": "restriction",
+      "k": "core"
+     },
+     {
+      "w": "removed",
+      "l": "remove",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "ten",
+      "l": "ten",
+      "k": "known"
+     },
+     {
+      "w": "departures",
+      "l": "departure",
+      "k": "core"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "airports",
+      "nsp": 1,
+      "l": "airport",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "chief",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "executive",
+      "l": "executive",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "n": "American Airlines",
+      "k": "name"
+     },
+     {
+      "w": "Airlines",
+      "nsp": 1,
+      "n": "American Airlines",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Robert",
+      "n": "Robert Isom",
+      "k": "name"
+     },
+     {
+      "w": "Isom",
+      "nsp": 1,
+      "n": "Robert Isom",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "problem",
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "hurting",
+      "l": "hurt",
+      "k": "known"
+     },
+     {
+      "w": "holiday",
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": "bookings",
+      "nsp": 1,
+      "l": "booking",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "chaos",
+      "l": "chaos",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "damage",
+      "l": "damage",
+      "k": "known"
+     },
+     {
+      "w": "reached",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "far",
+      "l": "far",
+      "k": "known"
+     },
+     {
+      "w": "beyond",
+      "l": "beyond",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "terminals",
+      "nsp": 1,
+      "l": "terminal",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "businesses",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "already",
+      "l": "already",
+      "k": "known"
+     },
+     {
+      "w": "lost",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "4",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "flight",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "restrictions",
+      "l": "restriction",
+      "k": "core"
+     },
+     {
+      "w": "began",
+      "nsp": 1,
+      "l": "begin",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Over",
+      "l": "over",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": "43",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "days",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "U.S.",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Travel",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Association",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "found",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "88,044",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "trips",
+      "l": "trip",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "meant",
+      "l": "mean",
+      "k": "known"
+     },
+     {
+      "w": "61.5",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "lost",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "travel",
+      "l": "travel",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": "every",
+      "l": "every",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Flight",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "delays",
+      "l": "delay",
+      "k": "known"
+     },
+     {
+      "w": "added",
+      "l": "add",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "183.3",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "value",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "passengers",
+      "l": "passenger",
+      "k": "known"
+     },
+     {
+      "w": "lost",
+      "nsp": 1,
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Joshua",
+      "n": "Joshua Friedlander",
+      "k": "name"
+     },
+     {
+      "w": "Friedlander",
+      "nsp": 1,
+      "n": "Joshua Friedlander",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "leads",
+      "l": "lead",
+      "k": "known"
+     },
+     {
+      "w": "research",
+      "l": "research",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "nsp": 1,
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "wrote",
+      "l": "write",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "shutting",
+      "l": "shut down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "down",
+      "l": "shut down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "costly",
+      "l": "costly",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "unnecessary",
+      "nsp": 1,
+      "l": "unnecessary",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Opening",
+      "l": "opening",
+      "k": "known"
+     },
+     {
+      "w": "again",
+      "l": "again",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "fix",
+      "l": "fix",
+      "k": "known"
+     },
+     {
+      "w": "things",
+      "l": "thing",
+      "k": "known"
+     },
+     {
+      "w": "right",
+      "l": "right",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": "either",
+      "nsp": 1,
+      "l": "either",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Federal",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "Aviation",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "Administration",
+      "n": "Federal Aviation Administration",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "restrictions",
+      "l": "restriction",
+      "k": "core"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "stay",
+      "l": "stay",
+      "k": "known"
+     },
+     {
+      "w": "until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "safety",
+      "l": "safety",
+      "k": "known"
+     },
+     {
+      "w": "data",
+      "l": "data",
+      "k": "known"
+     },
+     {
+      "w": "got",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "better",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "after",
+      "l": "after",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "deal",
+      "nsp": 1,
+      "l": "deal",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "departures",
+      "l": "departure",
+      "k": "core"
+     },
+     {
+      "w": "may",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "return",
+      "l": "return",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "normal",
+      "nsp": 1,
+      "l": "normal",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "may",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "patience",
+      "nsp": 1,
+      "l": "patience",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "face": {
+   "ipa": "feɪs",
+   "pos": "v",
+   "en": "to have a problem or hard thing in front of you",
+   "vi": "đối mặt với, gặp phải",
+   "band": 1
+  },
+  "federal": {
+   "ipa": "ˈfɛdɚəl",
+   "pos": "adj",
+   "en": "of the national government of a country such as the United States",
+   "vi": "thuộc liên bang, của chính phủ trung ương",
+   "band": 1
+  },
+  "run out": {
+   "ipa": "rʌn aʊt",
+   "pos": "phr",
+   "en": "to have none left",
+   "vi": "hết, cạn",
+   "band": 1
+  },
+  "shut down": {
+   "ipa": "ʃʌt daʊn",
+   "pos": "phr",
+   "en": "to close and stop working",
+   "vi": "đóng cửa, ngừng hoạt động",
+   "band": 2
+  },
+  "calendar": {
+   "ipa": "ˈkæləndɚ",
+   "pos": "n",
+   "en": "a page or table that shows the days and months of a year",
+   "vi": "lịch",
+   "band": 4
+  },
+  "shut": {
+   "ipa": "ʃʌt",
+   "pos": "v",
+   "en": "to close something",
+   "vi": "đóng, đóng cửa",
+   "band": 2
+  },
+  "modern": {
+   "ipa": "ˈmɑdɚn",
+   "pos": "adj",
+   "en": "of the present time or the recent past",
+   "vi": "hiện đại, thời nay",
+   "band": 1
+  },
+  "history": {
+   "ipa": "ˈhɪstɚi",
+   "pos": "n",
+   "en": "all the things that happened in the past",
+   "vi": "lịch sử",
+   "band": 1
+  },
+  "analysis": {
+   "ipa": "əˈnæləsəs",
+   "pos": "n",
+   "en": "a careful study of something to understand it",
+   "vi": "bản phân tích, sự phân tích",
+   "band": 2
+  },
+  "congressional": {
+   "ipa": "kənˈɡrɛʃənəl",
+   "pos": "adj",
+   "en": "of or from Congress, the group that makes laws in the United States",
+   "vi": "thuộc Quốc hội Mỹ",
+   "band": 4
+  },
+  "package": {
+   "ipa": "ˈpækədʒ",
+   "pos": "n",
+   "en": "a group of plans or laws that are agreed together",
+   "vi": "gói (luật, biện pháp)",
+   "band": 3
+  },
+  "temporary": {
+   "ipa": "ˈtɛmpɚˌɛri",
+   "pos": "adj",
+   "en": "lasting only for a short time",
+   "vi": "tạm thời",
+   "band": 3
+  },
+  "extension": {
+   "ipa": "ɪkˈstɛnʃən",
+   "pos": "n",
+   "en": "extra time added to the time you had before",
+   "vi": "sự gia hạn, kéo dài thêm",
+   "band": 3
+  },
+  "majority": {
+   "ipa": "məˈdʒɔrəti",
+   "pos": "n",
+   "en": "the larger part of a group",
+   "vi": "đa số",
+   "band": 1
+  },
+  "priority": {
+   "ipa": "praɪˈɔrəti",
+   "pos": "n",
+   "en": "something that is more important than other things",
+   "vi": "ưu tiên, việc ưu tiên",
+   "band": 3
+  },
+  "agenda": {
+   "ipa": "əˈdʒɛndə",
+   "pos": "n",
+   "en": "a list of things that people plan to deal with",
+   "vi": "chương trình nghị sự, danh sách việc cần làm",
+   "band": 4
+  },
+  "deem": {
+   "ipa": "dim",
+   "pos": "v",
+   "en": "to officially consider something in a certain way",
+   "vi": "coi là, xem là",
+   "band": 4
+  },
+  "perhaps": {
+   "ipa": "pɚˈhæps",
+   "pos": "adv",
+   "en": "maybe; possibly",
+   "vi": "có lẽ",
+   "band": 1
+  },
+  "traffic": {
+   "ipa": "ˈtræfɪk",
+   "pos": "n",
+   "en": "the cars, planes or people moving in a place",
+   "vi": "giao thông",
+   "band": 2
+  },
+  "controller": {
+   "ipa": "kənˈtroʊlɚ",
+   "pos": "n",
+   "en": "a person whose job is to control and guide something",
+   "vi": "người điều khiển, kiểm soát viên",
+   "band": 4
+  },
+  "cause": {
+   "ipa": "kɑz",
+   "pos": "v",
+   "en": "to make something happen",
+   "vi": "gây ra",
+   "band": 1
+  },
+  "chaos": {
+   "ipa": "ˈkeɪɑs",
+   "pos": "n",
+   "en": "a state where nothing is in order and everything is confused",
+   "vi": "cảnh hỗn loạn",
+   "band": 4
+  },
+  "inspection": {
+   "ipa": "ˌɪnˈspɛkʃən",
+   "pos": "n",
+   "en": "a careful look at something or someone to check it",
+   "vi": "sự kiểm tra, soi chiếu",
+   "band": 4
+  },
+  "terminal": {
+   "ipa": "ˈtɝmənəl",
+   "pos": "n",
+   "en": "a large building at an airport where people get on and off planes",
+   "vi": "nhà ga (sân bay)",
+   "band": 4
+  },
+  "call in": {
+   "ipa": "kɔl ɪn",
+   "pos": "phr",
+   "en": "to phone your place of work to say something, such as that you are ill",
+   "vi": "gọi điện báo (ốm, nghỉ)",
+   "band": 1
+  },
+  "sick": {
+   "ipa": "sɪk",
+   "pos": "adj",
+   "en": "ill; not well",
+   "vi": "ốm, bệnh",
+   "band": 2
+  },
+  "restriction": {
+   "ipa": "riˈstrɪkʃən",
+   "pos": "n",
+   "en": "a rule that limits what people can do",
+   "vi": "sự hạn chế, lệnh hạn chế",
+   "band": 4
+  },
+  "remove": {
+   "ipa": "riˈmuv",
+   "pos": "v",
+   "en": "to take something away",
+   "vi": "loại bỏ, cắt bớt",
+   "band": 2
+  },
+  "departure": {
+   "ipa": "dɪˈpɑrtʃɚ",
+   "pos": "n",
+   "en": "a plane, train or bus that leaves a place; the act of leaving",
+   "vi": "chuyến khởi hành, sự khởi hành",
+   "band": 4
+  },
+  "damage": {
+   "ipa": "ˈdæmədʒ",
+   "pos": "n",
+   "en": "harm that something causes",
+   "vi": "thiệt hại",
+   "band": 2
+  },
+  "beyond": {
+   "ipa": "bɪˈɑnd",
+   "pos": "prep",
+   "en": "further than; on the other side of",
+   "vi": "vượt ra ngoài, xa hơn",
+   "band": 1
+  },
+  "costly": {
+   "ipa": "ˈkɑstli",
+   "pos": "adj",
+   "en": "costing a lot of money",
+   "vi": "tốn kém",
+   "band": 6
+  },
+  "unnecessary": {
+   "ipa": "ənˈnɛsəˌsɛri",
+   "pos": "adj",
+   "en": "not needed",
+   "vi": "không cần thiết",
+   "band": 4
+  }
+ },
+ "names": {
+  "White House": {
+   "vi": "Nhà Trắng — văn phòng của tổng thống Mỹ"
+  },
+  "Congress": {
+   "vi": "Quốc hội Mỹ (gồm Thượng viện và Hạ viện)"
+  },
+  "Committee for a Responsible Federal Budget": {
+   "vi": "tổ chức độc lập ở Mỹ theo dõi ngân sách chính phủ"
+  },
+  "U.S. Travel Association": {
+   "vi": "hiệp hội ngành du lịch Mỹ"
+  },
+  "Tourism Economics": {
+   "vi": "công ty nghiên cứu số liệu kinh tế du lịch"
+  },
+  "Iran": {
+   "vi": "nước I-ran ở Trung Đông"
+  },
+  "Senate": {
+   "vi": "Thượng viện Mỹ"
+  },
+  "John Thune": {
+   "vi": "lãnh đạo phe đa số ở Thượng viện Mỹ"
+  },
+  "Federal Aviation Administration": {
+   "vi": "Cục Hàng không Liên bang Mỹ (FAA), quản lý bay và an toàn bay"
+  },
+  "American Airlines": {
+   "vi": "một trong những hãng hàng không lớn nhất nước Mỹ"
+  },
+  "Robert Isom": {
+   "vi": "tổng giám đốc hãng American Airlines"
+  },
+  "Joshua Friedlander": {
+   "vi": "người phụ trách nghiên cứu của U.S. Travel Association"
+  }
+ }
+}
