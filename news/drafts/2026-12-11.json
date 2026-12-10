@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-11",
+ "domain": "fashion",
+ "title": "Black Friday Fails to Lift British Shoppers",
+ "source": {
+  "url": "https://fashionunited.uk/news/retail/uk-clothing-and-footwear-sales-face-subdued-november-as-black-friday-disappoints/2026120891750",
+  "outlet": "FashionUnited",
+  "author": "Rachel Douglass",
+  "title": "UK clothing and footwear sales face subdued November as Black Friday disappoints",
+  "date": "2026-12-08",
+  "accessed": "2026-12-11",
+  "note": "Single source; FashionUnited reports figures from the BRC-KPMG Retail Sales Monitor. 'Year-on-year' explained as 'compared with the same weeks a year earlier'; 'footwear' rendered as 'shoes'; 'discretionary purchases' as 'things they did not really need'; Dickinson's words given as reported speech; Ellett's 'limited spending appetite' rendered as 'people were less willing to spend'; Ellett's title 'UK head of consumer, retail and leisure' simplified to 'a retail expert at KPMG'.",
+  "figures": [
+   {"id": "f1", "text": "Black Friday promotions failed to deliver the usual boost; clothing and footwear both slipped in the monthly category rankings", "quote": "Black Friday promotions failed to deliver the usual boost to festive spending, with clothing and footwear both slipping in the monthly category rankings"},
+   {"id": "f2", "text": "BRC-KPMG Retail Sales Monitor: total UK retail sales up 0.6% year-on-year in the four weeks to November 28", "quote": "total UK retail sales increased by 0.6 percent year-on-year in the four weeks to November 28"},
+   {"id": "f3", "text": "down from 1.4% growth in November 2025; below the 12-month average of 1.4%", "quote": "down from 1.4 percent growth in November 2025 and below the 12-month average of 1.4 percent"},
+   {"id": "f4", "text": "non-food sales down 1.1%, compared with growth of 0.1% a year earlier", "quote": "Non-food sales declined by 1.1 percent, compared with growth of 0.1 percent a year earlier."},
+   {"id": "f5", "text": "in-store non-food sales down 2.6%; online sales up 0.8%", "quote": "In-store non-food sales fell by 2.6 percent, while online sales increased by 0.8 percent."},
+   {"id": "f6", "text": "share of non-food purchases made online 45.3%, up from 44.6% in November 2025", "quote": "The proportion of non-food purchases made online also rose to 45.3 percent, up from 44.6 percent in November 2025."},
+   {"id": "f7", "text": "clothing fifth in November, from fourth in October, tenth (number 10) a year earlier", "quote": "Clothing ranked fifth among retail categories in November, slipping from fourth place in October but improving on its tenth-place position a year earlier."},
+   {"id": "f8", "text": "footwear seventh from fifth in October, same as November 2025", "quote": "Footwear fell to seventh from fifth in October, remaining level with its November 2025 ranking."},
+   {"id": "f9", "text": "Helen Dickinson, BRC chief executive: Black Friday deals not enough for usual boost; high cost of living, shoppers cautious, food first, non-food struggling", "quote": "Black Friday deals weren’t enough to give November its usual boost. The high cost of living meant shoppers remained cautious, prioritising food"},
+   {"id": "f10", "text": "Linda Ellett, KPMG UK head of consumer, retail and leisure: beauty products and children's clothing and toys among few categories to grow", "quote": "beauty products and children's clothing and toys were among the few categories to record growth"},
+   {"id": "f11", "text": "higher interest rates and energy prices limited spending appetite; more pressure on retailers ahead of Christmas", "quote": "higher interest rates and energy prices had also limited spending appetite across the sector, increasing pressure on retailers ahead of Christmas"}
+  ]
+ },
+ "paragraphs": [
+  "Black Friday is a big shopping day at the end of November. Stores offer large discounts, and many people start to buy gifts. This year, however, the deals did not bring the usual boost in the United Kingdom. Sales growth slid in November. Clothing and shoes both slid down the monthly list of shop categories.",
+  "The numbers come from the BRC-KPMG Retail Sales Monitor. This report looks at sales in British shops every month. In the four weeks to November 28, total retail sales grew by 0.6 percent. That compares the same weeks with a year earlier. In November 2025, growth was 1.4 percent. The average for the last 12 months was also 1.4 percent. So this year's result sat beneath both numbers.",
+  "Sales of non-food goods were weaker. Non-food means everything except food, such as clothes, shoes, toys and beauty products. These sales sank by 1.1 percent. A year earlier, they had grown by 0.1 percent. In shops, non-food sales sank even further, by 2.6 percent. Online sales, nevertheless, climbed by 0.8 percent. Now 45.3 percent of non-food purchases happen online. In November 2025, the figure was 44.6 percent.",
+  "A closer examination of the list shows how each category did. Clothing came fifth in November. It slid from fourth place in October. But there is a twist. A year earlier, clothing was number 10 on the list. So compared with November 2025, its place actually climbed. Shoes slid from fifth place in October to seventh place. They were also seventh in November 2025, so the examination shows no change from a year earlier.",
+  "Helen Dickinson is the chief executive of the BRC. She said that Black Friday deals were not enough to give November its usual boost. According to Dickinson, the high cost of living kept shoppers careful. They put food first and bought fewer things they did not really need. As a result, non-food sales had a hard time.",
+  "Linda Ellett is a retail expert at KPMG in the United Kingdom. She made an observation about the few categories that still grew. Beauty products were one of them. Children's clothing and toys were another. So some parents still paid for toys and new outfits for their children.",
+  "Ellett made a second observation. Higher interest rates and energy prices put a strain on spending. Because of this, people were less willing to spend across the market. That adds pressure on retailers before Christmas.",
+  "The picture for fashion is not simple. Clothing is beneath its October place, but the twist is that it is higher than a year ago. Nevertheless, the strain of high prices is still there, and shops will watch the weeks before Christmas closely."
+ ],
+ "names": {
+  "Black Friday": {"vi": "ngày giảm giá lớn cuối tháng 11, sau Lễ Tạ ơn của Mỹ"},
+  "United Kingdom": {"vi": "Vương quốc Anh"},
+  "BRC-KPMG Retail Sales Monitor": {"vi": "báo cáo doanh số bán lẻ hằng tháng ở Anh của BRC và KPMG"},
+  "BRC": {"vi": "Hiệp hội Bán lẻ Anh (British Retail Consortium)"},
+  "KPMG": {"vi": "công ty kiểm toán và tư vấn lớn"},
+  "Helen Dickinson": {"vi": "tổng giám đốc (CEO) của Hiệp hội Bán lẻ Anh"},
+  "Dickinson": {"vi": "Helen Dickinson, tổng giám đốc của Hiệp hội Bán lẻ Anh"},
+  "Linda Ellett": {"vi": "người phụ trách mảng tiêu dùng, bán lẻ và giải trí của KPMG tại Anh"},
+  "Ellett": {"vi": "Linda Ellett, chuyên gia bán lẻ của KPMG tại Anh"},
+  "Christmas": {"vi": "lễ Giáng sinh"}
+ }
+}

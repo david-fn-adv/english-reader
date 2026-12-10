@@ -1,0 +1,3083 @@
+{
+ "id": "2026-12-11",
+ "domain": "fashion",
+ "title": "Black Friday Fails to Lift British Shoppers",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fashionunited.uk/news/retail/uk-clothing-and-footwear-sales-face-subdued-november-as-black-friday-disappoints/2026120891750",
+  "outlet": "FashionUnited",
+  "author": "Rachel Douglass",
+  "title": "UK clothing and footwear sales face subdued November as Black Friday disappoints",
+  "date": "2026-12-08",
+  "accessed": "2026-12-11",
+  "note": "Single source; FashionUnited reports figures from the BRC-KPMG Retail Sales Monitor. 'Year-on-year' explained as 'compared with the same weeks a year earlier'; 'footwear' rendered as 'shoes'; 'discretionary purchases' as 'things they did not really need'; Dickinson's words given as reported speech; Ellett's 'limited spending appetite' rendered as 'people were less willing to spend'; Ellett's title 'UK head of consumer, retail and leisure' simplified to 'a retail expert at KPMG'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "Black Friday promotions failed to deliver the usual boost; clothing and footwear both slipped in the monthly category rankings",
+    "quote": "Black Friday promotions failed to deliver the usual boost to festive spending, with clothing and footwear both slipping in the monthly category rankings"
+   },
+   {
+    "id": "f2",
+    "text": "BRC-KPMG Retail Sales Monitor: total UK retail sales up 0.6% year-on-year in the four weeks to November 28",
+    "quote": "total UK retail sales increased by 0.6 percent year-on-year in the four weeks to November 28"
+   },
+   {
+    "id": "f3",
+    "text": "down from 1.4% growth in November 2025; below the 12-month average of 1.4%",
+    "quote": "down from 1.4 percent growth in November 2025 and below the 12-month average of 1.4 percent"
+   },
+   {
+    "id": "f4",
+    "text": "non-food sales down 1.1%, compared with growth of 0.1% a year earlier",
+    "quote": "Non-food sales declined by 1.1 percent, compared with growth of 0.1 percent a year earlier."
+   },
+   {
+    "id": "f5",
+    "text": "in-store non-food sales down 2.6%; online sales up 0.8%",
+    "quote": "In-store non-food sales fell by 2.6 percent, while online sales increased by 0.8 percent."
+   },
+   {
+    "id": "f6",
+    "text": "share of non-food purchases made online 45.3%, up from 44.6% in November 2025",
+    "quote": "The proportion of non-food purchases made online also rose to 45.3 percent, up from 44.6 percent in November 2025."
+   },
+   {
+    "id": "f7",
+    "text": "clothing fifth in November, from fourth in October, tenth (number 10) a year earlier",
+    "quote": "Clothing ranked fifth among retail categories in November, slipping from fourth place in October but improving on its tenth-place position a year earlier."
+   },
+   {
+    "id": "f8",
+    "text": "footwear seventh from fifth in October, same as November 2025",
+    "quote": "Footwear fell to seventh from fifth in October, remaining level with its November 2025 ranking."
+   },
+   {
+    "id": "f9",
+    "text": "Helen Dickinson, BRC chief executive: Black Friday deals not enough for usual boost; high cost of living, shoppers cautious, food first, non-food struggling",
+    "quote": "Black Friday deals weren’t enough to give November its usual boost. The high cost of living meant shoppers remained cautious, prioritising food"
+   },
+   {
+    "id": "f10",
+    "text": "Linda Ellett, KPMG UK head of consumer, retail and leisure: beauty products and children's clothing and toys among few categories to grow",
+    "quote": "beauty products and children's clothing and toys were among the few categories to record growth"
+   },
+   {
+    "id": "f11",
+    "text": "higher interest rates and energy prices limited spending appetite; more pressure on retailers ahead of Christmas",
+    "quote": "higher interest rates and energy prices had also limited spending appetite across the sector, increasing pressure on retailers ahead of Christmas"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.918,
+  "effective": 0.952,
+  "tokens": 449,
+  "new_core": 9
+ },
+ "vocab": [
+  "slide",
+  "slide down",
+  "beneath",
+  "toy",
+  "sink",
+  "examination",
+  "twist",
+  "seventh",
+  "observation",
+  "at the end of",
+  "such as",
+  "compared with",
+  "according to",
+  "as a result",
+  "because of"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Black",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "Friday",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "Fails",
+      "l": "fail",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Lift",
+      "l": "lift",
+      "k": "known"
+     },
+     {
+      "w": "British",
+      "l": "british",
+      "k": "known"
+     },
+     {
+      "w": "Shoppers",
+      "k": "name"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Black",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "Friday",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "shopping",
+      "l": "shopping",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "at the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "end",
+      "l": "at the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "at the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "nsp": 1,
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Stores",
+      "l": "store",
+      "k": "known"
+     },
+     {
+      "w": "offer",
+      "l": "offer",
+      "k": "known"
+     },
+     {
+      "w": "large",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "discounts",
+      "nsp": 1,
+      "l": "discount",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "start",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "buy",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "gifts",
+      "nsp": 1,
+      "l": "gift",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "deals",
+      "l": "deal",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "bring",
+      "l": "bring",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "usual",
+      "l": "usual",
+      "k": "known"
+     },
+     {
+      "w": "boost",
+      "l": "boost",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United Kingdom",
+      "k": "name"
+     },
+     {
+      "w": "Kingdom",
+      "nsp": 1,
+      "n": "United Kingdom",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "growth",
+      "l": "growth",
+      "k": "known"
+     },
+     {
+      "w": "slid",
+      "l": "slide",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "nsp": 1,
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shoes",
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": "both",
+      "l": "both",
+      "k": "known"
+     },
+     {
+      "w": "slid",
+      "l": "slide down",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "down",
+      "l": "slide down",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "monthly",
+      "l": "monthly",
+      "k": "known"
+     },
+     {
+      "w": "list",
+      "l": "list",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "shop",
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": "categories",
+      "nsp": 1,
+      "l": "category",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "BRC-KPMG",
+      "k": "name"
+     },
+     {
+      "w": "Retail",
+      "l": "retail",
+      "k": "known"
+     },
+     {
+      "w": "Sales",
+      "k": "name"
+     },
+     {
+      "w": "Monitor",
+      "nsp": 1,
+      "l": "monitor",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "looks",
+      "l": "look",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "British",
+      "l": "british",
+      "k": "known"
+     },
+     {
+      "w": "shops",
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": "every",
+      "l": "every",
+      "k": "known"
+     },
+     {
+      "w": "month",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "four",
+      "l": "four",
+      "k": "known"
+     },
+     {
+      "w": "weeks",
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "28",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "retail",
+      "l": "retail",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "grew",
+      "l": "grow",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "0.6",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "compares",
+      "l": "compare",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "weeks",
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "growth",
+      "l": "growth",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "1.4",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "months",
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "1.4",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "result",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "sat",
+      "l": "sit",
+      "k": "known"
+     },
+     {
+      "w": "beneath",
+      "l": "beneath",
+      "k": "core"
+     },
+     {
+      "w": "both",
+      "l": "both",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "nsp": 1,
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "non-food",
+      "l": "non-food",
+      "k": "known"
+     },
+     {
+      "w": "goods",
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "weaker",
+      "nsp": 1,
+      "l": "weak",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Non-food",
+      "l": "non-food",
+      "k": "known"
+     },
+     {
+      "w": "means",
+      "l": "mean",
+      "k": "known"
+     },
+     {
+      "w": "everything",
+      "l": "everything",
+      "k": "known"
+     },
+     {
+      "w": "except",
+      "l": "except",
+      "k": "known"
+     },
+     {
+      "w": "food",
+      "nsp": 1,
+      "l": "food",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "such",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "clothes",
+      "nsp": 1,
+      "l": "clothes",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "shoes",
+      "nsp": 1,
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "toys",
+      "l": "toy",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "beauty",
+      "l": "beauty",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "nsp": 1,
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "sank",
+      "l": "sink",
+      "k": "core"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "1.1",
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "grown",
+      "l": "grow",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "0.1",
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "shops",
+      "nsp": 1,
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "non-food",
+      "l": "non-food",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "sank",
+      "l": "sink",
+      "k": "core"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "further",
+      "nsp": 1,
+      "l": "far",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "2.6",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Online",
+      "l": "online",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "nsp": 1,
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "climbed",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "0.8",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "45.3",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "non-food",
+      "l": "non-food",
+      "k": "known"
+     },
+     {
+      "w": "purchases",
+      "l": "purchase",
+      "k": "known"
+     },
+     {
+      "w": "happen",
+      "l": "happen",
+      "k": "known"
+     },
+     {
+      "w": "online",
+      "nsp": 1,
+      "l": "online",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "figure",
+      "l": "figure",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "44.6",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "closer",
+      "l": "close",
+      "k": "known"
+     },
+     {
+      "w": "examination",
+      "l": "examination",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "list",
+      "l": "list",
+      "k": "known"
+     },
+     {
+      "w": "shows",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "category",
+      "l": "category",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "nsp": 1,
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "came",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "fifth",
+      "l": "fifth",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "nsp": 1,
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "slid",
+      "l": "slide",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "fourth",
+      "l": "fourth",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "nsp": 1,
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "twist",
+      "nsp": 1,
+      "l": "twist",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "number",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "10",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "list",
+      "nsp": 1,
+      "l": "list",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "compared",
+      "l": "compared with",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "compared with",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "actually",
+      "l": "actually",
+      "k": "known"
+     },
+     {
+      "w": "climbed",
+      "nsp": 1,
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shoes",
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": "slid",
+      "l": "slide",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "fifth",
+      "l": "fifth",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "seventh",
+      "l": "seventh",
+      "k": "core"
+     },
+     {
+      "w": "place",
+      "nsp": 1,
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "seventh",
+      "l": "seventh",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "examination",
+      "l": "examination",
+      "k": "core"
+     },
+     {
+      "w": "shows",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Helen",
+      "n": "Helen Dickinson",
+      "k": "name"
+     },
+     {
+      "w": "Dickinson",
+      "n": "Helen Dickinson",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "chief",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "executive",
+      "l": "executive",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "BRC",
+      "nsp": 1,
+      "n": "BRC",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "She",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "Black",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "Friday",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "deals",
+      "l": "deal",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "enough",
+      "l": "enough",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "give",
+      "l": "give",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "usual",
+      "l": "usual",
+      "k": "known"
+     },
+     {
+      "w": "boost",
+      "nsp": 1,
+      "l": "boost",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "Dickinson",
+      "nsp": 1,
+      "n": "Dickinson",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "living",
+      "l": "living",
+      "k": "known"
+     },
+     {
+      "w": "kept",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "shoppers",
+      "l": "shopper",
+      "k": "known"
+     },
+     {
+      "w": "careful",
+      "nsp": 1,
+      "l": "careful",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "put",
+      "l": "put",
+      "k": "known"
+     },
+     {
+      "w": "food",
+      "l": "food",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "bought",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "things",
+      "l": "thing",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "really",
+      "l": "really",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "nsp": 1,
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "As",
+      "l": "as a result",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "as a result",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "result",
+      "nsp": 1,
+      "l": "as a result",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "non-food",
+      "l": "non-food",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "hard",
+      "l": "hard",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Linda",
+      "n": "Linda Ellett",
+      "k": "name"
+     },
+     {
+      "w": "Ellett",
+      "n": "Linda Ellett",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "retail",
+      "l": "retail",
+      "k": "known"
+     },
+     {
+      "w": "expert",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "KPMG",
+      "n": "KPMG",
+      "k": "name"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United Kingdom",
+      "k": "name"
+     },
+     {
+      "w": "Kingdom",
+      "nsp": 1,
+      "n": "United Kingdom",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "She",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "observation",
+      "l": "observation",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "few",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "categories",
+      "l": "category",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "grew",
+      "nsp": 1,
+      "l": "grow",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Beauty",
+      "l": "beauty",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "nsp": 1,
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Children",
+      "nsp": 1,
+      "l": "child",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "toys",
+      "l": "toy",
+      "k": "core"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "nsp": 1,
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "parents",
+      "l": "parent",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "paid",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "toys",
+      "l": "toy",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "outfits",
+      "l": "outfit",
+      "k": "core"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "children",
+      "nsp": 1,
+      "l": "child",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Ellett",
+      "n": "Ellett",
+      "k": "name"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "observation",
+      "nsp": 1,
+      "l": "observation",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "interest",
+      "l": "interest",
+      "k": "known"
+     },
+     {
+      "w": "rates",
+      "l": "rate",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "energy",
+      "l": "energy",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "put",
+      "l": "put",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "strain",
+      "l": "strain",
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "nsp": 1,
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Because",
+      "l": "because of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "because of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "nsp": 1,
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": "willing",
+      "l": "willing",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "spend",
+      "l": "spend",
+      "k": "known"
+     },
+     {
+      "w": "across",
+      "l": "across",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "market",
+      "nsp": 1,
+      "l": "market",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "adds",
+      "l": "add",
+      "k": "known"
+     },
+     {
+      "w": "pressure",
+      "l": "pressure",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "retailers",
+      "l": "retailer",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": "Christmas",
+      "nsp": 1,
+      "n": "Christmas",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "picture",
+      "l": "picture",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "fashion",
+      "l": "fashion",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "simple",
+      "nsp": 1,
+      "l": "simple",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "beneath",
+      "l": "beneath",
+      "k": "core"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "nsp": 1,
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "but",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "twist",
+      "l": "twist",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "ago",
+      "nsp": 1,
+      "l": "ago",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "strain",
+      "l": "strain",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "high",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "nsp": 1,
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shops",
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "watch",
+      "l": "watch",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "weeks",
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": "Christmas",
+      "n": "Christmas",
+      "k": "name"
+     },
+     {
+      "w": "closely",
+      "nsp": 1,
+      "l": "closely",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "lift": {
+   "ipa": "lɪft",
+   "pos": "v",
+   "en": "to make something go up or become stronger",
+   "vi": "nâng lên, làm khởi sắc",
+   "band": 3
+  },
+  "british": {
+   "ipa": "ˈbrɪtɪʃ",
+   "pos": "adj",
+   "en": "of the United Kingdom or from there",
+   "vi": "thuộc nước Anh",
+   "band": 1
+  },
+  "gift": {
+   "ipa": "ɡɪft",
+   "pos": "n",
+   "en": "something you give to a person, for example on a special day",
+   "vi": "quà tặng",
+   "band": 2
+  },
+  "boost": {
+   "ipa": "bust",
+   "pos": "n",
+   "en": "help that makes something grow or get stronger",
+   "vi": "cú hích, sự thúc đẩy",
+   "band": 3
+  },
+  "slide": {
+   "ipa": "slaɪd",
+   "pos": "v",
+   "en": "to go down slowly to a lower level or place",
+   "vi": "tụt xuống, trượt xuống",
+   "band": 4
+  },
+  "slide down": {
+   "ipa": "slaɪd daʊn",
+   "pos": "phr",
+   "en": "to move down to a lower place on a list",
+   "vi": "tụt xuống (thứ hạng)",
+   "band": 4
+  },
+  "list": {
+   "ipa": "lɪst",
+   "pos": "n",
+   "en": "a number of names or things written one after another",
+   "vi": "danh sách",
+   "band": 1
+  },
+  "category": {
+   "ipa": "ˈkætəˌɡɔri",
+   "pos": "n",
+   "en": "a group of things that are of the same kind",
+   "vi": "nhóm hàng, hạng mục",
+   "band": 2
+  },
+  "monitor": {
+   "ipa": "ˈmɑnətɚ",
+   "pos": "name",
+   "en": "a report that watches and measures something over time",
+   "vi": "bản theo dõi (tên báo cáo)",
+   "band": 3
+  },
+  "beneath": {
+   "ipa": "bɪˈniθ",
+   "pos": "prep",
+   "en": "under; at a lower level than",
+   "vi": "dưới, thấp hơn",
+   "band": 4
+  },
+  "non-food": {
+   "ipa": "ˈnɑnˈfud",
+   "pos": "adj",
+   "en": "not food; used for goods like clothes and toys",
+   "vi": "phi thực phẩm (hàng không phải đồ ăn)"
+  },
+  "except": {
+   "ipa": "ɪkˈsɛpt",
+   "pos": "conj",
+   "en": "but not; apart from",
+   "vi": "ngoại trừ",
+   "band": 1
+  },
+  "toy": {
+   "ipa": "tɔɪ",
+   "pos": "n",
+   "en": "a thing that children play with",
+   "vi": "đồ chơi",
+   "band": 4
+  },
+  "sink": {
+   "ipa": "sɪŋk",
+   "pos": "v",
+   "en": "to go down to a lower level",
+   "vi": "giảm mạnh, chìm xuống",
+   "band": 4
+  },
+  "purchase": {
+   "ipa": "ˈpɝtʃəs",
+   "pos": "n",
+   "en": "something that you buy",
+   "vi": "món hàng mua, lần mua",
+   "band": 2
+  },
+  "examination": {
+   "ipa": "ɪɡˌzæməˈneɪʃən",
+   "pos": "n",
+   "en": "a careful look at something to learn more about it",
+   "vi": "sự xem xét kỹ",
+   "band": 4
+  },
+  "fifth": {
+   "ipa": "fɪfθ",
+   "pos": "adj",
+   "en": "number 5 in order",
+   "vi": "thứ năm (thứ tự)",
+   "band": 2
+  },
+  "fourth": {
+   "ipa": "fɔrθ",
+   "pos": "adj",
+   "en": "number 4 in order",
+   "vi": "thứ tư (thứ tự)",
+   "band": 2
+  },
+  "twist": {
+   "ipa": "twɪst",
+   "pos": "n",
+   "en": "a change or fact that you did not expect",
+   "vi": "điểm bất ngờ, khúc ngoặt",
+   "band": 4
+  },
+  "actually": {
+   "ipa": "ˈækˌtʃuəli",
+   "pos": "adv",
+   "en": "in fact; used to say what is really true",
+   "vi": "thật ra, thực tế là",
+   "band": 1
+  },
+  "seventh": {
+   "ipa": "ˈsɛvənθ",
+   "pos": "adj",
+   "en": "number 7 in order",
+   "vi": "thứ bảy (thứ tự)",
+   "band": 4
+  },
+  "observation": {
+   "ipa": "ˌɑbzɚˈveɪʃən",
+   "pos": "n",
+   "en": "something you say about what you have seen or noticed",
+   "vi": "nhận xét",
+   "band": 4
+  },
+  "child": {
+   "ipa": "tʃaɪld",
+   "pos": "n",
+   "en": "a young boy or girl",
+   "vi": "đứa trẻ, trẻ em",
+   "band": 1
+  },
+  "energy": {
+   "ipa": "ˈɛnɚdʒi",
+   "pos": "n",
+   "en": "power from gas, oil or electricity used for heat and light",
+   "vi": "năng lượng (điện, khí đốt)",
+   "band": 1
+  },
+  "willing": {
+   "ipa": "ˈwɪlɪŋ",
+   "pos": "adj",
+   "en": "happy or ready to do something",
+   "vi": "sẵn lòng",
+   "band": 2
+  },
+  "closely": {
+   "ipa": "ˈkloʊsli",
+   "pos": "adv",
+   "en": "carefully and with a lot of attention",
+   "vi": "kỹ, sát sao",
+   "band": 3
+  }
+ },
+ "names": {
+  "Black Friday": {
+   "vi": "ngày giảm giá lớn cuối tháng 11, sau Lễ Tạ ơn của Mỹ"
+  },
+  "United Kingdom": {
+   "vi": "Vương quốc Anh"
+  },
+  "BRC": {
+   "vi": "Hiệp hội Bán lẻ Anh (British Retail Consortium)"
+  },
+  "KPMG": {
+   "vi": "công ty kiểm toán và tư vấn lớn"
+  },
+  "Helen Dickinson": {
+   "vi": "tổng giám đốc (CEO) của Hiệp hội Bán lẻ Anh"
+  },
+  "Dickinson": {
+   "vi": "Helen Dickinson, tổng giám đốc của Hiệp hội Bán lẻ Anh"
+  },
+  "Linda Ellett": {
+   "vi": "người phụ trách mảng tiêu dùng, bán lẻ và giải trí của KPMG tại Anh"
+  },
+  "Ellett": {
+   "vi": "Linda Ellett, chuyên gia bán lẻ của KPMG tại Anh"
+  },
+  "Christmas": {
+   "vi": "lễ Giáng sinh"
+  }
+ }
+}
