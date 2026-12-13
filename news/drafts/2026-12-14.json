@@ -1,0 +1,174 @@
+{
+  "id": "2026-12-14",
+  "domain": "business",
+  "title": "Panic Buying Gives Costco a Record Month",
+  "source": {
+    "url": "https://fortune.com/2026/12/09/costco-record-sales-emergency-preparation-technology-outages-doomsday-fears/",
+    "outlet": "Fortune",
+    "author": "Preston Fore",
+    "title": "‘When all this end-of-the-world stuff starts to pick up, people go to Costco’: Panic spurs record sales as shoppers stockpile",
+    "date": "2026-12-09",
+    "accessed": "2026-12-14",
+    "note": "Single source. Out-of-level words rendered: 'generators' as 'backup machines that make electricity'; 'analyst' as 'expert'; 'warehouses' as 'stores'; 'onset of the pandemic' as 'when a new illness spread around the world'; 'outage' as 'stopped working'; 'pallets' as 'piles'; 'stockpile' as 'stock up'. Comparable-sales percentages (8.7%, 8.1%, 6%-7%) not used: the source does not state the comparison period. 'rotisserie chicken' rendered as 'a hot chicken, ready to eat'; Bellinger's 'count on them' quote paraphrased in reported speech; 'anytime' paraphrases 'always' (f16).",
+    "figures": [
+      {
+        "id": "f1",
+        "text": "November global net sales $26.45 billion, highest four-week total in company history",
+        "quote": "Costco’s global net sales for November hit $26.45 billion—the highest four-week total in the company’s history"
+      },
+      {
+        "id": "f2",
+        "text": "Mizuho analyst David Bellinger says growth has panic buying to thank",
+        "quote": "Mizuho analyst David Bellinger says that growth has panic buying to thank."
+      },
+      {
+        "id": "f3",
+        "text": "Bellinger: end-of-the-world stuff, people go to Costco and stock up",
+        "quote": "when all this end-of-the-world stuff starts to pick up, people go to Costco and people stock up."
+      },
+      {
+        "id": "f4",
+        "text": "wave began in the final week of October; more people came to stores",
+        "quote": "The latest wave of buying began in the final week of October, when Costco stores saw an influx of foot traffic"
+      },
+      {
+        "id": "f5",
+        "text": "not just Halloween candy: water, canned goods, batteries, generators",
+        "quote": "consumers weren’t just shopping for Halloween candy—they were stocking up on water, canned goods, batteries, and even generators."
+      },
+      {
+        "id": "f6",
+        "text": "British government campaign: water, food, cash for three days without essential services",
+        "quote": "urging households to keep enough water, shelf-stable food, and cash on hand to get through three days without essential services"
+      },
+      {
+        "id": "f7",
+        "text": "Pentagon: major military bases in continental U.S. to sustain essential operations on their own for at least 90 days",
+        "quote": "requiring major military installations in the continental U.S. to sustain essential operations independently for at least 90 days."
+      },
+      {
+        "id": "f8",
+        "text": "Costco told Bloomberg: buying seemingly in response to concerns on social media",
+        "quote": "the buying was “seemingly in response to a variety of concerns on social media.”"
+      },
+      {
+        "id": "f9",
+        "text": "trend continued into November; firm raised Costco's price target",
+        "quote": "that trend continued into the few weeks of November—and led his firm to raise Costco’s price target."
+      },
+      {
+        "id": "f10",
+        "text": "Mizuho note: Microsoft Outlook outage, ground stoppage of all U.S. airline flights, worries on social media",
+        "quote": "“Consumer anxiety following the Microsoft Outlook outage, the ground stoppage for all"
+      },
+      {
+        "id": "f10b",
+        "text": "(continued) U.S. airline flights and social media concerns",
+        "quote": "U.S. airline flights, and apocalyptic concerns flaring up across social media have all"
+      },
+      {
+        "id": "f11",
+        "text": "Nov 16 note: 21 of 26 generators sold online were sold out",
+        "quote": "Mizuho wrote in a November 16 research note. “As of last night, 21 of the 26 high-ticket generators the company offers online were sold out.”"
+      },
+      {
+        "id": "f12",
+        "text": "stock up about 20% in second half of this year",
+        "quote": "Costco’s stock is up roughly 20% in the second half of this year."
+      },
+      {
+        "id": "f13",
+        "text": "early 2020: pandemic panic buying; piles of toilet paper gone within minutes",
+        "quote": "early 2020, when the onset of the pandemic triggered a wave of panic buying. Costco warehouses saw pallets of toilet paper disappear within minutes"
+      },
+      {
+        "id": "f14",
+        "text": "Walmart, Sam's Club, Home Depot, Lowe's also saw more buying of emergency supplies",
+        "quote": "Other retailers, including Walmart and its warehouse-club subsidiary Sam’s Club, as well as home improvement chains Home Depot and Lowe’s, also saw increased activity"
+      },
+      {
+        "id": "f15",
+        "text": "Costco No. 13 on Fortune 500; bulk goods, reliability and familiarity",
+        "quote": "Costco, which sits as No. 13 on the Fortune 500, may have a particular advantage: its emphasis on bulk goods"
+      },
+      {
+        "id": "f16",
+        "text": "Bellinger: rotisserie chicken, 40-pack of waters, annual membership fee",
+        "quote": "You can always count on them to get your rotisserie chicken or your 40-pack of waters."
+      },
+      {
+        "id": "f16b",
+        "text": "comfort level: pay annual membership fee and count on them",
+        "quote": "it’s almost like a comfort level [of] I pay my annual membership fee and I can count on them.”"
+      },
+      {
+        "id": "f17",
+        "text": "last month Bellinger saw a line of members outside before doors opened; some for emergency supplies, others for Pokémon cards",
+        "quote": "a line of members waiting outside before the doors even opened. Some were there to stock up on emergency supplies; others were hoping to get their hands on Pokémon cards"
+      },
+      {
+        "id": "f18",
+        "text": "Bellinger: both, but more the panic buying lately",
+        "quote": "“I think it’s both. I think it’s more the panic buying lately.”"
+      },
+      {
+        "id": "f19",
+        "text": "first rush appears to have slowed, but underlying worries may not go away",
+        "quote": "While the initial rush appears to have subsided, the underlying anxieties driving consumers to stock up may not be going away."
+      },
+      {
+        "id": "f20",
+        "text": "Costco to report results on Thursday, Dec. 10",
+        "quote": "The company is set to report its fiscal Q1 2027 earnings on Thursday, Dec. 10."
+      }
+    ]
+  },
+  "paragraphs": [
+    "Costco had its best month ever in November. Its sales around the world reached 26.45 billion dollars. That is the highest total for four weeks in the history of the company. According to David Bellinger, an expert at the bank Mizuho, the reason is panic. When people worry, they buy more. \"When all this end-of-the-world stuff starts to pick up, people go to Costco and people stock up,\" he said.",
+    "The latest wave of buying began in the last week of October. More people came to the stores than usual. It was the week of Halloween, but shoppers were not only buying Halloween candy. Besides candy, they also bought water, canned food, batteries and even backup machines that make electricity.",
+    "There were many reasons to worry. That same week, the British government asked families to keep enough water, food and cash to live for three days without important services. The Pentagon also told large military bases in the United States to be ready to work on their own for at least 90 days. Costco said the buying seemed to be a response to many worries on social media.",
+    "Technology also failed people. Microsoft Outlook, an email service, stopped working. All flights by American airlines were held on the ground for a time. On November 16, Mizuho wrote that 21 of the 26 backup machines that Costco sold online were sold out. The wave continued into November, and Mizuho raised its target for the price of Costco's shares. The shares have climbed about 20 percent in the second half of this year.",
+    "For many Americans, this panic feels familiar. It is like early 2020, when a new illness spread around the world. In those days, piles of toilet paper disappeared from Costco stores within minutes. As soon as workers put out new piles, shoppers took the toilet paper away.",
+    "Other stores, such as Walmart, Sam's Club, Home Depot and Lowe's, also sold more emergency supplies. Nevertheless, Costco may have a special advantage. It is number 13 on the Fortune 500 list, and it sells goods in large amounts. Its customers are loyal. According to Bellinger, you can always count on Costco to have a hot chicken, ready to eat, or a 40-pack of water bottles. Members pay a fee every year, so they feel they can count on the store anytime. In his words, it is almost like a comfort level. People know they can shop there anytime.",
+    "Last month, Bellinger visited a Costco. He found a line of members outside before the doors even opened. Some wanted emergency supplies. Others hoped to buy Pokémon cards, which also bring crowds. Which was the bigger reason? \"I think it's both,\" he said. \"I think it's more the panic buying lately.\"",
+    "The first rush now seems to be over. Nevertheless, the worries behind the panic may not go away. Costco was set to report its results on Thursday, December 10."
+  ],
+  "names": {
+    "Costco": {
+      "vi": "chuỗi siêu thị bán sỉ lớn của Mỹ, khách phải mua thẻ thành viên"
+    },
+    "David Bellinger": {
+      "vi": "chuyên gia phân tích cổ phiếu của ngân hàng Mizuho"
+    },
+    "Bellinger": {
+      "vi": "David Bellinger, chuyên gia phân tích của ngân hàng Mizuho"
+    },
+    "Mizuho": {
+      "vi": "tập đoàn ngân hàng lớn của Nhật Bản"
+    },
+    "Pentagon": {
+      "vi": "Lầu Năm Góc — Bộ Quốc phòng Mỹ"
+    },
+    "Microsoft Outlook": {
+      "vi": "dịch vụ thư điện tử (email) của hãng Microsoft"
+    },
+    "Walmart": {
+      "vi": "chuỗi siêu thị lớn nhất nước Mỹ"
+    },
+    "Sam's Club": {
+      "vi": "chuỗi siêu thị bán sỉ của Walmart, đối thủ của Costco"
+    },
+    "Home Depot": {
+      "vi": "chuỗi cửa hàng đồ sửa chữa nhà cửa của Mỹ"
+    },
+    "Lowe's": {
+      "vi": "chuỗi cửa hàng đồ sửa chữa nhà cửa của Mỹ"
+    },
+    "Fortune 500": {
+      "vi": "danh sách 500 công ty lớn nhất nước Mỹ do tạp chí Fortune xếp hạng"
+    },
+    "Pokémon": {
+      "vi": "thương hiệu trò chơi và thẻ bài sưu tầm của Nhật Bản"
+    }
+  }
+}
