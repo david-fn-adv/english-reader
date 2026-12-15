@@ -1,0 +1,3365 @@
+{
+ "id": "2026-12-16",
+ "domain": "travel",
+ "title": "Delta Cuts Routes and Bets Travelers Will Keep Paying More",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/13/delta-air-lines-route-cuts-higher-fares-strategy/",
+  "outlet": "Fortune",
+  "author": "Steven John",
+  "title": "Delta is cutting routes and betting fliers will keep paying higher fares—while United grows 3 times as fast",
+  "date": "2026-12-13",
+  "accessed": "2026-12-16",
+  "note": "Single source. Left out: American Airlines as largest by seat capacity (OAG), the Iran war and oil prices, the Dec. 1 filing date, Bastian's January remark on low-cost carriers, the named returning routes (Detroit–Pensacola, Minneapolis–Marquette) and LaGuardia routes, Sorensen's detailed conditions. 'Being sued' renders 'faces a proposed class action'. 'About three times as fast' follows the headline. 'By daily flights' renders 'by daily aircraft movements'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "Delta dropped 19 nonstop routes in recent months (Simple Flying analysis of Cirium schedule data); 11 domestic incl. Atlanta–Santa Barbara, New York JFK–Palm Springs",
+    "quote": "Delta Air Lines has dropped 19 nonstop routes from its schedule in recent months, according to Simple Flying’s analysis of Cirium schedule data. Eleven are domestic"
+   },
+   {
+    "id": "f2",
+    "text": "the other eight international, incl. New York JFK–Brussels and JFK to Caribbean islands incl. Jamaica and Antigua",
+    "quote": "The other eight are international, including New York JFK to Brussels and JFK service to Caribbean islands, including Jamaica and Antigua."
+   },
+   {
+    "id": "f3",
+    "text": "Delta daily flights up 1.8% vs 6.1% at United Airlines; still growing, slowly",
+    "quote": "Simple Flying puts Delta’s increase in daily flights at 1.8%, against 6.1% at United Airlines."
+   },
+   {
+    "id": "f4",
+    "text": "headline: United grows 3 times as fast",
+    "quote": "Delta is cutting routes and betting fliers will keep paying higher fares—while United grows 3 times as fast"
+   },
+   {
+    "id": "f5",
+    "text": "United pushed Delta from second to third among the world's largest airlines by daily aircraft movements",
+    "quote": "That gap was enough for United to push Delta from second to third among the world’s largest airlines by daily aircraft movements."
+   },
+   {
+    "id": "f6",
+    "text": "U.S. airline ticket prices up about 23% year over year as of October (U.S. Travel Association), as the war in Iran pushed oil prices higher",
+    "quote": "U.S. airline ticket prices were up about 23% year over year as of October, according to the U.S. Travel Association, as the war in Iran pushed oil prices higher."
+   },
+   {
+    "id": "f7",
+    "text": "Delta's jet fuel bill jumped roughly 60% in the third quarter",
+    "quote": "Delta’s own jet fuel bill jumped roughly 60% in the third quarter, Fortune reported in October."
+   },
+   {
+    "id": "f8",
+    "text": "proposed class action filed Dec. 1 in federal court in Atlanta alleges Delta fed customer profiles into AI systems to set individualized fares; Delta denies",
+    "quote": "a proposed class action filed Dec. 1 in federal court in Atlanta, which alleges the airline fed customer profiles into AI systems to set individualized fares. Delta denies the claims."
+   },
+   {
+    "id": "f9",
+    "text": "experts: Delta isn't retreating; strategy is fly where the profit is and bet customers keep paying",
+    "quote": "Delta isn’t retreating at all. The route cuts, the slow growth, and the higher fares all point to the same strategy: Fly where the profit is"
+   },
+   {
+    "id": "f10",
+    "text": "Henry Harteveldt, airline industry analyst, president of Atmosphere Research Group: 'Airlines fly for profit, not pride'; they routinely adjust route networks",
+    "quote": "“Airlines fly for profit, not pride,” says Henry Harteveldt, an airline industry analyst and president of the Atmosphere Research Group."
+   },
+   {
+    "id": "f11",
+    "text": "adjustments more intense with expensive jet fuel; not unusual, pragmatic",
+    "quote": "Network route adjustments have become even more intense in the current environment of expensive jet fuel. Delta’s network adjustments aren’t unusual. If anything, they’re pragmatic."
+   },
+   {
+    "id": "f12",
+    "text": "longer-term shifts: more premium cabin seats, loyalty revenue, shrinking low-cost competitors",
+    "quote": "longer-term shifts: a push to sell more premium cabin seats, hopes pinned on loyalty revenue, and the shrinking of low-cost competitors"
+   },
+   {
+    "id": "f13",
+    "text": "premium ticket revenue rose 18% in the September quarter to $6.82 billion, edging past main cabin revenue",
+    "quote": "Delta’s premium ticket revenue rose 18% in the September quarter to $6.82 billion, edging past its main cabin revenue."
+   },
+   {
+    "id": "f14",
+    "text": "other factors: local employment, dining scenes, hotel rooms, entertainment venues, theme parks",
+    "quote": "changes to its cultural and dining scenes; as well as the addition or loss of hotel rooms, entertainment venues and activities, and tourist attractions such as theme parks"
+   },
+   {
+    "id": "f15",
+    "text": "CEO Ed Bastian: higher fares could stick even if fuel prices fall, as long as demand holds",
+    "quote": "Bastian has said higher fares could stick even if fuel prices fall, as long as demand holds."
+   },
+   {
+    "id": "f16",
+    "text": "some routes not gone for good: Detroit–Pensacola and Minneapolis–Marquette return as summer-seasonal service in June 2027",
+    "quote": "Detroit to Pensacola and Minneapolis to Marquette return as summer-seasonal service in June 2027"
+   },
+   {
+    "id": "f17",
+    "text": "Jay Sorensen, president of IdeaWorksCompany, a travel and airline marketing and analysis firm: every airline adjusts based on how well a route performs",
+    "quote": "Jay Sorensen, the president of IdeaWorksCompany, a travel and airline marketing and analysis firm"
+   },
+   {
+    "id": "f18",
+    "text": "a route at the bottom of the pile is cut unless timing/pricing changes can improve it or there is a strategic reason such as combating a competitor",
+    "quote": "“If a route is at the bottom of pile performance-wise,” Sorensen continues, “it will be cut conditioned upon these issues"
+   },
+   {
+    "id": "f19",
+    "text": "Sorensen expects demand to hold through 2027, subject to bad economic news or a stock market correction; even the wealthy will cut back",
+    "quote": "Sorensen expects current demand to hold through 2027, “subject to bad economic news or a stock market correction."
+   },
+   {
+    "id": "f20",
+    "text": "Robert Mann, veteran airline economist, president of consultancy R.W. Mann & Co.: remains to be seen how long higher fares have no effect on demand",
+    "quote": "Not everyone agrees. Robert Mann, a veteran airline economist and president of consultancy R.W. Mann & Co."
+   },
+   {
+    "id": "f21",
+    "text": "Mann: who will choose a trip to Disney World this winter when their primary need is to heat the house",
+    "quote": "“How many of those aspiring to travel this winter will choose a trip to Disney World, when their primary need is to heat the house?”"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.926,
+  "effective": 0.963,
+  "tokens": 489,
+  "new_core": 8
+ },
+ "vocab": [
+  "shed",
+  "peer",
+  "sue",
+  "modify",
+  "cabin",
+  "venue",
+  "evaluation",
+  "consultant",
+  "according to",
+  "such as",
+  "depend on",
+  "even if",
+  "as long as",
+  "cut back"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "Cuts",
+      "k": "name"
+     },
+     {
+      "w": "Routes",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Bets",
+      "k": "name"
+     },
+     {
+      "w": "Travelers",
+      "k": "name"
+     },
+     {
+      "w": "Will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "Keep",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "Paying",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "More",
+      "l": "more",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Delta",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "Air",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "Lines",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "cutting",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "nsp": 1,
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "recent",
+      "l": "recent",
+      "k": "known"
+     },
+     {
+      "w": "months",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "shed",
+      "l": "shed",
+      "k": "core"
+     },
+     {
+      "w": "19",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "direct",
+      "l": "direct",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "schedule",
+      "nsp": 1,
+      "l": "schedule",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "according",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "website",
+      "l": "website",
+      "k": "known"
+     },
+     {
+      "w": "Simple",
+      "n": "Simple Flying",
+      "k": "name"
+     },
+     {
+      "w": "Flying",
+      "nsp": 1,
+      "n": "Simple Flying",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "these",
+      "nsp": 1,
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "11",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "domestic",
+      "nsp": 1,
+      "l": "domestic",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "such",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "New",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "York",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Palm",
+      "n": "Palm Springs",
+      "k": "name"
+     },
+     {
+      "w": "Springs",
+      "nsp": 1,
+      "n": "Palm Springs",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "eight",
+      "l": "eight",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "international",
+      "nsp": 1,
+      "l": "international",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "include",
+      "l": "include",
+      "k": "known"
+     },
+     {
+      "w": "New",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "York",
+      "n": "New York",
+      "k": "name"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Brussels",
+      "nsp": 1,
+      "n": "Brussels",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "growing",
+      "nsp": 1,
+      "l": "grow",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "but",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "slowly",
+      "l": "slowly",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "peers",
+      "nsp": 1,
+      "l": "peer",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Simple",
+      "n": "Simple Flying",
+      "k": "name"
+     },
+     {
+      "w": "Flying",
+      "n": "Simple Flying",
+      "k": "name"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "number",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "daily",
+      "l": "daily",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "rose",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "1.8",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "At",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "peer",
+      "l": "peer",
+      "k": "core"
+     },
+     {
+      "w": "United",
+      "n": "United Airlines",
+      "k": "name"
+     },
+     {
+      "w": "Airlines",
+      "nsp": 1,
+      "n": "United Airlines",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "number",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "rose",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "6.1",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "three",
+      "l": "three",
+      "k": "known"
+     },
+     {
+      "w": "times",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "fast",
+      "nsp": 1,
+      "l": "fast",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "gap",
+      "l": "gap",
+      "k": "known"
+     },
+     {
+      "w": "let",
+      "l": "let",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United",
+      "k": "name"
+     },
+     {
+      "w": "push",
+      "l": "push",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "third",
+      "l": "third",
+      "k": "known"
+     },
+     {
+      "w": "among",
+      "l": "among",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "world",
+      "nsp": 1,
+      "l": "world",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "largest",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "daily",
+      "l": "daily",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "nsp": 1,
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "keeps",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "raising",
+      "l": "raise",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "nsp": 1,
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "tickets",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "States",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "23",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "earlier",
+      "nsp": 1,
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "according",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "U.S.",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Travel",
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": "Association",
+      "nsp": 1,
+      "n": "U.S. Travel Association",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Delta",
+      "nsp": 1,
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "bill",
+      "l": "bill",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "jet",
+      "l": "jet",
+      "k": "core"
+     },
+     {
+      "w": "fuel",
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": "jumped",
+      "l": "jump",
+      "k": "known"
+     },
+     {
+      "w": "roughly",
+      "l": "roughly",
+      "k": "known"
+     },
+     {
+      "w": "60",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "third",
+      "l": "third",
+      "k": "known"
+     },
+     {
+      "w": "quarter",
+      "nsp": 1,
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "might",
+      "l": "might",
+      "k": "known"
+     },
+     {
+      "w": "look",
+      "l": "look",
+      "k": "known"
+     },
+     {
+      "w": "like",
+      "l": "like",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "trouble",
+      "nsp": 1,
+      "l": "trouble",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "being",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "sued",
+      "l": "sue",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "federal",
+      "l": "federal",
+      "k": "known"
+     },
+     {
+      "w": "court",
+      "l": "court",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Atlanta",
+      "nsp": 1,
+      "n": "Atlanta",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "sue",
+      "l": "sue",
+      "k": "core"
+     },
+     {
+      "w": "claim",
+      "l": "claim",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "used",
+      "l": "use",
+      "k": "known"
+     },
+     {
+      "w": "customer",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "profiles",
+      "l": "profile",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "AI",
+      "n": "AI",
+      "k": "name"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "set",
+      "l": "set",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "different",
+      "l": "different",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "person",
+      "nsp": 1,
+      "l": "person",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "denies",
+      "l": "deny",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "nsp": 1,
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "say",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "trouble",
+      "l": "trouble",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "nsp": 1,
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "fly",
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "profit",
+      "nsp": 1,
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "pride",
+      "nsp": 1,
+      "l": "pride",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Henry",
+      "n": "Henry Harteveldt",
+      "k": "name"
+     },
+     {
+      "w": "Harteveldt",
+      "nsp": 1,
+      "n": "Henry Harteveldt",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "leads",
+      "l": "lead",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Atmosphere",
+      "n": "Atmosphere Research Group",
+      "k": "name"
+     },
+     {
+      "w": "Research",
+      "n": "Atmosphere Research Group",
+      "k": "name"
+     },
+     {
+      "w": "Group",
+      "nsp": 1,
+      "n": "Atmosphere Research Group",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "often",
+      "l": "often",
+      "k": "known"
+     },
+     {
+      "w": "modify",
+      "l": "modify",
+      "k": "core"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "when",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "expect",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "profit",
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "nsp": 1,
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "says",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "With",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "jet",
+      "l": "jet",
+      "k": "core"
+     },
+     {
+      "w": "fuel",
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "expensive",
+      "nsp": 1,
+      "l": "expensive",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "modify",
+      "l": "modify",
+      "k": "core"
+     },
+     {
+      "w": "them",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "nsp": 1,
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "calls",
+      "l": "call",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "nsp": 1,
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "changes",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "practical",
+      "nsp": 1,
+      "l": "practical",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Harteveldt",
+      "n": "Harteveldt",
+      "k": "name"
+     },
+     {
+      "w": "sees",
+      "l": "see",
+      "k": "known"
+     },
+     {
+      "w": "longer-term",
+      "l": "longer-term",
+      "k": "known"
+     },
+     {
+      "w": "reasons",
+      "l": "reason",
+      "k": "known"
+     },
+     {
+      "w": "too",
+      "nsp": 1,
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "wants",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "seats",
+      "l": "seat",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "premium",
+      "l": "premium",
+      "k": "known"
+     },
+     {
+      "w": "cabin",
+      "nsp": 1,
+      "l": "cabin",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "hopes",
+      "l": "hope",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "earn",
+      "l": "earn",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "program",
+      "l": "program",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "loyal",
+      "l": "loyal",
+      "k": "core"
+     },
+     {
+      "w": "customers",
+      "nsp": 1,
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "September",
+      "l": "september",
+      "k": "known"
+     },
+     {
+      "w": "quarter",
+      "nsp": 1,
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "premium",
+      "l": "premium",
+      "k": "known"
+     },
+     {
+      "w": "tickets",
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": "rose",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "18",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "6.82",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "little",
+      "l": "little",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "main",
+      "l": "main",
+      "k": "known"
+     },
+     {
+      "w": "cabin",
+      "nsp": 1,
+      "l": "cabin",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "route",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "depends",
+      "l": "depend on",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "depend on",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "local",
+      "l": "local",
+      "k": "known"
+     },
+     {
+      "w": "jobs",
+      "nsp": 1,
+      "l": "job",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "hotel",
+      "l": "hotel",
+      "k": "known"
+     },
+     {
+      "w": "rooms",
+      "nsp": 1,
+      "l": "room",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "restaurants",
+      "l": "restaurant",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "entertainment",
+      "l": "entertainment",
+      "k": "known"
+     },
+     {
+      "w": "venues",
+      "nsp": 1,
+      "l": "venue",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Harteveldt",
+      "n": "Harteveldt",
+      "k": "name"
+     },
+     {
+      "w": "adds",
+      "nsp": 1,
+      "l": "add",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "When",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "city",
+      "l": "city",
+      "k": "known"
+     },
+     {
+      "w": "gains",
+      "l": "gain",
+      "k": "known"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "loses",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "such",
+      "l": "such",
+      "k": "known"
+     },
+     {
+      "w": "venues",
+      "nsp": 1,
+      "l": "venue",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "changes",
+      "nsp": 1,
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Chief",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "executive",
+      "l": "executive",
+      "k": "known"
+     },
+     {
+      "w": "Ed",
+      "n": "Ed Bastian",
+      "k": "name"
+     },
+     {
+      "w": "Bastian",
+      "n": "Ed Bastian",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "stay",
+      "l": "stay",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even if",
+      "ph": 2,
+      "k": "known"
+     },
+     {
+      "w": "if",
+      "l": "even if",
+      "ph": 2,
+      "k": "known"
+     },
+     {
+      "w": "fuel",
+      "l": "fuel",
+      "k": "known"
+     },
+     {
+      "w": "gets",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "cheaper",
+      "nsp": 1,
+      "l": "cheap",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "as",
+      "l": "as long as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "long",
+      "l": "as long as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as long as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "holds",
+      "nsp": 1,
+      "l": "hold",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "shed",
+      "l": "shed",
+      "k": "core"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "gone",
+      "l": "go",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "good",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "return",
+      "l": "return",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "summer",
+      "l": "summer",
+      "k": "known"
+     },
+     {
+      "w": "routes",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "June",
+      "l": "june",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f16"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Jay",
+      "n": "Jay Sorensen",
+      "k": "name"
+     },
+     {
+      "w": "Sorensen",
+      "n": "Jay Sorensen",
+      "k": "name"
+     },
+     {
+      "w": "leads",
+      "l": "lead",
+      "k": "known"
+     },
+     {
+      "w": "IdeaWorksCompany",
+      "nsp": 1,
+      "n": "IdeaWorksCompany",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "firm",
+      "l": "firm",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "studies",
+      "l": "study",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "marketing",
+      "nsp": 1,
+      "l": "marketing",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "every",
+      "l": "every",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "makes",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "evaluation",
+      "l": "evaluation",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "well",
+      "l": "well",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "route",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "performs",
+      "nsp": 1,
+      "l": "perform",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "route",
+      "l": "route",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bottom",
+      "l": "bottom",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "pile",
+      "l": "pile",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "cut",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "unless",
+      "l": "unless",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "evaluation",
+      "l": "evaluation",
+      "k": "core"
+     },
+     {
+      "w": "finds",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "good",
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": "reason",
+      "l": "reason",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "keep",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "nsp": 1,
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Sorensen",
+      "n": "Sorensen",
+      "k": "name"
+     },
+     {
+      "w": "expects",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "hold",
+      "l": "hold",
+      "k": "known"
+     },
+     {
+      "w": "through",
+      "l": "through",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "k": "plain",
+      "fig": "f16"
+     },
+     {
+      "w": "unless",
+      "l": "unless",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "bad",
+      "l": "bad",
+      "k": "known"
+     },
+     {
+      "w": "economic",
+      "l": "economic",
+      "k": "known"
+     },
+     {
+      "w": "news",
+      "l": "news",
+      "k": "known"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "fall",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "stock",
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": "market",
+      "nsp": 1,
+      "l": "market",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Then",
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "wealthy",
+      "l": "wealthy",
+      "k": "core"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "cut",
+      "l": "cut back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "cut back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "everyone",
+      "l": "everyone",
+      "k": "known"
+     },
+     {
+      "w": "agrees",
+      "nsp": 1,
+      "l": "agree",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Robert",
+      "n": "Robert Mann",
+      "k": "name"
+     },
+     {
+      "w": "Mann",
+      "n": "Robert Mann",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "consultant",
+      "nsp": 1,
+      "l": "consultant",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nobody",
+      "l": "nobody",
+      "k": "known"
+     },
+     {
+      "w": "knows",
+      "l": "know",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "long",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "leave",
+      "l": "leave",
+      "k": "known"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "alone",
+      "nsp": 1,
+      "l": "alone",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "consultant",
+      "l": "consultant",
+      "k": "core"
+     },
+     {
+      "w": "says",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "asks",
+      "l": "ask",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "choose",
+      "l": "choose",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "trip",
+      "l": "trip",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Disney",
+      "n": "Disney World",
+      "k": "name"
+     },
+     {
+      "w": "World",
+      "n": "Disney World",
+      "k": "name"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "winter",
+      "l": "winter",
+      "k": "known"
+     },
+     {
+      "w": "when",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "heat",
+      "l": "heat",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "house",
+      "nsp": 1,
+      "l": "house",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "recent": {
+   "ipa": "ˈrisənt",
+   "pos": "adj",
+   "en": "happening a short time ago",
+   "vi": "gần đây",
+   "band": 1
+  },
+  "shed": {
+   "ipa": "ʃɛd",
+   "pos": "v",
+   "en": "to get rid of something that you do not need or want",
+   "vi": "loại bỏ, cắt bỏ",
+   "band": 4
+  },
+  "schedule": {
+   "ipa": "ˈskɛdʒʊl",
+   "pos": "n",
+   "en": "a list of times when flights, trains or events happen",
+   "vi": "lịch bay, lịch trình",
+   "band": 2
+  },
+  "peer": {
+   "ipa": "pɪr",
+   "pos": "n",
+   "en": "a person or company that is like another in size or kind",
+   "vi": "đối thủ ngang tầm, bên cùng loại",
+   "band": 4
+  },
+  "daily": {
+   "ipa": "ˈdeɪli",
+   "pos": "adj",
+   "en": "happening or done every day",
+   "vi": "hằng ngày",
+   "band": 1
+  },
+  "trouble": {
+   "ipa": "ˈtrʌbəl",
+   "pos": "n",
+   "en": "problems or a difficult situation",
+   "vi": "khó khăn, rắc rối",
+   "band": 2
+  },
+  "sue": {
+   "ipa": "su",
+   "pos": "v",
+   "en": "to go to a court and ask for money from someone who hurt you",
+   "vi": "kiện, khởi kiện",
+   "band": 4
+  },
+  "profile": {
+   "ipa": "ˈproʊˌfaɪl",
+   "pos": "n",
+   "en": "a set of facts and information about one person",
+   "vi": "hồ sơ, thông tin cá nhân",
+   "band": 2
+  },
+  "deny": {
+   "ipa": "dɪˈnaɪ",
+   "pos": "v",
+   "en": "to say that something is not true",
+   "vi": "phủ nhận, bác bỏ",
+   "band": 3
+  },
+  "pride": {
+   "ipa": "praɪd",
+   "pos": "n",
+   "en": "the good feeling you have about what you are or what you did",
+   "vi": "niềm kiêu hãnh, lòng tự hào",
+   "band": 3
+  },
+  "modify": {
+   "ipa": "ˈmɑdəˌfaɪ",
+   "pos": "v",
+   "en": "to change something a little to make it better",
+   "vi": "điều chỉnh, sửa đổi",
+   "band": 4
+  },
+  "practical": {
+   "ipa": "ˈpræktəkəl",
+   "pos": "adj",
+   "en": "based on what really works, not only on ideas",
+   "vi": "thực tế, thiết thực",
+   "band": 3
+  },
+  "longer-term": {
+   "ipa": "ˈlɔŋɡɚ tɝm",
+   "pos": "adj",
+   "en": "lasting or having an effect for a longer time in the future",
+   "vi": "dài hạn hơn"
+  },
+  "cabin": {
+   "ipa": "ˈkæbən",
+   "pos": "n",
+   "en": "the part of a plane where the passengers sit",
+   "vi": "khoang hành khách (trên máy bay)",
+   "band": 4
+  },
+  "depend on": {
+   "ipa": "dɪˈpɛnd ɑn",
+   "pos": "phr",
+   "en": "to be changed or decided by something else",
+   "vi": "phụ thuộc vào, tuỳ vào",
+   "band": 2
+  },
+  "entertainment": {
+   "ipa": "ˌɛntɚˈteɪnmənt",
+   "pos": "n",
+   "en": "shows, music, films and games that people enjoy",
+   "vi": "giải trí",
+   "band": 2
+  },
+  "venue": {
+   "ipa": "ˈvɛnju",
+   "pos": "n",
+   "en": "a place where a show, game or other event happens",
+   "vi": "địa điểm tổ chức (sự kiện, biểu diễn)",
+   "band": 4
+  },
+  "summer": {
+   "ipa": "ˈsʌmɚ",
+   "pos": "n",
+   "en": "the hot part of the year",
+   "vi": "mùa hè",
+   "band": 1
+  },
+  "firm": {
+   "ipa": "fɝm",
+   "pos": "n",
+   "en": "a business or company",
+   "vi": "công ty, hãng",
+   "band": 2
+  },
+  "evaluation": {
+   "ipa": "ɪˌvæljuˈeɪʃən",
+   "pos": "n",
+   "en": "a careful study of how good or useful something is",
+   "vi": "sự đánh giá",
+   "band": 4
+  },
+  "perform": {
+   "ipa": "pɚˈfɔrm",
+   "pos": "v",
+   "en": "to work or do something well or badly",
+   "vi": "hoạt động, đạt kết quả; biểu diễn",
+   "band": 2
+  },
+  "unless": {
+   "ipa": "ənˈlɛs",
+   "pos": "conj",
+   "en": "if not; except if",
+   "vi": "trừ khi, nếu không",
+   "band": 1
+  },
+  "economic": {
+   "ipa": "ˌɛkəˈnɑmɪk",
+   "pos": "adj",
+   "en": "about money, trade and business in a country",
+   "vi": "thuộc kinh tế",
+   "band": 1
+  },
+  "cut back": {
+   "ipa": "kʌt bæk",
+   "pos": "phr",
+   "en": "to spend less or do less of something",
+   "vi": "cắt giảm (chi tiêu)",
+   "band": 1
+  },
+  "consultant": {
+   "ipa": "kənˈsʌltənt",
+   "pos": "n",
+   "en": "an expert who is paid to give advice to companies",
+   "vi": "nhà tư vấn, chuyên gia tư vấn",
+   "band": 4
+  },
+  "heat": {
+   "ipa": "hit",
+   "pos": "v",
+   "en": "to make something warm or hot",
+   "vi": "sưởi ấm, làm nóng",
+   "band": 2
+  },
+  "house": {
+   "ipa": "haʊs",
+   "pos": "n",
+   "en": "a building where a family lives",
+   "vi": "ngôi nhà",
+   "band": 1
+  }
+ },
+ "names": {
+  "Delta Air Lines": {
+   "vi": "một trong ba hãng hàng không lớn nhất nước Mỹ, trụ sở ở Atlanta"
+  },
+  "Simple Flying": {
+   "vi": "trang tin chuyên về ngành hàng không"
+  },
+  "Atlanta": {
+   "vi": "thành phố lớn ở miền nam nước Mỹ, nơi Delta đặt trụ sở"
+  },
+  "New York": {
+   "vi": "thành phố lớn nhất nước Mỹ, ở bờ đông"
+  },
+  "Palm Springs": {
+   "vi": "thành phố nghỉ dưỡng giữa sa mạc ở bang California"
+  },
+  "Brussels": {
+   "vi": "thủ đô nước Bỉ"
+  },
+  "United Airlines": {
+   "vi": "hãng hàng không lớn của Mỹ, đối thủ của Delta"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "U.S. Travel Association": {
+   "vi": "hiệp hội ngành du lịch Mỹ"
+  },
+  "AI": {
+   "vi": "trí tuệ nhân tạo"
+  },
+  "Henry Harteveldt": {
+   "vi": "chuyên gia phân tích ngành hàng không, đứng đầu Atmosphere Research Group"
+  },
+  "Atmosphere Research Group": {
+   "vi": "công ty nghiên cứu thị trường du lịch, hàng không ở Mỹ"
+  },
+  "Ed Bastian": {
+   "vi": "tổng giám đốc của Delta Air Lines"
+  },
+  "Jay Sorensen": {
+   "vi": "chủ tịch công ty IdeaWorksCompany"
+  },
+  "IdeaWorksCompany": {
+   "vi": "công ty phân tích và tiếp thị cho ngành du lịch, hàng không"
+  },
+  "Robert Mann": {
+   "vi": "nhà kinh tế lâu năm về hàng không, đứng đầu một công ty tư vấn"
+  },
+  "Disney World": {
+   "vi": "khu công viên giải trí Disney ở bang Florida"
+  },
+  "Delta": {
+   "vi": "tên gọi tắt của hãng Delta Air Lines"
+  },
+  "Harteveldt": {
+   "vi": "Henry Harteveldt, chuyên gia phân tích ngành hàng không"
+  },
+  "Sorensen": {
+   "vi": "Jay Sorensen, chủ tịch công ty IdeaWorksCompany"
+  },
+  "United": {
+   "vi": "tên gọi tắt của hãng United Airlines"
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "id": "2026-12-16",
+ "domain": "travel",
+ "title": "Delta Cuts Routes and Bets Travelers Will Keep Paying More",
+ "source": {
+  "url": "https://fortune.com/2026/12/13/delta-air-lines-route-cuts-higher-fares-strategy/",
+  "outlet": "Fortune",
+  "author": "Steven John",
+  "title": "Delta is cutting routes and betting fliers will keep paying higher fares—while United grows 3 times as fast",
+  "date": "2026-12-13",
+  "accessed": "2026-12-16",
+  "note": "Single source. Left out: American Airlines as largest by seat capacity (OAG), the Iran war and oil prices, the Dec. 1 filing date, Bastian's January remark on low-cost carriers, the named returning routes (Detroit–Pensacola, Minneapolis–Marquette) and LaGuardia routes, Sorensen's detailed conditions. 'Being sued' renders 'faces a proposed class action'. 'About three times as fast' follows the headline. 'By daily flights' renders 'by daily aircraft movements'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "Delta dropped 19 nonstop routes in recent months (Simple Flying analysis of Cirium schedule data); 11 domestic incl. Atlanta–Santa Barbara, New York JFK–Palm Springs",
+    "quote": "Delta Air Lines has dropped 19 nonstop routes from its schedule in recent months, according to Simple Flying’s analysis of Cirium schedule data. Eleven are domestic"
+   },
+   {
+    "id": "f2",
+    "text": "the other eight international, incl. New York JFK–Brussels and JFK to Caribbean islands incl. Jamaica and Antigua",
+    "quote": "The other eight are international, including New York JFK to Brussels and JFK service to Caribbean islands, including Jamaica and Antigua."
+   },
+   {
+    "id": "f3",
+    "text": "Delta daily flights up 1.8% vs 6.1% at United Airlines; still growing, slowly",
+    "quote": "Simple Flying puts Delta’s increase in daily flights at 1.8%, against 6.1% at United Airlines."
+   },
+   {
+    "id": "f4",
+    "text": "headline: United grows 3 times as fast",
+    "quote": "Delta is cutting routes and betting fliers will keep paying higher fares—while United grows 3 times as fast"
+   },
+   {
+    "id": "f5",
+    "text": "United pushed Delta from second to third among the world's largest airlines by daily aircraft movements",
+    "quote": "That gap was enough for United to push Delta from second to third among the world’s largest airlines by daily aircraft movements."
+   },
+   {
+    "id": "f6",
+    "text": "U.S. airline ticket prices up about 23% year over year as of October (U.S. Travel Association), as the war in Iran pushed oil prices higher",
+    "quote": "U.S. airline ticket prices were up about 23% year over year as of October, according to the U.S. Travel Association, as the war in Iran pushed oil prices higher."
+   },
+   {
+    "id": "f7",
+    "text": "Delta's jet fuel bill jumped roughly 60% in the third quarter",
+    "quote": "Delta’s own jet fuel bill jumped roughly 60% in the third quarter, Fortune reported in October."
+   },
+   {
+    "id": "f8",
+    "text": "proposed class action filed Dec. 1 in federal court in Atlanta alleges Delta fed customer profiles into AI systems to set individualized fares; Delta denies",
+    "quote": "a proposed class action filed Dec. 1 in federal court in Atlanta, which alleges the airline fed customer profiles into AI systems to set individualized fares. Delta denies the claims."
+   },
+   {
+    "id": "f9",
+    "text": "experts: Delta isn't retreating; strategy is fly where the profit is and bet customers keep paying",
+    "quote": "Delta isn’t retreating at all. The route cuts, the slow growth, and the higher fares all point to the same strategy: Fly where the profit is"
+   },
+   {
+    "id": "f10",
+    "text": "Henry Harteveldt, airline industry analyst, president of Atmosphere Research Group: 'Airlines fly for profit, not pride'; they routinely adjust route networks",
+    "quote": "“Airlines fly for profit, not pride,” says Henry Harteveldt, an airline industry analyst and president of the Atmosphere Research Group."
+   },
+   {
+    "id": "f11",
+    "text": "adjustments more intense with expensive jet fuel; not unusual, pragmatic",
+    "quote": "Network route adjustments have become even more intense in the current environment of expensive jet fuel. Delta’s network adjustments aren’t unusual. If anything, they’re pragmatic."
+   },
+   {
+    "id": "f12",
+    "text": "longer-term shifts: more premium cabin seats, loyalty revenue, shrinking low-cost competitors",
+    "quote": "longer-term shifts: a push to sell more premium cabin seats, hopes pinned on loyalty revenue, and the shrinking of low-cost competitors"
+   },
+   {
+    "id": "f13",
+    "text": "premium ticket revenue rose 18% in the September quarter to $6.82 billion, edging past main cabin revenue",
+    "quote": "Delta’s premium ticket revenue rose 18% in the September quarter to $6.82 billion, edging past its main cabin revenue."
+   },
+   {
+    "id": "f14",
+    "text": "other factors: local employment, dining scenes, hotel rooms, entertainment venues, theme parks",
+    "quote": "changes to its cultural and dining scenes; as well as the addition or loss of hotel rooms, entertainment venues and activities, and tourist attractions such as theme parks"
+   },
+   {
+    "id": "f15",
+    "text": "CEO Ed Bastian: higher fares could stick even if fuel prices fall, as long as demand holds",
+    "quote": "Bastian has said higher fares could stick even if fuel prices fall, as long as demand holds."
+   },
+   {
+    "id": "f16",
+    "text": "some routes not gone for good: Detroit–Pensacola and Minneapolis–Marquette return as summer-seasonal service in June 2027",
+    "quote": "Detroit to Pensacola and Minneapolis to Marquette return as summer-seasonal service in June 2027"
+   },
+   {
+    "id": "f17",
+    "text": "Jay Sorensen, president of IdeaWorksCompany, a travel and airline marketing and analysis firm: every airline adjusts based on how well a route performs",
+    "quote": "Jay Sorensen, the president of IdeaWorksCompany, a travel and airline marketing and analysis firm"
+   },
+   {
+    "id": "f18",
+    "text": "a route at the bottom of the pile is cut unless timing/pricing changes can improve it or there is a strategic reason such as combating a competitor",
+    "quote": "“If a route is at the bottom of pile performance-wise,” Sorensen continues, “it will be cut conditioned upon these issues"
+   },
+   {
+    "id": "f19",
+    "text": "Sorensen expects demand to hold through 2027, subject to bad economic news or a stock market correction; even the wealthy will cut back",
+    "quote": "Sorensen expects current demand to hold through 2027, “subject to bad economic news or a stock market correction."
+   },
+   {
+    "id": "f20",
+    "text": "Robert Mann, veteran airline economist, president of consultancy R.W. Mann & Co.: remains to be seen how long higher fares have no effect on demand",
+    "quote": "Not everyone agrees. Robert Mann, a veteran airline economist and president of consultancy R.W. Mann & Co."
+   },
+   {
+    "id": "f21",
+    "text": "Mann: who will choose a trip to Disney World this winter when their primary need is to heat the house",
+    "quote": "“How many of those aspiring to travel this winter will choose a trip to Disney World, when their primary need is to heat the house?”"
+   }
+  ]
+ },
+ "paragraphs": [
+  "Delta Air Lines is cutting routes. In recent months, the airline has shed 19 direct routes from its schedule, according to the website Simple Flying. Of these, 11 are domestic, such as New York to Palm Springs. The other eight are international. They include New York to Brussels.",
+  "Delta is still growing, but more slowly than its peers. Simple Flying says its number of daily flights rose 1.8 percent. At its peer United Airlines, the number rose 6.1 percent, about three times as fast. That gap let United push Delta from second place to third among the world's largest airlines by daily flights.",
+  "Nevertheless, Delta keeps raising its prices. In October, airline tickets in the United States cost about 23 percent more than a year earlier, according to the U.S. Travel Association. Delta's bill for jet fuel jumped roughly 60 percent in the third quarter.",
+  "This might look like a company in trouble. Delta is also being sued in a federal court in Atlanta. The people who sue claim that the airline used customer profiles and AI to set a different price for each person. Delta denies this.",
+  "But experts say Delta is not in trouble at all. \"Airlines fly for profit, not pride,\" says Henry Harteveldt, who leads the Atmosphere Research Group. Airlines often modify their routes when they expect demand and profit to change, he says. With jet fuel so expensive, they now modify them even more. He calls Delta's changes practical.",
+  "Harteveldt sees longer-term reasons too. Delta wants to sell more seats in its premium cabin, and it hopes to earn more from its program for loyal customers. In the September quarter, revenue from premium tickets rose 18 percent to 6.82 billion dollars. That was a little more than the revenue from the main cabin.",
+  "Demand for a route also depends on local jobs, hotel rooms, restaurants and entertainment venues, Harteveldt adds. When a city gains or loses such venues, demand for flights changes. Chief executive Ed Bastian has said higher prices could stay even if fuel gets cheaper, as long as demand holds. Some of the routes that Delta shed are not gone for good. Two of them will return as summer routes in June 2027.",
+  "Jay Sorensen leads IdeaWorksCompany, a firm that studies airline marketing. He says every airline makes an evaluation of how well each route performs. A route at the bottom of the pile is cut unless the evaluation finds a good reason to keep it. Sorensen expects demand to hold through 2027 unless there is bad economic news or a big fall in the stock market. Then even the wealthy will cut back.",
+  "Not everyone agrees. Robert Mann is an airline consultant. Nobody knows how long higher prices will leave demand alone, the consultant says. He asks how many people will choose a trip to Disney World this winter when their first need is to heat the house."
+ ],
+ "names": {
+  "Delta Air Lines": {
+   "vi": "một trong ba hãng hàng không lớn nhất nước Mỹ, trụ sở ở Atlanta"
+  },
+  "Simple Flying": {
+   "vi": "trang tin chuyên về ngành hàng không"
+  },
+  "Atlanta": {
+   "vi": "thành phố lớn ở miền nam nước Mỹ, nơi Delta đặt trụ sở"
+  },
+  "New York": {
+   "vi": "thành phố lớn nhất nước Mỹ, ở bờ đông"
+  },
+  "Palm Springs": {
+   "vi": "thành phố nghỉ dưỡng giữa sa mạc ở bang California"
+  },
+  "Brussels": {
+   "vi": "thủ đô nước Bỉ"
+  },
+  "United Airlines": {
+   "vi": "hãng hàng không lớn của Mỹ, đối thủ của Delta"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "U.S. Travel Association": {
+   "vi": "hiệp hội ngành du lịch Mỹ"
+  },
+  "AI": {
+   "vi": "trí tuệ nhân tạo"
+  },
+  "Henry Harteveldt": {
+   "vi": "chuyên gia phân tích ngành hàng không, đứng đầu Atmosphere Research Group"
+  },
+  "Atmosphere Research Group": {
+   "vi": "công ty nghiên cứu thị trường du lịch, hàng không ở Mỹ"
+  },
+  "Ed Bastian": {
+   "vi": "tổng giám đốc của Delta Air Lines"
+  },
+  "Jay Sorensen": {
+   "vi": "chủ tịch công ty IdeaWorksCompany"
+  },
+  "IdeaWorksCompany": {
+   "vi": "công ty phân tích và tiếp thị cho ngành du lịch, hàng không"
+  },
+  "Robert Mann": {
+   "vi": "nhà kinh tế lâu năm về hàng không, đứng đầu một công ty tư vấn"
+  },
+  "Disney World": {
+   "vi": "khu công viên giải trí Disney ở bang Florida"
+  },
+  "Delta": {
+   "vi": "tên gọi tắt của hãng Delta Air Lines"
+  },
+  "Harteveldt": {
+   "vi": "Henry Harteveldt, chuyên gia phân tích ngành hàng không"
+  },
+  "Sorensen": {
+   "vi": "Jay Sorensen, chủ tịch công ty IdeaWorksCompany"
+  },
+  "United": {
+   "vi": "tên gọi tắt của hãng United Airlines"
+  }
+ }
+}
