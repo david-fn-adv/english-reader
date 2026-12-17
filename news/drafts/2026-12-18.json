@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-18",
+ "domain": "fashion",
+ "title": "Armani Sells a First Stake to Two Old Partners",
+ "source": {
+  "url": "https://fashionunited.uk/news/business/armani-deal-official-loreal-acquires-10-percent/2026121691885",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Armani deal official: L’Oréal acquires 10 percent",
+  "date": "2026-12-16",
+  "accessed": "2026-12-18",
+  "note": "Single source; the page says the article was created with the assistance of AI. 'Heirs' rendered as 'the people named in Armani's will'; 'fragrances and cosmetics' as 'perfume and makeup'; 'eyewear' as 'glasses'; 'customary minority rights' as 'the usual rights of small owners'; 'regulatory approval' explained as a government office saying yes first; 'initial public offering' as 'sell shares on the stock market'; 'production facilities' as 'factories'; 'has held all shares to date' as 'sole owner'; 'deadline' as 'timeline'; 'long-term commitment to developing the brand' rendered as 'stayed loyal to the brand'; Dell'Orco's and Marsocci's words given as reported speech.",
+  "figures": [
+   {"id": "f1", "text": "Giorgio Armani Foundation sells a 15% stake in Giorgio Armani S.p.A. to the two corporations and the founder's heirs; announced on Wednesday", "quote": "The Giorgio Armani Foundation is selling a 15 percent stake in Giorgio Armani S.p.A. to the two corporations and the founder's heirs, it announced on Wednesday."},
+   {"id": "f2", "text": "L'Oréal 10% and a board seat; heirs 3%; EssilorLuxottica 2%", "quote": "L’Oréal is acquiring 10 percent and will receive a seat on the board, while the heirs are purchasing 3 percent and EssilorLuxottica 2 percent."},
+   {"id": "f3", "text": "price not disclosed; Teleborsa (Italian financial news agency): stake reportedly valued around 800 million euros, whole group about five billion euros", "quote": "the stake was reportedly valued at around 800 million euros, valuing the entire group at approximately five billion euros"},
+   {"id": "f4", "text": "no regulatory approval required; closes at the beginning of the first quarter of 2027", "quote": "Regulatory approval is not required. The transaction is scheduled to close at the beginning of the first quarter of 2027."},
+   {"id": "f5", "text": "foundation has held all shares to date; with the heirs it keeps a clear majority, safeguarding independence, creative direction and values", "quote": "Together with the heirs, it will retain a clear majority of the capital even after the sale, thereby safeguarding the company's independence, creative direction and values."},
+   {"id": "f6", "text": "new shareholders get customary minority rights", "quote": "The new shareholders will receive the customary minority rights."},
+   {"id": "f7", "text": "Leo Dell'Orco, president of the Giorgio Armani Foundation: will named several respected companies; foundation chose to build on established partnerships", "quote": "the foundation ultimately chose a path that builds on its established partnerships and their long-term commitment to developing the brand"},
+   {"id": "f8", "text": "both buyers have worked with Armani since 1988: L'Oréal fragrances and cosmetics, EssilorLuxottica eyewear", "quote": "Both buyers have collaborated with Armani since 1988, with L’Oréal handling fragrances and cosmetics, and EssilorLuxottica managing eyewear."},
+   {"id": "f9", "text": "same day: eyewear license extended by five years, to December 31, 2042, instead of end of 2037", "quote": "It will now run until December 31, 2042, instead of the end of 2037"},
+   {"id": "f10", "text": "Giuseppe Marsocci, CEO of the Armani Group: business model relies on long-term partnerships; not chasing short-term opportunities, lasting value", "quote": "We do not chase the maximisation of short-term opportunities, instead we believe in the ability to create lasting value"},
+   {"id": "f11", "text": "Giorgio Armani died in September 2025 aged 91; will: sell 15% to a corporation such as LVMH, L'Oréal or EssilorLuxottica within 12 to 18 months", "quote": "Giorgio Armani, who died in September 2025 at the age of 91, had stipulated in his will that the foundation should sell 15 percent to a corporation such as LVMH, L’Oréal or EssilorLuxottica within 12 to 18 months."},
+   {"id": "f12", "text": "foundation met the deadline; reports had suggested a delay beyond March 2027", "quote": "With this agreement, the foundation has met that deadline. In the meantime, there had been reports suggesting the sale could be delayed beyond March 2027."},
+   {"id": "f13", "text": "larger stake of 30 to 54.9% to follow later; stock market listing as an alternative", "quote": "A larger stake of 30 to 54.9 percent is set to follow later, with an initial public offering as an alternative option."},
+   {"id": "f14", "text": "Armani Group founded 1975; 8,600 employees; nine production facilities", "quote": "Armani founded the Armani Group in 1975. Today, it employs 8,600 people and operates nine production facilities."},
+   {"id": "f15", "text": "Marsocci describes the license extension as part of a business model that relies on long-term partnerships", "quote": "describes the extension as part of a business model that relies on long-term partnerships"}
+  ]
+ },
+ "paragraphs": [
+  "Giorgio Armani built one of the most famous names in fashion. He died in September 2025 at the age of 91. In his will, he left clear provisions about the future of his company. This week, the first big step became official.",
+  "The Giorgio Armani Foundation announced the transaction on Wednesday. Until now, the foundation was the sole owner of the company. It is selling a 15 percent stake to three buyers. L'Oréal, a beauty company, is buying 10 percent and will get a seat on the board. Another 3 percent goes to the people named in Armani's will. EssilorLuxottica, a glasses company, is buying 2 percent.",
+  "The foundation did not say what the price was. According to the Italian news agency Teleborsa, the stake was reportedly valued at around 800 million euros. That would value the whole group at about five billion euros. Regulatory approval is not needed. Regulatory approval means that a government office must say yes first. The transaction should close at the beginning of the first quarter of 2027.",
+  "This is only a partial sale. The foundation will no longer be the sole owner. Nevertheless, the foundation and the people named in the will retain a clear collective majority of the equity. Equity means ownership of a company. This collective majority should preserve the company's independence, its creative direction and its values. The new owners will get only the usual rights of small owners for their respective stakes.",
+  "Both companies are old partners, each in its respective field. Their cooperation with Armani started in 1988. Since then, Armani has relied on L'Oréal for perfume and makeup, and on EssilorLuxottica for glasses. Leo Dell'Orco is the president of the foundation. He said the will named several companies that people respect. The foundation chose to preserve and build on its old partnerships, because these partners have stayed loyal to the brand.",
+  "On the same day, EssilorLuxottica and Armani modified their license agreement for glasses. It now runs until December 31, 2042, instead of the end of 2037. Giuseppe Marsocci is the chief executive of the Armani Group. He said the business relies on long-term cooperation. He described the longer license as a characteristic part of this way of working. Another characteristic is that the company does not pursue short-term opportunities. Instead, it wants to pursue value that lasts.",
+  "One provision in Armani's will set a timeline. The foundation had to sell 15 percent within 12 to 18 months. The buyer had to be a company such as LVMH, L'Oréal or EssilorLuxottica. The sale could reportedly have been delayed beyond March 2027. With this agreement, however, the foundation kept to the timeline.",
+  "More change is coming. A second partial sale should follow later, with a larger stake of 30 to 54.9 percent. Another option is to sell shares on the stock market. Armani founded his group in 1975. Today, it employs 8,600 people and has nine factories."
+ ],
+ "names": {
+  "Giorgio Armani": {"vi": "nhà thiết kế thời trang người Ý, người sáng lập hãng Armani"},
+  "Armani": {"vi": "Giorgio Armani, hoặc hãng thời trang Ý mang tên ông"},
+  "Giorgio Armani Foundation": {"vi": "quỹ do Giorgio Armani lập ra, đang nắm cổ phần của hãng"},
+  "Armani Group": {"vi": "tập đoàn Armani"},
+  "L'Oréal": {"vi": "tập đoàn mỹ phẩm lớn của Pháp"},
+  "EssilorLuxottica": {"vi": "tập đoàn kính mắt lớn (Pháp – Ý)"},
+  "Teleborsa": {"vi": "hãng tin tài chính của Ý"},
+  "Leo Dell'Orco": {"vi": "chủ tịch Quỹ Giorgio Armani"},
+  "Giuseppe Marsocci": {"vi": "tổng giám đốc (CEO) của tập đoàn Armani"},
+  "LVMH": {"vi": "tập đoàn hàng xa xỉ lớn của Pháp"}
+ }
+}

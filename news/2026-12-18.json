@@ -1,0 +1,3348 @@
+{
+ "id": "2026-12-18",
+ "domain": "fashion",
+ "title": "Armani Sells a First Stake to Two Old Partners",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fashionunited.uk/news/business/armani-deal-official-loreal-acquires-10-percent/2026121691885",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Armani deal official: L’Oréal acquires 10 percent",
+  "date": "2026-12-16",
+  "accessed": "2026-12-18",
+  "note": "Single source; the page says the article was created with the assistance of AI. 'Heirs' rendered as 'the people named in Armani's will'; 'fragrances and cosmetics' as 'perfume and makeup'; 'eyewear' as 'glasses'; 'customary minority rights' as 'the usual rights of small owners'; 'regulatory approval' explained as a government office saying yes first; 'initial public offering' as 'sell shares on the stock market'; 'production facilities' as 'factories'; 'has held all shares to date' as 'sole owner'; 'deadline' as 'timeline'; 'long-term commitment to developing the brand' rendered as 'stayed loyal to the brand'; Dell'Orco's and Marsocci's words given as reported speech.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "Giorgio Armani Foundation sells a 15% stake in Giorgio Armani S.p.A. to the two corporations and the founder's heirs; announced on Wednesday",
+    "quote": "The Giorgio Armani Foundation is selling a 15 percent stake in Giorgio Armani S.p.A. to the two corporations and the founder's heirs, it announced on Wednesday."
+   },
+   {
+    "id": "f2",
+    "text": "L'Oréal 10% and a board seat; heirs 3%; EssilorLuxottica 2%",
+    "quote": "L’Oréal is acquiring 10 percent and will receive a seat on the board, while the heirs are purchasing 3 percent and EssilorLuxottica 2 percent."
+   },
+   {
+    "id": "f3",
+    "text": "price not disclosed; Teleborsa (Italian financial news agency): stake reportedly valued around 800 million euros, whole group about five billion euros",
+    "quote": "the stake was reportedly valued at around 800 million euros, valuing the entire group at approximately five billion euros"
+   },
+   {
+    "id": "f4",
+    "text": "no regulatory approval required; closes at the beginning of the first quarter of 2027",
+    "quote": "Regulatory approval is not required. The transaction is scheduled to close at the beginning of the first quarter of 2027."
+   },
+   {
+    "id": "f5",
+    "text": "foundation has held all shares to date; with the heirs it keeps a clear majority, safeguarding independence, creative direction and values",
+    "quote": "Together with the heirs, it will retain a clear majority of the capital even after the sale, thereby safeguarding the company's independence, creative direction and values."
+   },
+   {
+    "id": "f6",
+    "text": "new shareholders get customary minority rights",
+    "quote": "The new shareholders will receive the customary minority rights."
+   },
+   {
+    "id": "f7",
+    "text": "Leo Dell'Orco, president of the Giorgio Armani Foundation: will named several respected companies; foundation chose to build on established partnerships",
+    "quote": "the foundation ultimately chose a path that builds on its established partnerships and their long-term commitment to developing the brand"
+   },
+   {
+    "id": "f8",
+    "text": "both buyers have worked with Armani since 1988: L'Oréal fragrances and cosmetics, EssilorLuxottica eyewear",
+    "quote": "Both buyers have collaborated with Armani since 1988, with L’Oréal handling fragrances and cosmetics, and EssilorLuxottica managing eyewear."
+   },
+   {
+    "id": "f9",
+    "text": "same day: eyewear license extended by five years, to December 31, 2042, instead of end of 2037",
+    "quote": "It will now run until December 31, 2042, instead of the end of 2037"
+   },
+   {
+    "id": "f10",
+    "text": "Giuseppe Marsocci, CEO of the Armani Group: business model relies on long-term partnerships; not chasing short-term opportunities, lasting value",
+    "quote": "We do not chase the maximisation of short-term opportunities, instead we believe in the ability to create lasting value"
+   },
+   {
+    "id": "f11",
+    "text": "Giorgio Armani died in September 2025 aged 91; will: sell 15% to a corporation such as LVMH, L'Oréal or EssilorLuxottica within 12 to 18 months",
+    "quote": "Giorgio Armani, who died in September 2025 at the age of 91, had stipulated in his will that the foundation should sell 15 percent to a corporation such as LVMH, L’Oréal or EssilorLuxottica within 12 to 18 months."
+   },
+   {
+    "id": "f12",
+    "text": "foundation met the deadline; reports had suggested a delay beyond March 2027",
+    "quote": "With this agreement, the foundation has met that deadline. In the meantime, there had been reports suggesting the sale could be delayed beyond March 2027."
+   },
+   {
+    "id": "f13",
+    "text": "larger stake of 30 to 54.9% to follow later; stock market listing as an alternative",
+    "quote": "A larger stake of 30 to 54.9 percent is set to follow later, with an initial public offering as an alternative option."
+   },
+   {
+    "id": "f14",
+    "text": "Armani Group founded 1975; 8,600 employees; nine production facilities",
+    "quote": "Armani founded the Armani Group in 1975. Today, it employs 8,600 people and operates nine production facilities."
+   },
+   {
+    "id": "f15",
+    "text": "Marsocci describes the license extension as part of a business model that relies on long-term partnerships",
+    "quote": "describes the extension as part of a business model that relies on long-term partnerships"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.897,
+  "effective": 0.964,
+  "tokens": 491,
+  "new_core": 8
+ },
+ "vocab": [
+  "provision",
+  "regulatory",
+  "collective",
+  "equity",
+  "preserve",
+  "respective",
+  "cooperation",
+  "characteristic",
+  "according to",
+  "no longer",
+  "rely on",
+  "instead of",
+  "such as"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Armani",
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "Sells",
+      "k": "name"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "First",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "Stake",
+      "l": "stake",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "Old",
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": "Partners",
+      "k": "name"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Giorgio",
+      "n": "Giorgio Armani",
+      "k": "name"
+     },
+     {
+      "w": "Armani",
+      "n": "Giorgio Armani",
+      "k": "name"
+     },
+     {
+      "w": "built",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "most",
+      "l": "most",
+      "k": "known"
+     },
+     {
+      "w": "famous",
+      "l": "famous",
+      "k": "known"
+     },
+     {
+      "w": "names",
+      "l": "name",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "fashion",
+      "nsp": 1,
+      "l": "fashion",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "died",
+      "l": "die",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "September",
+      "l": "september",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "age",
+      "l": "age",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "91",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "his",
+      "l": "his",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "nsp": 1,
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "left",
+      "l": "leave",
+      "k": "known"
+     },
+     {
+      "w": "clear",
+      "l": "clear",
+      "k": "known"
+     },
+     {
+      "w": "provisions",
+      "l": "provision",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "future",
+      "l": "future",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "his",
+      "l": "his",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "week",
+      "nsp": 1,
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "step",
+      "l": "step",
+      "k": "known"
+     },
+     {
+      "w": "became",
+      "l": "become",
+      "k": "known"
+     },
+     {
+      "w": "official",
+      "nsp": 1,
+      "l": "official",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Giorgio",
+      "n": "Giorgio Armani Foundation",
+      "k": "name"
+     },
+     {
+      "w": "Armani",
+      "n": "Giorgio Armani Foundation",
+      "k": "name"
+     },
+     {
+      "w": "Foundation",
+      "n": "Giorgio Armani Foundation",
+      "k": "name"
+     },
+     {
+      "w": "announced",
+      "l": "announce",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "transaction",
+      "l": "transaction",
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "Wednesday",
+      "nsp": 1,
+      "l": "wednesday",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "nsp": 1,
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "sole",
+      "l": "sole",
+      "k": "core"
+     },
+     {
+      "w": "owner",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "selling",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "15",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "stake",
+      "l": "stake",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "three",
+      "l": "three",
+      "k": "known"
+     },
+     {
+      "w": "buyers",
+      "nsp": 1,
+      "l": "buyer",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "L'Oréal",
+      "nsp": 1,
+      "n": "L'Oréal",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "beauty",
+      "l": "beauty",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "buying",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "10",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "get",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "seat",
+      "l": "seat",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "board",
+      "nsp": 1,
+      "l": "board",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "3",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "goes",
+      "l": "go",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "named",
+      "l": "name",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Armani",
+      "nsp": 1,
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "will",
+      "nsp": 1,
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "EssilorLuxottica",
+      "nsp": 1,
+      "n": "EssilorLuxottica",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "glasses",
+      "l": "glasses",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "buying",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "2",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "say",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "what",
+      "l": "what",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "nsp": 1,
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Italian",
+      "l": "italian",
+      "k": "known"
+     },
+     {
+      "w": "news",
+      "l": "news",
+      "k": "known"
+     },
+     {
+      "w": "agency",
+      "l": "agency",
+      "k": "known"
+     },
+     {
+      "w": "Teleborsa",
+      "nsp": 1,
+      "n": "Teleborsa",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "stake",
+      "l": "stake",
+      "k": "core"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "reportedly",
+      "l": "reportedly",
+      "k": "core"
+     },
+     {
+      "w": "valued",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "around",
+      "l": "around",
+      "k": "known"
+     },
+     {
+      "w": "800",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "euros",
+      "nsp": 1,
+      "l": "euro",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "value",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "whole",
+      "l": "whole",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "five",
+      "l": "five",
+      "k": "known"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "euros",
+      "nsp": 1,
+      "l": "euro",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Regulatory",
+      "l": "regulatory",
+      "k": "core"
+     },
+     {
+      "w": "approval",
+      "l": "approval",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "needed",
+      "nsp": 1,
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Regulatory",
+      "l": "regulatory",
+      "k": "core"
+     },
+     {
+      "w": "approval",
+      "l": "approval",
+      "k": "known"
+     },
+     {
+      "w": "means",
+      "l": "mean",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "office",
+      "l": "office",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "say",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "yes",
+      "l": "yes",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "transaction",
+      "l": "transaction",
+      "k": "core"
+     },
+     {
+      "w": "should",
+      "l": "should",
+      "k": "known"
+     },
+     {
+      "w": "close",
+      "l": "close",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "beginning",
+      "l": "beginning",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "quarter",
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "partial",
+      "l": "partial",
+      "k": "core"
+     },
+     {
+      "w": "sale",
+      "nsp": 1,
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "sole",
+      "l": "sole",
+      "k": "core"
+     },
+     {
+      "w": "owner",
+      "nsp": 1,
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "named",
+      "l": "name",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "retain",
+      "l": "retain",
+      "k": "core"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "clear",
+      "l": "clear",
+      "k": "known"
+     },
+     {
+      "w": "collective",
+      "l": "collective",
+      "k": "core"
+     },
+     {
+      "w": "majority",
+      "l": "majority",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "equity",
+      "nsp": 1,
+      "l": "equity",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Equity",
+      "l": "equity",
+      "k": "core"
+     },
+     {
+      "w": "means",
+      "l": "mean",
+      "k": "known"
+     },
+     {
+      "w": "ownership",
+      "l": "ownership",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "collective",
+      "l": "collective",
+      "k": "core"
+     },
+     {
+      "w": "majority",
+      "l": "majority",
+      "k": "known"
+     },
+     {
+      "w": "should",
+      "l": "should",
+      "k": "known"
+     },
+     {
+      "w": "preserve",
+      "l": "preserve",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "independence",
+      "nsp": 1,
+      "l": "independence",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "creative",
+      "l": "creative",
+      "k": "known"
+     },
+     {
+      "w": "direction",
+      "l": "direction",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "values",
+      "nsp": 1,
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "owners",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "get",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "usual",
+      "l": "usual",
+      "k": "known"
+     },
+     {
+      "w": "rights",
+      "l": "right",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "small",
+      "l": "small",
+      "k": "known"
+     },
+     {
+      "w": "owners",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "respective",
+      "l": "respective",
+      "k": "core"
+     },
+     {
+      "w": "stakes",
+      "nsp": 1,
+      "l": "stake",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Both",
+      "l": "both",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "old",
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": "partners",
+      "nsp": 1,
+      "l": "partner",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "respective",
+      "l": "respective",
+      "k": "core"
+     },
+     {
+      "w": "field",
+      "nsp": 1,
+      "l": "field",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "cooperation",
+      "l": "cooperation",
+      "k": "core"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "Armani",
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "started",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "1988",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Since",
+      "l": "since",
+      "k": "known"
+     },
+     {
+      "w": "then",
+      "nsp": 1,
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Armani",
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "relied",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "L'Oréal",
+      "n": "L'Oréal",
+      "k": "name"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "perfume",
+      "l": "perfume",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "makeup",
+      "nsp": 1,
+      "l": "makeup",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "EssilorLuxottica",
+      "n": "EssilorLuxottica",
+      "k": "name"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "glasses",
+      "nsp": 1,
+      "l": "glasses",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Leo",
+      "n": "Leo Dell'Orco",
+      "k": "name"
+     },
+     {
+      "w": "Dell'Orco",
+      "n": "Leo Dell'Orco",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "president",
+      "l": "president",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "nsp": 1,
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "named",
+      "l": "name",
+      "k": "known"
+     },
+     {
+      "w": "several",
+      "l": "several",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "respect",
+      "nsp": 1,
+      "l": "respect",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "chose",
+      "l": "choose",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "preserve",
+      "l": "preserve",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "build",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "old",
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": "partnerships",
+      "nsp": 1,
+      "l": "partnership",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "these",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "partners",
+      "l": "partner",
+      "k": "known"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "stayed",
+      "l": "stay",
+      "k": "known"
+     },
+     {
+      "w": "loyal",
+      "l": "loyal",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "brand",
+      "nsp": 1,
+      "l": "brand",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "EssilorLuxottica",
+      "n": "EssilorLuxottica",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Armani",
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "modified",
+      "l": "modify",
+      "k": "core"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "license",
+      "l": "license",
+      "k": "known"
+     },
+     {
+      "w": "agreement",
+      "l": "agreement",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "glasses",
+      "nsp": 1,
+      "l": "glasses",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "runs",
+      "l": "run",
+      "k": "known"
+     },
+     {
+      "w": "until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "31",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "2042",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "instead",
+      "l": "instead of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "instead of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "end",
+      "l": "end",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "2037",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Giuseppe",
+      "n": "Giuseppe Marsocci",
+      "k": "name"
+     },
+     {
+      "w": "Marsocci",
+      "n": "Giuseppe Marsocci",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "chief",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "executive",
+      "l": "executive",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Armani",
+      "n": "Armani Group",
+      "k": "name"
+     },
+     {
+      "w": "Group",
+      "nsp": 1,
+      "n": "Armani Group",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "relies",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "long-term",
+      "l": "long-term",
+      "k": "known"
+     },
+     {
+      "w": "cooperation",
+      "nsp": 1,
+      "l": "cooperation",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "He",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "described",
+      "l": "describe",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "license",
+      "l": "license",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "characteristic",
+      "l": "characteristic",
+      "k": "core"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "way",
+      "l": "way",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "working",
+      "nsp": 1,
+      "l": "working",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "characteristic",
+      "l": "characteristic",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "does",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "pursue",
+      "l": "pursue",
+      "k": "core"
+     },
+     {
+      "w": "short-term",
+      "l": "short-term",
+      "k": "known"
+     },
+     {
+      "w": "opportunities",
+      "nsp": 1,
+      "l": "opportunity",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Instead",
+      "nsp": 1,
+      "l": "instead",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "wants",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "pursue",
+      "l": "pursue",
+      "k": "core"
+     },
+     {
+      "w": "value",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "lasts",
+      "nsp": 1,
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "One",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "provision",
+      "l": "provision",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Armani",
+      "nsp": 1,
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "set",
+      "l": "set",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "timeline",
+      "nsp": 1,
+      "l": "timeline",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "15",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "within",
+      "l": "within",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "18",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "months",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "buyer",
+      "l": "buyer",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "such",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "LVMH",
+      "nsp": 1,
+      "n": "LVMH",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "L'Oréal",
+      "n": "L'Oréal",
+      "k": "name"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "EssilorLuxottica",
+      "nsp": 1,
+      "n": "EssilorLuxottica",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "sale",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "reportedly",
+      "l": "reportedly",
+      "k": "core"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "been",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "delayed",
+      "l": "delay",
+      "k": "known"
+     },
+     {
+      "w": "beyond",
+      "l": "beyond",
+      "k": "known"
+     },
+     {
+      "w": "March",
+      "l": "march",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "With",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "agreement",
+      "nsp": 1,
+      "l": "agreement",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "foundation",
+      "l": "foundation",
+      "k": "known"
+     },
+     {
+      "w": "kept",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "timeline",
+      "nsp": 1,
+      "l": "timeline",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "More",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "coming",
+      "nsp": 1,
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "partial",
+      "l": "partial",
+      "k": "core"
+     },
+     {
+      "w": "sale",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "should",
+      "l": "should",
+      "k": "known"
+     },
+     {
+      "w": "follow",
+      "l": "follow",
+      "k": "known"
+     },
+     {
+      "w": "later",
+      "nsp": 1,
+      "l": "later",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "larger",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "stake",
+      "l": "stake",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "30",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "54.9",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "option",
+      "l": "option",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "stock",
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": "market",
+      "nsp": 1,
+      "l": "market",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Armani",
+      "n": "Armani",
+      "k": "name"
+     },
+     {
+      "w": "founded",
+      "l": "found",
+      "k": "known"
+     },
+     {
+      "w": "his",
+      "l": "his",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "1975",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Today",
+      "nsp": 1,
+      "l": "today",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "employs",
+      "l": "employ",
+      "k": "known"
+     },
+     {
+      "w": "8,600",
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "nine",
+      "l": "nine",
+      "k": "known"
+     },
+     {
+      "w": "factories",
+      "nsp": 1,
+      "l": "factory",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "die": {
+   "ipa": "daɪ",
+   "pos": "v",
+   "en": "to stop living",
+   "vi": "chết, qua đời",
+   "band": 1
+  },
+  "provision": {
+   "ipa": "prəˈvɪʒən",
+   "pos": "n",
+   "en": "a part of a will or agreement that says what must happen",
+   "vi": "điều khoản",
+   "band": 4
+  },
+  "official": {
+   "ipa": "əˈfɪʃəl",
+   "pos": "adj",
+   "en": "announced in public by the people in charge",
+   "vi": "chính thức",
+   "band": 1
+  },
+  "foundation": {
+   "ipa": "faʊnˈdeɪʃən",
+   "pos": "n",
+   "en": "an organization that holds money or property for a special purpose",
+   "vi": "quỹ, tổ chức quỹ",
+   "band": 2
+  },
+  "glasses": {
+   "ipa": "ˈɡlæsəz",
+   "pos": "n",
+   "en": "two pieces of glass you wear in front of your eyes to see better",
+   "vi": "kính mắt",
+   "band": 3
+  },
+  "italian": {
+   "ipa": "ˌɪˈtæljən",
+   "pos": "adj",
+   "en": "of Italy or from there",
+   "vi": "thuộc nước Ý",
+   "band": 2
+  },
+  "regulatory": {
+   "ipa": "ˈrɛɡjələˌtɔri",
+   "pos": "adj",
+   "en": "about the government offices that check that companies follow the rules",
+   "vi": "thuộc về cơ quan quản lý",
+   "band": 4
+  },
+  "yes": {
+   "ipa": "jɛs",
+   "pos": "intj",
+   "en": "the word you say to agree or to allow something",
+   "vi": "vâng, đồng ý",
+   "band": 1
+  },
+  "beginning": {
+   "ipa": "bɪˈɡɪnɪŋ",
+   "pos": "n",
+   "en": "the first part of something",
+   "vi": "phần đầu, lúc bắt đầu",
+   "band": 1
+  },
+  "collective": {
+   "ipa": "kəˈlɛktɪv",
+   "pos": "adj",
+   "en": "shared by all the people in a group together",
+   "vi": "chung, tập thể",
+   "band": 4
+  },
+  "equity": {
+   "ipa": "ˈɛkwəti",
+   "pos": "n",
+   "en": "the ownership of a company, or a share of it",
+   "vi": "vốn chủ sở hữu, cổ phần",
+   "band": 4
+  },
+  "ownership": {
+   "ipa": "ˈoʊnɚˌʃɪp",
+   "pos": "n",
+   "en": "the fact that something is yours",
+   "vi": "quyền sở hữu",
+   "band": 3
+  },
+  "preserve": {
+   "ipa": "prəˈzɝv",
+   "pos": "v",
+   "en": "to keep something safe so that it does not change",
+   "vi": "giữ gìn, bảo toàn",
+   "band": 4
+  },
+  "independence": {
+   "ipa": "ˌɪndɪˈpɛndəns",
+   "pos": "n",
+   "en": "being free and not controlled by other people",
+   "vi": "sự độc lập",
+   "band": 2
+  },
+  "respective": {
+   "ipa": "rɪˈspɛktɪv",
+   "pos": "adj",
+   "en": "that each one has; one for each person or company",
+   "vi": "riêng của từng bên, tương ứng",
+   "band": 4
+  },
+  "field": {
+   "ipa": "fild",
+   "pos": "n",
+   "en": "an area of work or business",
+   "vi": "lĩnh vực",
+   "band": 1
+  },
+  "cooperation": {
+   "ipa": "koʊˌɑpɚˈeɪʃən",
+   "pos": "n",
+   "en": "working together with other people or companies",
+   "vi": "sự hợp tác",
+   "band": 4
+  },
+  "makeup": {
+   "ipa": "ˈmeɪˌkʌp",
+   "pos": "n",
+   "en": "color that people put on the face to look good",
+   "vi": "đồ trang điểm",
+   "band": 3
+  },
+  "respect": {
+   "ipa": "rɪˈspɛkt",
+   "pos": "v",
+   "en": "to think that a person or company is very good",
+   "vi": "kính trọng, nể trọng",
+   "band": 1
+  },
+  "partnership": {
+   "ipa": "ˈpɑrtnɚˌʃɪp",
+   "pos": "n",
+   "en": "two or more companies working together for a long time",
+   "vi": "quan hệ đối tác",
+   "band": 3
+  },
+  "license": {
+   "ipa": "ˈlaɪsəns",
+   "pos": "n",
+   "en": "an official agreement that allows a company to use a name",
+   "vi": "giấy phép, hợp đồng nhượng quyền",
+   "band": 3
+  },
+  "agreement": {
+   "ipa": "əˈɡrimənt",
+   "pos": "n",
+   "en": "a plan or promise that two sides both say yes to",
+   "vi": "thỏa thuận, hợp đồng",
+   "band": 2
+  },
+  "instead of": {
+   "ipa": "ˌɪnˈstɛd ʌv",
+   "pos": "phr",
+   "en": "in the place of something",
+   "vi": "thay vì",
+   "band": 1
+  },
+  "characteristic": {
+   "ipa": "ˌkɛrəktɚˈɪstɪk",
+   "pos": "adj",
+   "en": "usual for a person or thing and showing what they are like",
+   "vi": "đặc trưng; (n) đặc điểm",
+   "band": 4
+  },
+  "short-term": {
+   "ipa": "ˌʃɔrtˈtɝm",
+   "pos": "n",
+   "en": "lasting only a short time",
+   "vi": "ngắn hạn"
+  },
+  "opportunity": {
+   "ipa": "ˌɑpɚˈtunəti",
+   "pos": "n",
+   "en": "a chance to do something good",
+   "vi": "cơ hội",
+   "band": 1
+  },
+  "march": {
+   "ipa": "mɑrtʃ",
+   "pos": "name",
+   "en": "the third month of the year",
+   "vi": "tháng Ba",
+   "band": 1
+  },
+  "found": {
+   "ipa": "faʊnd",
+   "pos": "v",
+   "en": "to start a company or an organization",
+   "vi": "thành lập, sáng lập",
+   "band": 1
+  },
+  "employ": {
+   "ipa": "ɛmˈplɔɪ",
+   "pos": "v",
+   "en": "to pay people to work for you",
+   "vi": "thuê, tuyển dụng (nhân viên)",
+   "band": 3
+  },
+  "factory": {
+   "ipa": "ˈfæktɚi",
+   "pos": "n",
+   "en": "a building where people make products",
+   "vi": "nhà máy",
+   "band": 3
+  }
+ },
+ "names": {
+  "Giorgio Armani": {
+   "vi": "nhà thiết kế thời trang người Ý, người sáng lập hãng Armani"
+  },
+  "Armani": {
+   "vi": "Giorgio Armani, hoặc hãng thời trang Ý mang tên ông"
+  },
+  "Giorgio Armani Foundation": {
+   "vi": "quỹ do Giorgio Armani lập ra, đang nắm cổ phần của hãng"
+  },
+  "Armani Group": {
+   "vi": "tập đoàn Armani"
+  },
+  "L'Oréal": {
+   "vi": "tập đoàn mỹ phẩm lớn của Pháp"
+  },
+  "EssilorLuxottica": {
+   "vi": "tập đoàn kính mắt lớn (Pháp – Ý)"
+  },
+  "Teleborsa": {
+   "vi": "hãng tin tài chính của Ý"
+  },
+  "Leo Dell'Orco": {
+   "vi": "chủ tịch Quỹ Giorgio Armani"
+  },
+  "Giuseppe Marsocci": {
+   "vi": "tổng giám đốc (CEO) của tập đoàn Armani"
+  },
+  "LVMH": {
+   "vi": "tập đoàn hàng xa xỉ lớn của Pháp"
+  }
+ }
+}
