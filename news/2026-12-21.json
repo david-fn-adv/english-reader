@@ -1,0 +1,3228 @@
+{
+ "id": "2026-12-21",
+ "domain": "business",
+ "title": "Two Years In, Nike's Boss Asks for More Patience",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/19/nike-turnaround-china-jordan-board/",
+  "outlet": "Fortune",
+  "author": "Phil Wahba",
+  "title": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
+  "date": "2026-12-19",
+  "accessed": "2026-12-21",
+  "note": "Single source. Percentage changes in revenue and sales (11%, 16%, 13%, 27%, 29%, 1%) not used: the source does not state the comparison period; the direction of each change is kept. '80% its level five years ago' not used (unclear). Out-of-level words rendered: 'analysts' as 'experts' / 'experts who advise investors'; 'forecasts' as 'expected'; 'sportswear' explained as 'casual clothes and shoes'; 'port congestion' as 'harbors that are too full'; 'shipment delays' as 'products arrive late'; 'cleanup' as 'cleaning work'; 'profitable growth' as 'growth with profit'; 'in the clear' as 'out of danger'; 'investor day' as 'a presentation to investors'; 'third-party retailers' as 'other online shops'; 'signals' as 'clues'. Hill's 'prioritizing quality of revenue over volume' given in reported speech with 'pursues'. 'Customers have learned to rely on discounts' paraphrases 'wean customers off of discounts'; 'start creating new products again' and 'new ideas' paraphrase 'restore its innovation machine'; 'little excitement' paraphrases the page title 'consumers yawn at its products' (f23).",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "Elliott Hill came out of retirement to fix Nike; little to show; Q2 fiscal results released Thursday; signals comeback sliding backward",
+    "quote": "Elliott Hill came out of retirement to fix Nike. But so far the sportswear giant has precious little to show for it"
+   },
+   {
+    "id": "f1b",
+    "text": "results of second fiscal quarter released on Thursday; signals the comeback might be sliding backward",
+    "quote": "signals in Nike’s second fiscal quarter financial results released on Thursday, that the comeback might be sliding backward."
+   },
+   {
+    "id": "f2",
+    "text": "total revenue dropped to $11 billion, below analysts' forecasts",
+    "quote": "Total revenue dropped 11% to $11 billion, below analysts’ forecasts."
+   },
+   {
+    "id": "f3",
+    "text": "sportswear, Nike's largest business, fell; Jordan brand down; once-mighty Converse continued its collapse",
+    "quote": "sportswear, Nike’s largest business, fell 16%. Meanwhile its Jordan brand was down 13%, and its once-mighty Converse brand continued its collapse"
+   },
+   {
+    "id": "f4",
+    "text": "sales in China down, worse than preceding quarter; no relief until 2029",
+    "quote": "sales in China were down 29%, worsening versus the preceding quarter, and the company said no relief was coming in that market until 2029."
+   },
+   {
+    "id": "f5",
+    "text": "in China Nike is cutting back digital sales through third-party retailers to stop out-of-control discounting and regain premium image",
+    "quote": "Nike is dialing back digital sales made through third-party retailers to rein in out-of-control discounting and regain its premium image."
+   },
+   {
+    "id": "f6",
+    "text": "Hill, Nike veteran, came back out of retirement in 2024; warned at investor day four weeks ago: at least 18 months for revenue to return to growth",
+    "quote": "came back out of retirement in 2024 to pull the company out of its slump, had warned investors and analysts at the company’s investor day only four weeks ago"
+   },
+   {
+    "id": "f6c",
+    "text": "(continued)",
+    "quote": "had warned investors and analysts at the company’s investor day only four weeks ago"
+   },
+   {
+    "id": "f6b",
+    "text": "(continued) at least 18 months for revenue to return to growth",
+    "quote": "that it would take at least 18 months for Nike’s revenue to return to growth."
+   },
+   {
+    "id": "f7",
+    "text": "Hill's comments Thursday suggested the problems were deeper",
+    "quote": "Hill’s comments on Thursday suggested the problems were deeper now and fixing them would be a heavier lift."
+   },
+   {
+    "id": "f8",
+    "text": "Hill quote: restoring growth for Nike Sportswear, Jordan and Greater China",
+    "quote": "“Restoring growth for Nike Sportswear, Jordan and Greater China will require additional action, investment, and time,” Hill told Wall Street on Thursday."
+   },
+   {
+    "id": "f9",
+    "text": "big portion of the decline stems from walking away from discounted sales and focusing its assortment",
+    "quote": "a big portion of the sales decline stems from Nike’s “shrink to grow” approach of walking away from discounted sales and focusing its assortment."
+   },
+   {
+    "id": "f10",
+    "text": "Hill: prioritizing quality of revenue over volume",
+    "quote": "The CEO said that Nike is “prioritizing quality of revenue over volume.”"
+   },
+   {
+    "id": "f11",
+    "text": "shares fell 5% on Friday morning; Wall Street believes after two years Hill should have more to show",
+    "quote": "Nike shares fell 5% on Friday morning, reflecting Wall Street’s belief that after two years, Hill should have more to show for his efforts"
+   },
+   {
+    "id": "f12",
+    "text": "so far this year the stock is down by half",
+    "quote": "So far this year, the stock is down by half"
+   },
+   {
+    "id": "f14",
+    "text": "rivals Vuori, On Running and Alo taking customers",
+    "quote": "hipper rivals like Vuori, On Running and Alo poaching customers"
+   },
+   {
+    "id": "f15",
+    "text": "shipment delays in North America caused by port congestion will cost hundreds of millions of dollars in sales",
+    "quote": "shipment delays in North America caused by port congestion Nike said will cost it hundreds of millions of dollars in sales."
+   },
+   {
+    "id": "f16",
+    "text": "even performance division (running, basketball) fell last quarter",
+    "quote": "even sales in its performance division, which includes products specific to sports like running and basketball, among others, fell 1% last quarter."
+   },
+   {
+    "id": "f17",
+    "text": "a few weeks ago Nike held up its comeback in running as a model for other parts of the business",
+    "quote": "Nike was holding up how its nascent comeback in running would serve as a model for other parts of its business."
+   },
+   {
+    "id": "f18a",
+    "text": "analysts think it will take a long time",
+    "quote": "Wall Street analysts seem to think it’s going to take a long time to right this ship"
+   },
+   {
+    "id": "f18",
+    "text": "Nike must wean customers off discounts and restore its innovation machine",
+    "quote": "assuming Nike even manages to wean customers off of discounts and restore its innovation machine."
+   },
+   {
+    "id": "f19",
+    "text": "Stifel: completing the cleanup does not guarantee profitable growth",
+    "quote": "Stifel analysts said that “completing the cleanup does not guarantee profitable growth,”"
+   },
+   {
+    "id": "f19b",
+    "text": "Guggenheim warned clients 'nothing' suggests business is in the clear, per Yahoo Finance",
+    "quote": "Guggenheim warned its clients that “nothing” suggests the business is in the clear, according to Yahoo Finance."
+   },
+   {
+    "id": "f20",
+    "text": "reports suggest Nike did not perform well over Black Friday weekend; Hill repeated call for patience",
+    "quote": "several reports have suggested that Nike did not perform well over Black Friday weekend. Hill himself reiterated his call for patience."
+   },
+   {
+    "id": "f21",
+    "text": "Hill Thursday: it will take time; significant work ahead",
+    "quote": "“It will take time for that progress to show up in our overall results,” Hill said Thursday. “We know we have significant work ahead.”"
+   },
+   {
+    "id": "f22",
+    "text": "open question: how much longer investors and the board will wait",
+    "quote": "What remains to be seen is how much longer investors, and the board, will be willing to wait."
+   },
+   {
+    "id": "f23",
+    "text": "page title: consumers yawn at its products",
+    "quote": "Nike's CEO is flailing as consumers yawn at its products"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.919,
+  "effective": 0.959,
+  "tokens": 484,
+  "new_core": 9
+ },
+ "vocab": [
+  "clue",
+  "casual",
+  "drag",
+  "stem",
+  "harbor",
+  "presentation",
+  "judgment",
+  "advise",
+  "excitement",
+  "such as",
+  "win back",
+  "at least",
+  "so far",
+  "rely on",
+  "according to",
+  "show up"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "Years",
+      "l": "year",
+      "k": "known"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "nsp": 1,
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Nike",
+      "nsp": 1,
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "Boss",
+      "l": "boss",
+      "k": "known"
+     },
+     {
+      "w": "Asks",
+      "l": "ask",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "More",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "Patience",
+      "l": "patience",
+      "k": "core"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Elliott",
+      "n": "Elliott Hill",
+      "k": "name"
+     },
+     {
+      "w": "Hill",
+      "n": "Elliott Hill",
+      "k": "name"
+     },
+     {
+      "w": "came",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "out",
+      "l": "out",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "retirement",
+      "l": "retirement",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2024",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "fix",
+      "l": "fix",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "nsp": 1,
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "later",
+      "nsp": 1,
+      "l": "later",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "famous",
+      "l": "famous",
+      "k": "known"
+     },
+     {
+      "w": "sports",
+      "l": "sport",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "very",
+      "l": "very",
+      "k": "known"
+     },
+     {
+      "w": "little",
+      "l": "little",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "show",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "nsp": 1,
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "Thursday",
+      "nsp": 1,
+      "l": "thursday",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "reported",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "results",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "quarter",
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "held",
+      "l": "hold",
+      "k": "known"
+     },
+     {
+      "w": "clues",
+      "l": "clue",
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "may",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "sliding",
+      "l": "slide",
+      "k": "core"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "back",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "dropped",
+      "l": "drop",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "11",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "lower",
+      "l": "low",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "expected",
+      "nsp": 1,
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "almost",
+      "l": "almost",
+      "k": "known"
+     },
+     {
+      "w": "every",
+      "l": "every",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "nsp": 1,
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nike",
+      "n": "Nike Sportswear",
+      "k": "name"
+     },
+     {
+      "w": "Sportswear",
+      "nsp": 1,
+      "n": "Nike Sportswear",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "largest",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "nsp": 1,
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "sells",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "casual",
+      "l": "casual",
+      "k": "core"
+     },
+     {
+      "w": "clothes",
+      "l": "clothes",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shoes",
+      "nsp": 1,
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "these",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "casual",
+      "l": "casual",
+      "k": "core"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "nsp": 1,
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Jordan",
+      "n": "Jordan",
+      "k": "name"
+     },
+     {
+      "w": "brand",
+      "l": "brand",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "too",
+      "nsp": 1,
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Converse",
+      "nsp": 1,
+      "n": "Converse",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "brand",
+      "l": "brand",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "once",
+      "l": "once",
+      "k": "known"
+     },
+     {
+      "w": "very",
+      "l": "very",
+      "k": "known"
+     },
+     {
+      "w": "strong",
+      "nsp": 1,
+      "l": "strong",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "continued",
+      "l": "continue",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "collapse",
+      "nsp": 1,
+      "l": "collapse",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Even",
+      "l": "even",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "sports",
+      "l": "sport",
+      "k": "known"
+     },
+     {
+      "w": "such",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "running",
+      "l": "running",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "basketball",
+      "l": "basketball",
+      "k": "known"
+     },
+     {
+      "w": "sold",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "nsp": 1,
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "China",
+      "n": "China",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "heavy",
+      "l": "heavy",
+      "k": "known"
+     },
+     {
+      "w": "drag",
+      "nsp": 1,
+      "l": "drag",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "again",
+      "nsp": 1,
+      "l": "again",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "fall",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "worse",
+      "l": "bad",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "quarter",
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "nsp": 1,
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no",
+      "k": "known"
+     },
+     {
+      "w": "relief",
+      "l": "relief",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "market",
+      "l": "market",
+      "k": "known"
+     },
+     {
+      "w": "until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "2029",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "online",
+      "l": "online",
+      "k": "known"
+     },
+     {
+      "w": "shops",
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "China",
+      "n": "China",
+      "k": "name"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "very",
+      "l": "very",
+      "k": "known"
+     },
+     {
+      "w": "low",
+      "l": "low",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "wants",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "out-of-control",
+      "l": "out-of-control",
+      "k": "known"
+     },
+     {
+      "w": "discounts",
+      "l": "discount",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "disappear",
+      "nsp": 1,
+      "l": "disappear",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "selling",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": "through",
+      "l": "through",
+      "k": "known"
+     },
+     {
+      "w": "those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "shops",
+      "l": "shop",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "win",
+      "l": "win back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "l": "win back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "premium",
+      "l": "premium",
+      "k": "known"
+     },
+     {
+      "w": "image",
+      "nsp": 1,
+      "l": "image",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "drop",
+      "l": "drop",
+      "k": "known"
+     },
+     {
+      "w": "stems",
+      "l": "stem",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "nsp": 1,
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "own",
+      "l": "own",
+      "k": "known"
+     },
+     {
+      "w": "choice",
+      "nsp": 1,
+      "l": "choice",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "walking",
+      "l": "walk",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "discounted",
+      "l": "discount",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "offering",
+      "l": "offer",
+      "k": "known"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "nsp": 1,
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Hill",
+      "n": "Hill",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "pursues",
+      "l": "pursue",
+      "k": "core"
+     },
+     {
+      "w": "quality",
+      "l": "quality",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "over",
+      "l": "over",
+      "k": "known"
+     },
+     {
+      "w": "volume",
+      "nsp": 1,
+      "l": "volume",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "China",
+      "n": "China",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "drag",
+      "nsp": 1,
+      "l": "drag",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Newer",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "rivals",
+      "l": "rival",
+      "k": "core"
+     },
+     {
+      "w": "such",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "such as",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "Vuori",
+      "nsp": 1,
+      "n": "Vuori",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "On",
+      "n": "On Running",
+      "k": "name"
+     },
+     {
+      "w": "Running",
+      "n": "On Running",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Alo",
+      "n": "Alo",
+      "k": "name"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "taking",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "nsp": 1,
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "North",
+      "n": "North America",
+      "k": "name"
+     },
+     {
+      "w": "America",
+      "nsp": 1,
+      "n": "North America",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "arrive",
+      "l": "arrive",
+      "k": "known"
+     },
+     {
+      "w": "late",
+      "nsp": 1,
+      "l": "late",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "delays",
+      "l": "delay",
+      "k": "known"
+     },
+     {
+      "w": "stem",
+      "l": "stem",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "harbors",
+      "l": "harbor",
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "too",
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": "full",
+      "nsp": 1,
+      "l": "full",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "trouble",
+      "l": "trouble",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "harbors",
+      "l": "harbor",
+      "k": "core"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "hundreds",
+      "l": "hundred",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "millions",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "nsp": 1,
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Four",
+      "l": "four",
+      "k": "known"
+     },
+     {
+      "w": "weeks",
+      "l": "week",
+      "k": "known"
+     },
+     {
+      "w": "ago",
+      "nsp": 1,
+      "l": "ago",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Hill",
+      "n": "Hill",
+      "k": "name"
+     },
+     {
+      "w": "gave",
+      "l": "give",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "presentation",
+      "l": "presentation",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "investors",
+      "nsp": 1,
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "presentation",
+      "nsp": 1,
+      "l": "presentation",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "warned",
+      "l": "warn",
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "least",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "18",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "months",
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "climb",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "again",
+      "nsp": 1,
+      "l": "again",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "Thursday",
+      "nsp": 1,
+      "l": "thursday",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "his",
+      "l": "his",
+      "k": "known"
+     },
+     {
+      "w": "words",
+      "l": "word",
+      "k": "known"
+     },
+     {
+      "w": "suggested",
+      "l": "suggest",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "problems",
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "deeper",
+      "nsp": 1,
+      "l": "deep",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "Restoring",
+      "l": "restore",
+      "k": "known"
+     },
+     {
+      "w": "growth",
+      "l": "growth",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike Sportswear",
+      "k": "name"
+     },
+     {
+      "w": "Sportswear",
+      "nsp": 1,
+      "n": "Nike Sportswear",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Jordan",
+      "n": "Jordan",
+      "k": "name"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Greater",
+      "n": "Greater China",
+      "k": "name"
+     },
+     {
+      "w": "China",
+      "n": "Greater China",
+      "k": "name"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "require",
+      "l": "require",
+      "k": "known"
+     },
+     {
+      "w": "additional",
+      "l": "additional",
+      "k": "known"
+     },
+     {
+      "w": "action",
+      "nsp": 1,
+      "l": "action",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "investment",
+      "nsp": 1,
+      "l": "investment",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "judgment",
+      "l": "judgment",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Wall",
+      "n": "Wall Street",
+      "k": "name"
+     },
+     {
+      "w": "Street",
+      "n": "Wall Street",
+      "k": "name"
+     },
+     {
+      "w": "came",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "quickly",
+      "nsp": 1,
+      "l": "quickly",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "5",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "Friday",
+      "l": "friday",
+      "k": "known"
+     },
+     {
+      "w": "morning",
+      "nsp": 1,
+      "l": "morning",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so far",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "far",
+      "l": "so far",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "stock",
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "lost",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "half",
+      "l": "half",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "value",
+      "nsp": 1,
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "advise",
+      "l": "advise",
+      "k": "core"
+     },
+     {
+      "w": "investors",
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": "think",
+      "l": "think",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "repair",
+      "l": "repair",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "take",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "long",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "learned",
+      "l": "learn",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "rely",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "discounts",
+      "nsp": 1,
+      "l": "discount",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "nsp": 1,
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "start",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "creating",
+      "l": "create",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "again",
+      "nsp": 1,
+      "l": "again",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "shoppers",
+      "l": "shopper",
+      "k": "known"
+     },
+     {
+      "w": "show",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "little",
+      "l": "little",
+      "k": "known"
+     },
+     {
+      "w": "excitement",
+      "l": "excitement",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "today",
+      "nsp": 1,
+      "l": "today",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "ideas",
+      "l": "idea",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "bring",
+      "l": "bring",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "excitement",
+      "l": "excitement",
+      "k": "core"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "back",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "Stifel",
+      "n": "Stifel",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "finishing",
+      "l": "finish",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "cleaning",
+      "l": "cleaning",
+      "k": "known"
+     },
+     {
+      "w": "work",
+      "l": "work",
+      "k": "known"
+     },
+     {
+      "w": "does",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "guarantee",
+      "l": "guarantee",
+      "k": "known"
+     },
+     {
+      "w": "growth",
+      "l": "growth",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "profit",
+      "nsp": 1,
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Guggenheim",
+      "n": "Guggenheim",
+      "k": "name"
+     },
+     {
+      "w": "warned",
+      "l": "warn",
+      "k": "core"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "clients",
+      "l": "client",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "nothing",
+      "nsp": 1,
+      "l": "nothing",
+      "k": "known"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "suggests",
+      "l": "suggest",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "out",
+      "l": "out",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "danger",
+      "nsp": 1,
+      "l": "danger",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "according",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "Yahoo",
+      "n": "Yahoo Finance",
+      "k": "name"
+     },
+     {
+      "w": "Finance",
+      "nsp": 1,
+      "n": "Yahoo Finance",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "There",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "bad",
+      "l": "bad",
+      "k": "known"
+     },
+     {
+      "w": "clue",
+      "nsp": 1,
+      "l": "clue",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Several",
+      "l": "several",
+      "k": "known"
+     },
+     {
+      "w": "reports",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "suggest",
+      "l": "suggest",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "Nike",
+      "n": "Nike",
+      "k": "name"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "do",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "well",
+      "l": "well",
+      "k": "known"
+     },
+     {
+      "w": "over",
+      "l": "over",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Black",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "Friday",
+      "n": "Black Friday",
+      "k": "name"
+     },
+     {
+      "w": "weekend",
+      "nsp": 1,
+      "l": "weekend",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Hill",
+      "n": "Hill",
+      "k": "name"
+     },
+     {
+      "w": "again",
+      "l": "again",
+      "k": "known"
+     },
+     {
+      "w": "advised",
+      "l": "advise",
+      "k": "core"
+     },
+     {
+      "w": "patience",
+      "nsp": 1,
+      "l": "patience",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "take",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "progress",
+      "l": "progress",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "show",
+      "l": "show up",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "up",
+      "l": "show up",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "our",
+      "l": "our",
+      "k": "known"
+     },
+     {
+      "w": "overall",
+      "l": "overall",
+      "k": "known"
+     },
+     {
+      "w": "results",
+      "nsp": 1,
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "final",
+      "l": "final",
+      "k": "known"
+     },
+     {
+      "w": "judgment",
+      "l": "judgment",
+      "k": "core"
+     },
+     {
+      "w": "belongs",
+      "l": "belong",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "investors",
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "board",
+      "nsp": 1,
+      "l": "board",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nobody",
+      "l": "nobody",
+      "k": "known"
+     },
+     {
+      "w": "knows",
+      "l": "know",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "much",
+      "l": "much",
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "wait",
+      "nsp": 1,
+      "l": "wait",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {},
+ "names": {
+  "Nike": {
+   "vi": "hãng giày và quần áo thể thao lớn nhất thế giới, của Mỹ"
+  },
+  "Elliott Hill": {
+   "vi": "tổng giám đốc (CEO) của Nike từ năm 2024"
+  },
+  "Hill": {
+   "vi": "Elliott Hill, tổng giám đốc (CEO) của Nike"
+  },
+  "Nike Sportswear": {
+   "vi": "mảng đồ thể thao mặc thường ngày của Nike — mảng lớn nhất của hãng"
+  },
+  "Jordan": {
+   "vi": "thương hiệu giày bóng rổ của Nike, mang tên cầu thủ Michael Jordan"
+  },
+  "Converse": {
+   "vi": "thương hiệu giày vải lâu đời của Mỹ, thuộc Nike"
+  },
+  "China": {
+   "vi": "Trung Quốc"
+  },
+  "Greater China": {
+   "vi": "khu vực Trung Hoa (Trung Quốc đại lục, Hồng Kông, Ma Cao, Đài Loan) theo cách chia thị trường của Nike"
+  },
+  "Vuori": {
+   "vi": "hãng quần áo thể thao của Mỹ"
+  },
+  "On Running": {
+   "vi": "hãng giày chạy bộ của Thụy Sĩ (thương hiệu On)"
+  },
+  "Alo": {
+   "vi": "hãng quần áo tập yoga và thể thao của Mỹ"
+  },
+  "North America": {
+   "vi": "Bắc Mỹ"
+  },
+  "Wall Street": {
+   "vi": "Phố Wall — giới tài chính và đầu tư của Mỹ"
+  },
+  "Stifel": {
+   "vi": "ngân hàng đầu tư của Mỹ"
+  },
+  "Guggenheim": {
+   "vi": "công ty tài chính và đầu tư của Mỹ"
+  },
+  "Yahoo Finance": {
+   "vi": "trang tin tài chính của Yahoo"
+  },
+  "Black Friday": {
+   "vi": "ngày thứ Sáu sau lễ Tạ ơn ở Mỹ, ngày giảm giá lớn nhất năm"
+  }
+ }
+}

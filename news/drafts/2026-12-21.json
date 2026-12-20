@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-21",
+  "domain": "business",
+  "title": "Two Years In, Nike's Boss Asks for More Patience",
+  "source": {
+    "url": "https://fortune.com/2026/12/19/nike-turnaround-china-jordan-board/",
+    "outlet": "Fortune",
+    "author": "Phil Wahba",
+    "title": "Two years into his ‘turnaround,’ Nike CEO Elliott Hill is seeing sales fall in nearly every part of the business",
+    "date": "2026-12-19",
+    "accessed": "2026-12-21",
+    "note": "Single source. Percentage changes in revenue and sales (11%, 16%, 13%, 27%, 29%, 1%) not used: the source does not state the comparison period; the direction of each change is kept. '80% its level five years ago' not used (unclear). Out-of-level words rendered: 'analysts' as 'experts' / 'experts who advise investors'; 'forecasts' as 'expected'; 'sportswear' explained as 'casual clothes and shoes'; 'port congestion' as 'harbors that are too full'; 'shipment delays' as 'products arrive late'; 'cleanup' as 'cleaning work'; 'profitable growth' as 'growth with profit'; 'in the clear' as 'out of danger'; 'investor day' as 'a presentation to investors'; 'third-party retailers' as 'other online shops'; 'signals' as 'clues'. Hill's 'prioritizing quality of revenue over volume' given in reported speech with 'pursues'. 'Customers have learned to rely on discounts' paraphrases 'wean customers off of discounts'; 'start creating new products again' and 'new ideas' paraphrase 'restore its innovation machine'; 'little excitement' paraphrases the page title 'consumers yawn at its products' (f23).",
+    "figures": [
+      {
+        "id": "f1",
+        "text": "Elliott Hill came out of retirement to fix Nike; little to show; Q2 fiscal results released Thursday; signals comeback sliding backward",
+        "quote": "Elliott Hill came out of retirement to fix Nike. But so far the sportswear giant has precious little to show for it"
+      },
+      {
+        "id": "f1b",
+        "text": "results of second fiscal quarter released on Thursday; signals the comeback might be sliding backward",
+        "quote": "signals in Nike’s second fiscal quarter financial results released on Thursday, that the comeback might be sliding backward."
+      },
+      {
+        "id": "f2",
+        "text": "total revenue dropped to $11 billion, below analysts' forecasts",
+        "quote": "Total revenue dropped 11% to $11 billion, below analysts’ forecasts."
+      },
+      {
+        "id": "f3",
+        "text": "sportswear, Nike's largest business, fell; Jordan brand down; once-mighty Converse continued its collapse",
+        "quote": "sportswear, Nike’s largest business, fell 16%. Meanwhile its Jordan brand was down 13%, and its once-mighty Converse brand continued its collapse"
+      },
+      {
+        "id": "f4",
+        "text": "sales in China down, worse than preceding quarter; no relief until 2029",
+        "quote": "sales in China were down 29%, worsening versus the preceding quarter, and the company said no relief was coming in that market until 2029."
+      },
+      {
+        "id": "f5",
+        "text": "in China Nike is cutting back digital sales through third-party retailers to stop out-of-control discounting and regain premium image",
+        "quote": "Nike is dialing back digital sales made through third-party retailers to rein in out-of-control discounting and regain its premium image."
+      },
+      {
+        "id": "f6",
+        "text": "Hill, Nike veteran, came back out of retirement in 2024; warned at investor day four weeks ago: at least 18 months for revenue to return to growth",
+        "quote": "came back out of retirement in 2024 to pull the company out of its slump, had warned investors and analysts at the company’s investor day only four weeks ago"
+      },
+      {
+        "id": "f6c",
+        "text": "(continued)",
+        "quote": "had warned investors and analysts at the company’s investor day only four weeks ago"
+      },
+      {
+        "id": "f6b",
+        "text": "(continued) at least 18 months for revenue to return to growth",
+        "quote": "that it would take at least 18 months for Nike’s revenue to return to growth."
+      },
+      {
+        "id": "f7",
+        "text": "Hill's comments Thursday suggested the problems were deeper",
+        "quote": "Hill’s comments on Thursday suggested the problems were deeper now and fixing them would be a heavier lift."
+      },
+      {
+        "id": "f8",
+        "text": "Hill quote: restoring growth for Nike Sportswear, Jordan and Greater China",
+        "quote": "“Restoring growth for Nike Sportswear, Jordan and Greater China will require additional action, investment, and time,” Hill told Wall Street on Thursday."
+      },
+      {
+        "id": "f9",
+        "text": "big portion of the decline stems from walking away from discounted sales and focusing its assortment",
+        "quote": "a big portion of the sales decline stems from Nike’s “shrink to grow” approach of walking away from discounted sales and focusing its assortment."
+      },
+      {
+        "id": "f10",
+        "text": "Hill: prioritizing quality of revenue over volume",
+        "quote": "The CEO said that Nike is “prioritizing quality of revenue over volume.”"
+      },
+      {
+        "id": "f11",
+        "text": "shares fell 5% on Friday morning; Wall Street believes after two years Hill should have more to show",
+        "quote": "Nike shares fell 5% on Friday morning, reflecting Wall Street’s belief that after two years, Hill should have more to show for his efforts"
+      },
+      {
+        "id": "f12",
+        "text": "so far this year the stock is down by half",
+        "quote": "So far this year, the stock is down by half"
+      },
+      {
+        "id": "f14",
+        "text": "rivals Vuori, On Running and Alo taking customers",
+        "quote": "hipper rivals like Vuori, On Running and Alo poaching customers"
+      },
+      {
+        "id": "f15",
+        "text": "shipment delays in North America caused by port congestion will cost hundreds of millions of dollars in sales",
+        "quote": "shipment delays in North America caused by port congestion Nike said will cost it hundreds of millions of dollars in sales."
+      },
+      {
+        "id": "f16",
+        "text": "even performance division (running, basketball) fell last quarter",
+        "quote": "even sales in its performance division, which includes products specific to sports like running and basketball, among others, fell 1% last quarter."
+      },
+      {
+        "id": "f17",
+        "text": "a few weeks ago Nike held up its comeback in running as a model for other parts of the business",
+        "quote": "Nike was holding up how its nascent comeback in running would serve as a model for other parts of its business."
+      },
+      {
+        "id": "f18a",
+        "text": "analysts think it will take a long time",
+        "quote": "Wall Street analysts seem to think it’s going to take a long time to right this ship"
+      },
+      {
+        "id": "f18",
+        "text": "Nike must wean customers off discounts and restore its innovation machine",
+        "quote": "assuming Nike even manages to wean customers off of discounts and restore its innovation machine."
+      },
+      {
+        "id": "f19",
+        "text": "Stifel: completing the cleanup does not guarantee profitable growth",
+        "quote": "Stifel analysts said that “completing the cleanup does not guarantee profitable growth,”"
+      },
+      {
+        "id": "f19b",
+        "text": "Guggenheim warned clients 'nothing' suggests business is in the clear, per Yahoo Finance",
+        "quote": "Guggenheim warned its clients that “nothing” suggests the business is in the clear, according to Yahoo Finance."
+      },
+      {
+        "id": "f20",
+        "text": "reports suggest Nike did not perform well over Black Friday weekend; Hill repeated call for patience",
+        "quote": "several reports have suggested that Nike did not perform well over Black Friday weekend. Hill himself reiterated his call for patience."
+      },
+      {
+        "id": "f21",
+        "text": "Hill Thursday: it will take time; significant work ahead",
+        "quote": "“It will take time for that progress to show up in our overall results,” Hill said Thursday. “We know we have significant work ahead.”"
+      },
+      {
+        "id": "f22",
+        "text": "open question: how much longer investors and the board will wait",
+        "quote": "What remains to be seen is how much longer investors, and the board, will be willing to wait."
+      },
+      {
+        "id": "f23",
+        "text": "page title: consumers yawn at its products",
+        "quote": "Nike's CEO is flailing as consumers yawn at its products"
+      }
+    ]
+  },
+  "paragraphs": [
+    "Elliott Hill came out of retirement in 2024 to fix Nike. Two years later, the famous sports company has very little to show for it. On Thursday, Nike reported its results for the second quarter of its business year. The numbers held clues that the company may even be sliding back.",
+    "Total revenue dropped to 11 billion dollars. That was lower than experts had expected. Sales fell in almost every part of the business. Nike Sportswear, the largest part, sells casual clothes and shoes. Sales of these casual products fell. The Jordan brand fell too. Converse, a brand that was once very strong, continued its collapse. Even products for sports such as running and basketball sold less.",
+    "China is a heavy drag. Sales there fell again, and the fall was worse than in the quarter before. Nike said no relief would come in that market until 2029. Other online shops in China sell Nike products at very low prices. Nike wants those out-of-control discounts to disappear, so it is selling less through those shops to win back its premium image.",
+    "A big part of the drop stems from Nike's own choice. The company is walking away from discounted sales and offering fewer products. Hill said Nike now pursues quality of revenue over volume. Nevertheless, China is not the only drag. Newer rivals such as Vuori, On Running and Alo are taking customers away. In North America, products arrive late. The delays stem from harbors that are too full. Nike said the trouble at the harbors will cost it hundreds of millions of dollars in sales.",
+    "Four weeks ago, Hill gave a presentation to investors. In that presentation, he warned that revenue would need at least 18 months to climb again. On Thursday, his words suggested that the problems are now deeper. \"Restoring growth for Nike Sportswear, Jordan and Greater China will require additional action, investment, and time,\" he said.",
+    "The judgment of Wall Street came quickly. Nike shares fell 5 percent on Friday morning. So far this year, the stock has lost half of its value.",
+    "Experts who advise investors think the repair will take a long time. Customers have learned to rely on discounts, and Nike must change that. It must also start creating new products again, because shoppers show little excitement about them today. Only new ideas can bring the excitement back. Experts at Stifel said that finishing the cleaning work does not guarantee growth with profit. Guggenheim warned its clients that \"nothing\" suggests the business is out of danger, according to Yahoo Finance.",
+    "There was one more bad clue. Several reports suggest that Nike did not do well over the Black Friday weekend. Hill again advised patience. \"It will take time for that progress to show up in our overall results,\" he said. The final judgment belongs to investors and the board. Nobody knows how much longer they will wait."
+  ],
+  "names": {
+    "Nike": {
+      "vi": "hãng giày và quần áo thể thao lớn nhất thế giới, của Mỹ"
+    },
+    "Elliott Hill": {
+      "vi": "tổng giám đốc (CEO) của Nike từ năm 2024"
+    },
+    "Hill": {
+      "vi": "Elliott Hill, tổng giám đốc (CEO) của Nike"
+    },
+    "Nike Sportswear": {
+      "vi": "mảng đồ thể thao mặc thường ngày của Nike — mảng lớn nhất của hãng"
+    },
+    "Jordan": {
+      "vi": "thương hiệu giày bóng rổ của Nike, mang tên cầu thủ Michael Jordan"
+    },
+    "Converse": {
+      "vi": "thương hiệu giày vải lâu đời của Mỹ, thuộc Nike"
+    },
+    "China": {
+      "vi": "Trung Quốc"
+    },
+    "Greater China": {
+      "vi": "khu vực Trung Hoa (Trung Quốc đại lục, Hồng Kông, Ma Cao, Đài Loan) theo cách chia thị trường của Nike"
+    },
+    "Vuori": {
+      "vi": "hãng quần áo thể thao của Mỹ"
+    },
+    "On Running": {
+      "vi": "hãng giày chạy bộ của Thụy Sĩ (thương hiệu On)"
+    },
+    "Alo": {
+      "vi": "hãng quần áo tập yoga và thể thao của Mỹ"
+    },
+    "North America": {
+      "vi": "Bắc Mỹ"
+    },
+    "Wall Street": {
+      "vi": "Phố Wall — giới tài chính và đầu tư của Mỹ"
+    },
+    "Stifel": {
+      "vi": "ngân hàng đầu tư của Mỹ"
+    },
+    "Guggenheim": {
+      "vi": "công ty tài chính và đầu tư của Mỹ"
+    },
+    "Yahoo Finance": {
+      "vi": "trang tin tài chính của Yahoo"
+    },
+    "Black Friday": {
+      "vi": "ngày thứ Sáu sau lễ Tạ ơn ở Mỹ, ngày giảm giá lớn nhất năm"
+    }
+  }
+}
