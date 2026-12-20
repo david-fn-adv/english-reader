@@ -48,7 +48,7 @@
    {
     "id": "f6",
     "text": "Hill, Nike veteran, came back out of retirement in 2024; warned at investor day four weeks ago: at least 18 months for revenue to return to growth",
-    "quote": "came back out of retirement in 2024 to pull the company out of its slump, had warned investors and analysts at the company’s investor day only four weeks ago"
+    "quote": "came back out of retirement in 2024 to pull the company out of its slump"
    },
    {
     "id": "f6c",
@@ -3171,7 +3171,231 @@
    ]
   }
  ],
- "dict": {},
+ "dict": {
+  "boss": {
+   "ipa": "bɑs",
+   "pos": "n",
+   "en": "the person who leads a company or a group of workers",
+   "vi": "sếp, người đứng đầu",
+   "band": 2
+  },
+  "retirement": {
+   "ipa": "riˈtaɪɚmənt",
+   "pos": "n",
+   "en": "the time after a person stops working, usually when they are older",
+   "vi": "sự nghỉ hưu",
+   "band": 3
+  },
+  "sport": {
+   "ipa": "spɔrt",
+   "pos": "n",
+   "en": "a game or activity people do with their bodies, like running",
+   "vi": "thể thao",
+   "band": 1
+  },
+  "clue": {
+   "ipa": "klu",
+   "pos": "n",
+   "en": "a small sign that helps you understand something or find an answer",
+   "vi": "dấu hiệu, manh mối",
+   "band": 4
+  },
+  "casual": {
+   "ipa": "ˈkæʒəwəl",
+   "pos": "adj",
+   "en": "comfortable and for every day, not for special or serious events",
+   "vi": "(quần áo) thường ngày, thoải mái",
+   "band": 4
+  },
+  "running": {
+   "ipa": "ˈrʌnɪŋ",
+   "pos": "n",
+   "en": "the sport of moving fast on your feet",
+   "vi": "môn chạy bộ",
+   "band": 1
+  },
+  "basketball": {
+   "ipa": "ˈbæskətˌbɔl",
+   "pos": "n",
+   "en": "a game where two teams throw a ball through a high ring",
+   "vi": "bóng rổ",
+   "band": 2
+  },
+  "drag": {
+   "ipa": "dræɡ",
+   "pos": "n",
+   "en": "something that slows you down or makes progress harder",
+   "vi": "gánh nặng, lực cản; (động từ) kéo lê",
+   "band": 4
+  },
+  "out-of-control": {
+   "ipa": "ˌaʊt əv kənˈtroʊl",
+   "pos": "adj",
+   "en": "too strong or too fast for anyone to manage or stop",
+   "vi": "mất kiểm soát"
+  },
+  "win back": {
+   "ipa": "wɪn bæk",
+   "pos": "phr",
+   "en": "to get again something good that you had and lost",
+   "vi": "giành lại, lấy lại",
+   "band": 1
+  },
+  "image": {
+   "ipa": "ˈɪmədʒ",
+   "pos": "n",
+   "en": "the idea that people have about a company, a person or a product",
+   "vi": "hình ảnh (thương hiệu); bức ảnh",
+   "band": 1
+  },
+  "stem": {
+   "ipa": "stɛm",
+   "pos": "v",
+   "en": "to come from something; to be caused by something",
+   "vi": "bắt nguồn (từ); (danh từ) thân cây",
+   "band": 4
+  },
+  "volume": {
+   "ipa": "ˈvɑljum",
+   "pos": "n",
+   "en": "the amount of something, such as how many things are sold",
+   "vi": "số lượng, khối lượng; âm lượng",
+   "band": 2
+  },
+  "harbor": {
+   "ipa": "ˈhɑrbɚ",
+   "pos": "n",
+   "en": "a place on the coast where ships stop to load and leave goods",
+   "vi": "cảng, bến cảng",
+   "band": 4
+  },
+  "hundred": {
+   "ipa": "ˈhʌndrəd",
+   "pos": "n",
+   "en": "the number 100",
+   "vi": "trăm",
+   "band": 2
+  },
+  "presentation": {
+   "ipa": "ˌprɛzənˈteɪʃən",
+   "pos": "n",
+   "en": "a talk in which someone shows and explains plans or results to a group",
+   "vi": "bài thuyết trình, buổi trình bày",
+   "band": 4
+  },
+  "deep": {
+   "ipa": "dip",
+   "pos": "adj",
+   "en": "going far down; also serious and hard to fix",
+   "vi": "sâu; nghiêm trọng",
+   "band": 1
+  },
+  "restore": {
+   "ipa": "rɪˈstɔr",
+   "pos": "v",
+   "en": "to bring something back to the good state it had before",
+   "vi": "khôi phục",
+   "band": 4
+  },
+  "require": {
+   "ipa": "ˌriˈkwaɪɚ",
+   "pos": "v",
+   "en": "to need something",
+   "vi": "đòi hỏi, cần",
+   "band": 1
+  },
+  "action": {
+   "ipa": "ˈækʃən",
+   "pos": "n",
+   "en": "something that you do to reach a goal or fix a problem",
+   "vi": "hành động",
+   "band": 1
+  },
+  "judgment": {
+   "ipa": "ˈdʒʌdʒmənt",
+   "pos": "n",
+   "en": "an opinion you form after thinking carefully about something",
+   "vi": "sự đánh giá, phán xét; phán quyết",
+   "band": 4
+  },
+  "friday": {
+   "ipa": "ˈfraɪdi",
+   "pos": "name",
+   "en": "the day of the week after Thursday",
+   "vi": "thứ Sáu",
+   "band": 1
+  },
+  "advise": {
+   "ipa": "ædˈvaɪz",
+   "pos": "v",
+   "en": "to tell someone what you think they should do",
+   "vi": "khuyên, tư vấn",
+   "band": 4
+  },
+  "repair": {
+   "ipa": "rɪˈpɛr",
+   "pos": "n",
+   "en": "the work of fixing something that is broken or not working well",
+   "vi": "việc sửa chữa; (động từ) sửa",
+   "band": 3
+  },
+  "learn": {
+   "ipa": "lɝn",
+   "pos": "v",
+   "en": "to get new knowledge or a new skill; to start doing something often",
+   "vi": "học; quen dần (với việc gì)",
+   "band": 1
+  },
+  "excitement": {
+   "ipa": "ɪkˈsaɪtmənt",
+   "pos": "n",
+   "en": "a strong, happy feeling of interest in something new",
+   "vi": "sự hào hứng, phấn khích",
+   "band": 4
+  },
+  "cleaning": {
+   "ipa": "ˈklinɪŋ",
+   "pos": "n",
+   "en": "the work of making something clean or putting it in order",
+   "vi": "việc dọn dẹp, làm sạch",
+   "band": 3
+  },
+  "guarantee": {
+   "ipa": "ˌɡɛrənˈti",
+   "pos": "v",
+   "en": "to promise that something will certainly happen",
+   "vi": "bảo đảm",
+   "band": 3
+  },
+  "client": {
+   "ipa": "ˈklaɪənt",
+   "pos": "n",
+   "en": "a person or company that pays for a service or for advice",
+   "vi": "khách hàng (của dịch vụ)",
+   "band": 3
+  },
+  "danger": {
+   "ipa": "ˈdeɪndʒɚ",
+   "pos": "n",
+   "en": "the chance that something bad will happen",
+   "vi": "sự nguy hiểm",
+   "band": 6
+  },
+  "our": {
+   "ipa": "ˈaʊɚ",
+   "pos": "pron",
+   "en": "belonging to us",
+   "vi": "của chúng tôi, của chúng ta",
+   "band": 1
+  },
+  "final": {
+   "ipa": "ˈfaɪnəl",
+   "pos": "adj",
+   "en": "last; coming at the end and not able to be changed",
+   "vi": "cuối cùng",
+   "band": 1
+  }
+ },
  "names": {
   "Nike": {
    "vi": "hãng giày và quần áo thể thao lớn nhất thế giới, của Mỹ"
