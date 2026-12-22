@@ -1,0 +1,3397 @@
+{
+ "id": "2026-12-23",
+ "domain": "travel",
+ "title": "Top Airline Status Now Goes to Big Spenders, Not Frequent Flyers",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/22/airline-elite-status-credit-card-spending-american-united-delta/",
+  "outlet": "Fortune",
+  "author": "Lauren Hartley",
+  "title": "Airline elite status is getting harder to earn: American’s top tier will soon take $225,000",
+  "date": "2026-12-22",
+  "accessed": "2026-12-23",
+  "note": "Single source. Left out: the new Silverbird entry tier and its 10,000 points, United's 22,000/32,000/28,000 point thresholds and 45%/14% rises, Delta's 140 segments, the doubled Silver/Gold/Platinum thresholds, American's 2017 spending minimums, Bastian's remark on card spending and GDP, Southwest and JetBlue, rising costs since the pandemic. 'Taps a card' renders 'swipe'. 'A shield in hard times' renders 'a cushion against economic downturns'. 'Customers did not like it' renders 'proved unpopular'. 'A government report' is the U.S. Government Accountability Office report.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "headline: elite status harder to earn; American's top tier will soon take $225,000",
+    "quote": "Airline elite status is getting harder to earn: American’s top tier will soon take $225,000"
+   },
+   {
+    "id": "f2",
+    "text": "American Airlines' highest published status without flying; today 200,000 dollars in eligible credit card purchases; from March 225,000, or 18,750 a month",
+    "quote": "Today, it takes $200,000 in eligible credit card purchases. Beginning in March, it will take $225,000, or $18,750 a month."
+   },
+   {
+    "id": "f3",
+    "text": "changes to the AAdvantage loyalty program announced by American on Dec. 16 (December 16)",
+    "quote": "The increase is part of sweeping changes to the AAdvantage loyalty program that American announced on Dec. 16."
+   },
+   {
+    "id": "f4",
+    "text": "three highest tiers must earn more points; members without status or an airline credit card earn 40% fewer miles on eligible flights starting May 4",
+    "quote": "members without status or an airline credit card will earn 40% fewer miles on eligible flights starting May 4"
+   },
+   {
+    "id": "f5",
+    "text": "loyal spender more valuable than loyal flyer",
+    "quote": "Being a loyal spender is increasingly more valuable to them than being a loyal flyer."
+   },
+   {
+    "id": "f6",
+    "text": "October: United Airlines to stop counting flights toward elite status beginning in 2027; points earned largely through spending on flights and credit cards; at least four flights a year",
+    "quote": "United Airlines said it would stop counting flights toward elite status thresholds beginning in 2027, relying instead on points earned largely through spending"
+   },
+   {
+    "id": "f7",
+    "text": "In 2013 Delta's highest status, Diamond Medallion: 125,000 qualifying miles or 140 qualifying segments",
+    "quote": "In 2013, Delta customers could qualify for its highest status, Diamond Medallion, by accumulating 125,000 qualifying miles or flying 140 qualifying segments."
+   },
+   {
+    "id": "f8",
+    "text": "2014: Delta introduced minimum spending; Diamond 12,500 dollars on top of flying requirements",
+    "quote": "That began to change in 2014, when Delta introduced minimum spending requirements across its four elite tiers. Travelers pursuing Diamond status had to spend $12,500"
+   },
+   {
+    "id": "f9",
+    "text": "threshold for Diamond has risen 124%, to 28,000 dollars",
+    "quote": "The threshold for Diamond has risen 124%, to $28,000."
+   },
+   {
+    "id": "f10",
+    "text": "American members can now skip the flying altogether",
+    "quote": "Now members can skip the flying altogether, because its co-branded cards earn a base rate of one Loyalty Point per eligible dollar spent."
+   },
+   {
+    "id": "f11",
+    "text": "In 2025 American received 6.2 billion dollars in cash from credit card and other partners; Delta 8.2 billion from American Express, up 11% from the year before",
+    "quote": "In 2025, American received $6.2 billion in cash payments from credit card and other partners. Delta received $8.2 billion from American Express, up 11%"
+   },
+   {
+    "id": "f12",
+    "text": "Gary Leff, airline loyalty expert, author of View From the Wing: tickets are not the most profitable thing; selling miles to banking partners is more lucrative",
+    "quote": "not the tickets that are the most profitable things we sell. It’s much more lucrative when we’re selling miles to our banking partners"
+   },
+   {
+    "id": "f13",
+    "text": "June 2026 report from the U.S. Government Accountability Office: airline credit cards the predominant way customers accumulate airline rewards",
+    "quote": "airline credit cards have become the predominant way customers accumulate airline rewards, according to a June 2026 report from the U.S. Government Accountability Office"
+   },
+   {
+    "id": "f14",
+    "text": "partnerships a cushion against downturns; budget carriers less able to raise money through credit cards",
+    "quote": "That is an advantage over budget carriers, which are less able to raise money through credit cards."
+   },
+   {
+    "id": "f15",
+    "text": "Danielle Giese, GAO director and co-author of the report: money coming in even if people stop flying as often",
+    "quote": "“They still have money coming in even if people stop flying as often,” Danielle Giese, a GAO director and co-author of the report, told Fortune."
+   },
+   {
+    "id": "f16",
+    "text": "airlines once filled empty first-class seats with free upgrades for most frequent flyers; now passengers pay for premium cabins",
+    "quote": "Airlines once filled empty first-class seats mainly with free upgrades for their most frequent flyers."
+   },
+   {
+    "id": "f22",
+    "text": "passengers willing to pay for premium cabins",
+    "quote": "Now they have built their business around passengers willing to pay for premium cabins."
+   },
+   {
+    "id": "f23",
+    "text": "psychological benefit of tier reward; gold or diamond member gets exclusivity",
+    "quote": "“There’s a psychological benefit associated with tier reward. Being a gold member or diamond member gives you exclusivity."
+   },
+   {
+    "id": "f17",
+    "text": "Tong Guo, associate professor of marketing at Duke University: psychological benefit; gold or diamond member feels special",
+    "quote": "So you feel different, you feel special,” Tong Guo, associate professor of marketing at Duke University, told Fortune."
+   },
+   {
+    "id": "f18",
+    "text": "raising requirements preserves exclusivity",
+    "quote": "Raising the requirements can help airlines preserve that sense of exclusivity by keeping lounges and priority services from becoming overcrowded."
+   },
+   {
+    "id": "f19",
+    "text": "In 2023 Delta planned to raise Diamond threshold to 35,000 dollars, then scaled back to 28,000 after changes proved unpopular",
+    "quote": "In 2023, Delta planned to raise its Diamond threshold to $35,000, then scaled the increase back to $28,000 after the changes proved unpopular."
+   },
+   {
+    "id": "f20",
+    "text": "AI makes it easier to compare prices and assess the value of rewards; could weaken loyalty driven by habit or confusion",
+    "quote": "It could weaken loyalty driven by habit or confusion over complex reward structures, while reinforcing loyalty that delivers genuine economic value."
+   },
+   {
+    "id": "f21",
+    "text": "airlines betting customers will keep swiping",
+    "quote": "Airlines are betting customers will keep swiping anyway."
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.878,
+  "effective": 0.956,
+  "tokens": 490,
+  "new_core": 10
+ },
+ "vocab": [
+  "conventional",
+  "wisdom",
+  "quest",
+  "strictly",
+  "tap",
+  "shield",
+  "privilege",
+  "satisfaction",
+  "psychological",
+  "clever",
+  "no longer",
+  "at least",
+  "come in",
+  "even if",
+  "rely on"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Top",
+      "l": "top",
+      "k": "known"
+     },
+     {
+      "w": "Airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "Status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "Now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "Goes",
+      "l": "go",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "Big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "Spenders",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "Frequent",
+      "l": "frequent",
+      "k": "core"
+     },
+     {
+      "w": "Flyers",
+      "l": "flyer",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "You",
+      "l": "you",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "reach",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "highest",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "published",
+      "l": "publish",
+      "k": "known"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "n": "American Airlines",
+      "k": "name"
+     },
+     {
+      "w": "Airlines",
+      "n": "American Airlines",
+      "k": "name"
+     },
+     {
+      "w": "without",
+      "l": "without",
+      "k": "known"
+     },
+     {
+      "w": "ever",
+      "l": "ever",
+      "k": "known"
+     },
+     {
+      "w": "stepping",
+      "l": "step",
+      "k": "known"
+     },
+     {
+      "w": "onto",
+      "l": "onto",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "planes",
+      "nsp": 1,
+      "l": "plane",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Today",
+      "nsp": 1,
+      "l": "today",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "takes",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "200,000",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "purchases",
+      "l": "purchase",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "nsp": 1,
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "credit",
+      "l": "credit",
+      "k": "known"
+     },
+     {
+      "w": "cards",
+      "nsp": 1,
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "From",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "March",
+      "nsp": 1,
+      "l": "march",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "take",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "225,000",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "18,750",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "month",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "bar",
+      "l": "bar",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "changes",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "n": "American",
+      "k": "name"
+     },
+     {
+      "w": "announced",
+      "l": "announce",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "16",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Members",
+      "l": "member",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no",
+      "k": "known"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "credit",
+      "l": "credit",
+      "k": "known"
+     },
+     {
+      "w": "card",
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "earn",
+      "l": "earn",
+      "k": "known"
+     },
+     {
+      "w": "40",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "miles",
+      "l": "mile",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "May",
+      "l": "may",
+      "k": "known"
+     },
+     {
+      "w": "4",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "conventional",
+      "l": "conventional",
+      "k": "core"
+     },
+     {
+      "w": "wisdom",
+      "l": "wisdom",
+      "k": "core"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "simple",
+      "nsp": 1,
+      "l": "simple",
+      "k": "known"
+     },
+     {
+      "w": ":",
+      "k": "plain"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "reward",
+      "l": "reward",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "flying",
+      "nsp": 1,
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "wisdom",
+      "l": "wisdom",
+      "k": "core"
+     },
+     {
+      "w": "no",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "holds",
+      "nsp": 1,
+      "l": "hold",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "For",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "nsp": 1,
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "loyal",
+      "l": "loyal",
+      "k": "core"
+     },
+     {
+      "w": "spender",
+      "l": "spender",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "worth",
+      "l": "worth",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "loyal",
+      "l": "loyal",
+      "k": "core"
+     },
+     {
+      "w": "flyer",
+      "nsp": 1,
+      "l": "flyer",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "nsp": 1,
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "United",
+      "n": "United Airlines",
+      "k": "name"
+     },
+     {
+      "w": "Airlines",
+      "n": "United Airlines",
+      "k": "name"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "stop",
+      "l": "stop",
+      "k": "known"
+     },
+     {
+      "w": "counting",
+      "l": "count",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "toward",
+      "l": "toward",
+      "k": "known"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Members",
+      "l": "member",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "climb",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "points",
+      "nsp": 1,
+      "l": "point",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "earned",
+      "l": "earn",
+      "k": "known"
+     },
+     {
+      "w": "mostly",
+      "l": "mostly",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "nsp": 1,
+      "l": "spend",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "take",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "least",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "four",
+      "l": "four",
+      "k": "known"
+     },
+     {
+      "w": "flights",
+      "l": "flight",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "quest",
+      "l": "quest",
+      "k": "core"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "changed",
+      "nsp": 1,
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2013",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "rules",
+      "l": "rule",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "Air",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "Lines",
+      "n": "Delta Air Lines",
+      "k": "name"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "strictly",
+      "l": "strictly",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "flying",
+      "nsp": 1,
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "customer",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "reach",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "top",
+      "l": "top",
+      "k": "known"
+     },
+     {
+      "w": "level",
+      "nsp": 1,
+      "l": "level",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Diamond",
+      "nsp": 1,
+      "n": "Diamond",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "flying",
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": "125,000",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "miles",
+      "nsp": 1,
+      "l": "mile",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2014",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "added",
+      "l": "add",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": "rule",
+      "l": "rule",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "12,500",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "level",
+      "nsp": 1,
+      "l": "level",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Since",
+      "l": "since",
+      "k": "known"
+     },
+     {
+      "w": "then",
+      "nsp": 1,
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bar",
+      "l": "bar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "Diamond",
+      "n": "Diamond",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "climbed",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "124",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": "%",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "28,000",
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "At",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "n": "American",
+      "k": "name"
+     },
+     {
+      "w": "today",
+      "nsp": 1,
+      "l": "today",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "strictly",
+      "l": "strictly",
+      "k": "core"
+     },
+     {
+      "w": "speaking",
+      "nsp": 1,
+      "l": "speak",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "member",
+      "l": "member",
+      "k": "known"
+     },
+     {
+      "w": "does",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "fly",
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "nsp": 1,
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Why",
+      "l": "why",
+      "k": "known"
+     },
+     {
+      "w": "do",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "prefer",
+      "l": "prefer",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "customer",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "taps",
+      "l": "tap",
+      "k": "core"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "card",
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "flies",
+      "nsp": 1,
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "miles",
+      "l": "mile",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "bank",
+      "l": "bank",
+      "k": "known"
+     },
+     {
+      "w": "partners",
+      "nsp": 1,
+      "l": "partner",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "American",
+      "n": "American",
+      "k": "name"
+     },
+     {
+      "w": "received",
+      "l": "receive",
+      "k": "known"
+     },
+     {
+      "w": "6.2",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "cash",
+      "l": "cash",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "credit",
+      "l": "credit",
+      "k": "known"
+     },
+     {
+      "w": "card",
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "partners",
+      "nsp": 1,
+      "l": "partner",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "received",
+      "l": "receive",
+      "k": "known"
+     },
+     {
+      "w": "8.2",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "n": "American Express",
+      "k": "name"
+     },
+     {
+      "w": "Express",
+      "nsp": 1,
+      "n": "American Express",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "11",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "nsp": 1,
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Selling",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "miles",
+      "l": "mile",
+      "k": "known"
+     },
+     {
+      "w": "pays",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "much",
+      "l": "much",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "selling",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "tickets",
+      "nsp": 1,
+      "l": "ticket",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Gary",
+      "n": "Gary Leff",
+      "k": "name"
+     },
+     {
+      "w": "Leff",
+      "nsp": 1,
+      "n": "Gary Leff",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "expert",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "loyalty",
+      "l": "loyalty",
+      "k": "core"
+     },
+     {
+      "w": "programs",
+      "nsp": 1,
+      "l": "program",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "cash",
+      "l": "cash",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "shield",
+      "l": "shield",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "hard",
+      "l": "hard",
+      "k": "known"
+     },
+     {
+      "w": "times",
+      "nsp": 1,
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "June",
+      "l": "june",
+      "k": "known"
+     },
+     {
+      "w": "2026",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "found",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "credit",
+      "l": "credit",
+      "k": "known"
+     },
+     {
+      "w": "cards",
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "main",
+      "l": "main",
+      "k": "known"
+     },
+     {
+      "w": "way",
+      "l": "way",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "earn",
+      "l": "earn",
+      "k": "known"
+     },
+     {
+      "w": "airline",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "rewards",
+      "nsp": 1,
+      "l": "reward",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "coming",
+      "l": "come in",
+      "ph": 2,
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "come in",
+      "ph": 2,
+      "k": "known"
+     },
+     {
+      "w": "even",
+      "l": "even if",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "if",
+      "l": "even if",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "stop",
+      "l": "stop",
+      "k": "known"
+     },
+     {
+      "w": "flying",
+      "l": "fly",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "often",
+      "nsp": 1,
+      "l": "often",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Danielle",
+      "n": "Danielle Giese",
+      "k": "name"
+     },
+     {
+      "w": "Giese",
+      "nsp": 1,
+      "n": "Danielle Giese",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "authors",
+      "nsp": 1,
+      "l": "author",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Low-cost",
+      "l": "low-cost",
+      "k": "known"
+     },
+     {
+      "w": "airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "can",
+      "nsp": 1,
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "rely",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "shield",
+      "l": "shield",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "way",
+      "nsp": 1,
+      "l": "way",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "quest",
+      "l": "quest",
+      "k": "core"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "worth",
+      "l": "worth",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "once",
+      "l": "once",
+      "k": "known"
+     },
+     {
+      "w": "gave",
+      "l": "give",
+      "k": "known"
+     },
+     {
+      "w": "empty",
+      "l": "empty",
+      "k": "known"
+     },
+     {
+      "w": "first-class",
+      "l": "first-class",
+      "k": "known"
+     },
+     {
+      "w": "seats",
+      "l": "seat",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "most",
+      "l": "most",
+      "k": "known"
+     },
+     {
+      "w": "frequent",
+      "l": "frequent",
+      "k": "core"
+     },
+     {
+      "w": "flyers",
+      "l": "flyer",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "free",
+      "l": "free",
+      "k": "known"
+     },
+     {
+      "w": "upgrades",
+      "nsp": 1,
+      "l": "upgrade",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Now",
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "premium",
+      "l": "premium",
+      "k": "known"
+     },
+     {
+      "w": "cabin",
+      "l": "cabin",
+      "k": "core"
+     },
+     {
+      "w": "seats",
+      "nsp": 1,
+      "l": "seat",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "conventional",
+      "l": "conventional",
+      "k": "core"
+     },
+     {
+      "w": "reward",
+      "l": "reward",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "loyal",
+      "l": "loyal",
+      "k": "core"
+     },
+     {
+      "w": "flyers",
+      "l": "flyer",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "harder",
+      "l": "hard",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "get",
+      "nsp": 1,
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "privilege",
+      "l": "privilege",
+      "k": "core"
+     },
+     {
+      "w": "costs",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "brings",
+      "l": "bring",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "nsp": 1,
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "satisfaction",
+      "l": "satisfaction",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "psychological",
+      "nsp": 1,
+      "l": "psychological",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Gold",
+      "l": "gold",
+      "k": "known"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "diamond",
+      "l": "diamond",
+      "k": "known"
+     },
+     {
+      "w": "status",
+      "l": "status",
+      "k": "known"
+     },
+     {
+      "w": "makes",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "member",
+      "l": "member",
+      "k": "known"
+     },
+     {
+      "w": "feel",
+      "l": "feel",
+      "k": "known"
+     },
+     {
+      "w": "special",
+      "nsp": 1,
+      "l": "special",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "Tong",
+      "n": "Tong Guo",
+      "k": "name"
+     },
+     {
+      "w": "Guo",
+      "n": "Tong Guo",
+      "k": "name"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Duke",
+      "n": "Duke University",
+      "k": "name"
+     },
+     {
+      "w": "University",
+      "nsp": 1,
+      "n": "Duke University",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "bar",
+      "l": "bar",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "protects",
+      "l": "protect",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "psychological",
+      "l": "psychological",
+      "k": "core"
+     },
+     {
+      "w": "satisfaction",
+      "nsp": 1,
+      "l": "satisfaction",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "share",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "privilege",
+      "nsp": 1,
+      "l": "privilege",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "go",
+      "l": "go",
+      "k": "known"
+     },
+     {
+      "w": "too",
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": "far",
+      "nsp": 1,
+      "l": "far",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2023",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f19"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "planned",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "raise",
+      "l": "raise",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Diamond",
+      "n": "Diamond",
+      "k": "name"
+     },
+     {
+      "w": "bar",
+      "l": "bar",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "35,000",
+      "k": "plain",
+      "fig": "f19"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "like",
+      "l": "like",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "nsp": 1,
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "Delta",
+      "n": "Delta",
+      "k": "name"
+     },
+     {
+      "w": "cut",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "rise",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "back",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Guo",
+      "n": "Guo",
+      "k": "name"
+     },
+     {
+      "w": "sees",
+      "l": "see",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "test",
+      "nsp": 1,
+      "l": "test",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "With",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "clever",
+      "l": "clever",
+      "k": "core"
+     },
+     {
+      "w": "AI",
+      "n": "AI",
+      "k": "name"
+     },
+     {
+      "w": "tools",
+      "nsp": 1,
+      "l": "tool",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "compare",
+      "l": "compare",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "see",
+      "l": "see",
+      "k": "known"
+     },
+     {
+      "w": "what",
+      "l": "what",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "points",
+      "l": "point",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "really",
+      "l": "really",
+      "k": "known"
+     },
+     {
+      "w": "worth",
+      "nsp": 1,
+      "l": "worth",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "clever",
+      "l": "clever",
+      "k": "core"
+     },
+     {
+      "w": "tools",
+      "l": "tool",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "hurt",
+      "l": "hurt",
+      "k": "known"
+     },
+     {
+      "w": "loyalty",
+      "l": "loyalty",
+      "k": "core"
+     },
+     {
+      "w": "built",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "habit",
+      "l": "habit",
+      "k": "core"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "confusion",
+      "nsp": 1,
+      "l": "confusion",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Airlines",
+      "l": "airline",
+      "k": "core"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "betting",
+      "l": "bet",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "tap",
+      "l": "tap",
+      "k": "core"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "cards",
+      "l": "card",
+      "k": "known"
+     },
+     {
+      "w": "anyway",
+      "nsp": 1,
+      "l": "anyway",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "flyer": {
+   "ipa": "ˈflaɪɚ",
+   "pos": "n",
+   "en": "a person who travels by plane",
+   "vi": "người đi máy bay; tờ rơi",
+   "band": 8
+  },
+  "publish": {
+   "ipa": "ˈpʌblɪʃ",
+   "pos": "v",
+   "en": "to make something known to everyone, for example in a book or online",
+   "vi": "công bố, xuất bản",
+   "band": 1
+  },
+  "onto": {
+   "ipa": "ˈɑntu",
+   "pos": "prep",
+   "en": "to a place on top of or inside something",
+   "vi": "lên trên, lên (xe, máy bay)",
+   "band": 2
+  },
+  "credit": {
+   "ipa": "ˈkrɛdət",
+   "pos": "n",
+   "en": "money that a bank lets you use now and pay back later",
+   "vi": "tín dụng; credit card = thẻ tín dụng",
+   "band": 1
+  },
+  "bar": {
+   "ipa": "bɑr",
+   "pos": "n",
+   "en": "the level that you must reach to get something",
+   "vi": "mức yêu cầu, ngưỡng; quán bar; thanh",
+   "band": 1
+  },
+  "conventional": {
+   "ipa": "kənˈvɛnʃənəl",
+   "pos": "adj",
+   "en": "usual; done in the way most people have done it for a long time",
+   "vi": "thông thường, truyền thống",
+   "band": 4
+  },
+  "wisdom": {
+   "ipa": "ˈwɪzdəm",
+   "pos": "n",
+   "en": "good ideas that come from long experience",
+   "vi": "sự khôn ngoan, hiểu biết; conventional wisdom = quan niệm chung",
+   "band": 4
+  },
+  "reward": {
+   "ipa": "rɪˈwɔrd",
+   "pos": "n",
+   "en": "something good that you get because you did something",
+   "vi": "phần thưởng",
+   "band": 3
+  },
+  "spender": {
+   "ipa": "ˈspɛndɚ",
+   "pos": "n",
+   "en": "a person who spends money",
+   "vi": "người tiêu tiền"
+  },
+  "quest": {
+   "ipa": "kwɛst",
+   "pos": "n",
+   "en": "a long, hard try to find or get something",
+   "vi": "cuộc theo đuổi, cuộc tìm kiếm",
+   "band": 4
+  },
+  "strictly": {
+   "ipa": "ˈstrɪktli",
+   "pos": "adv",
+   "en": "only, and nothing else; in a very exact way",
+   "vi": "chỉ, hoàn toàn; strictly speaking = nói cho chính xác",
+   "band": 4
+  },
+  "prefer": {
+   "ipa": "prəˈfɝ",
+   "pos": "v",
+   "en": "to like one thing more than another",
+   "vi": "thích hơn",
+   "band": 2
+  },
+  "tap": {
+   "ipa": "tæp",
+   "pos": "v",
+   "en": "to touch something quickly and lightly, for example a card on a machine",
+   "vi": "chạm (thẻ), quẹt thẻ; gõ nhẹ",
+   "band": 4
+  },
+  "shield": {
+   "ipa": "ʃild",
+   "pos": "n",
+   "en": "something that keeps you safe from harm",
+   "vi": "tấm khiên, lá chắn",
+   "band": 4
+  },
+  "come in": {
+   "ipa": "kʌm ɪn",
+   "pos": "phr",
+   "en": "to arrive; when money comes in, a business receives it",
+   "vi": "(tiền) chảy vào, thu về; đi vào",
+   "band": 1
+  },
+  "author": {
+   "ipa": "ˈɔθɚ",
+   "pos": "n",
+   "en": "the person who wrote a book or a report",
+   "vi": "tác giả",
+   "band": 1
+  },
+  "first-class": {
+   "ipa": "ˌfɝstˈklæs",
+   "pos": "n",
+   "en": "the best and most expensive seats on a plane or train",
+   "vi": "hạng nhất"
+  },
+  "privilege": {
+   "ipa": "ˈprɪvlədʒ",
+   "pos": "n",
+   "en": "a special right or good thing that only some people have",
+   "vi": "đặc quyền",
+   "band": 4
+  },
+  "satisfaction": {
+   "ipa": "ˌsætəsˈfækʃən",
+   "pos": "n",
+   "en": "the good feeling when you get what you wanted",
+   "vi": "sự hài lòng, thỏa mãn",
+   "band": 4
+  },
+  "psychological": {
+   "ipa": "ˌsaɪkəˈlɑdʒɪkəl",
+   "pos": "adj",
+   "en": "about the mind and feelings, not the body or money",
+   "vi": "(thuộc) tâm lý",
+   "band": 4
+  },
+  "gold": {
+   "ipa": "ɡoʊld",
+   "pos": "n",
+   "en": "a yellow metal that costs a lot; also a high level in a program",
+   "vi": "vàng; hạng Vàng",
+   "band": 1
+  },
+  "diamond": {
+   "ipa": "ˈdaɪmənd",
+   "pos": "n",
+   "en": "a very hard, bright stone that costs a lot; also a top level",
+   "vi": "kim cương; hạng Kim cương",
+   "band": 3
+  },
+  "clever": {
+   "ipa": "ˈklɛvɚ",
+   "pos": "adj",
+   "en": "quick at learning and understanding; smart",
+   "vi": "thông minh, khéo léo",
+   "band": 4
+  },
+  "bet": {
+   "ipa": "bɛt",
+   "pos": "v",
+   "en": "to act because you believe something will happen",
+   "vi": "đặt cược, tin chắc rằng",
+   "band": 2
+  },
+  "anyway": {
+   "ipa": "ˈɛniˌweɪ",
+   "pos": "adv",
+   "en": "in any case; even with a problem or a reason not to",
+   "vi": "dù sao thì vẫn",
+   "band": 2
+  }
+ },
+ "names": {
+  "American Airlines": {
+   "vi": "hãng hàng không lớn của Mỹ"
+  },
+  "American": {
+   "vi": "American Airlines, hãng hàng không lớn của Mỹ"
+  },
+  "United Airlines": {
+   "vi": "hãng hàng không lớn của Mỹ"
+  },
+  "Delta Air Lines": {
+   "vi": "hãng hàng không lớn của Mỹ"
+  },
+  "Delta": {
+   "vi": "Delta Air Lines, hãng hàng không lớn của Mỹ"
+  },
+  "Diamond": {
+   "vi": "hạng Kim cương — hạng hội viên cao nhất của Delta"
+  },
+  "American Express": {
+   "vi": "công ty thẻ tín dụng của Mỹ, đối tác phát hành thẻ của Delta"
+  },
+  "Gary Leff": {
+   "vi": "chuyên gia về chương trình khách hàng thân thiết của các hãng bay, tác giả trang View From the Wing"
+  },
+  "Danielle Giese": {
+   "vi": "giám đốc tại Văn phòng Kiểm toán Chính phủ Mỹ (GAO), đồng tác giả báo cáo"
+  },
+  "Tong Guo": {
+   "vi": "phó giáo sư marketing tại Đại học Duke (Mỹ)"
+  },
+  "Guo": {
+   "vi": "Tong Guo, phó giáo sư marketing tại Đại học Duke"
+  },
+  "Duke University": {
+   "vi": "Đại học Duke, bang North Carolina, Mỹ"
+  },
+  "AI": {
+   "vi": "trí tuệ nhân tạo"
+  }
+ }
+}
