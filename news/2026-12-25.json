@@ -1,0 +1,3355 @@
+{
+ "id": "2026-12-25",
+ "domain": "fashion",
+ "title": "Shein Shares Have Lost a Quarter of Their Value",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fashionunited.uk/news/business/shein-shares-down-27-since-september-ipo/2026122491984",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Shein shares down 27% since September IPO",
+  "date": "2026-12-24",
+  "accessed": "2026-12-25",
+  "note": "Single source; the page says the article was written with the assistance of AI. 'Initial public offering / offer price' rendered as 'the price buyers paid at the start'; 'duty-free parcel flows' as 'small packages that entered Europe without tax'; 'per item category' as 'each kind of item'; 'analysts' as 'bank experts'; 'mean 12-month target' as 'average target for the next 12 months'; 'broadly flat' and 'stabilise' as 'steady'; 'lock-ups expire' explained as early investors being allowed to sell; 'neutral' rating explained in one added sentence; 'investigation' as 'inquiry'; 'pressure from regulators' as 'pressure from governments'; 'weigh on European results in the near term' as 'hurt its European results for some time'; 'targets range from … to …' as a 'spectrum'. Title: 26.7% (more than a quarter, per the source's subheading).",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "closed at 35.58 Hong Kong dollars on December 23, 26.7% below the 48.56 Hong Kong dollars paid in the IPO",
+    "quote": "closed at 35.58 Hong Kong dollars on December 23, 26.7% below the 48.56 Hong Kong dollars investors paid in its initial public offering (IPO)"
+   },
+   {
+    "id": "f2",
+    "text": "China-founded fast fashion retailer",
+    "quote": "Shares in the Singapore-headquartered, China-founded fast fashion retailer"
+   },
+   {
+    "id": "f3",
+    "text": "trading started September 1; average company in the FashionUnited Top 100 lost about 8%",
+    "quote": "Since the shares started trading on September 1, the average company in the FashionUnited Top 100 has lost about 8% of its value"
+   },
+   {
+    "id": "f4",
+    "text": "one of the weaker fashion investments of the autumn; gap says more about Shein's business model than the market",
+    "quote": "The gap says more about Shein's business model than about the market."
+   },
+   {
+    "id": "f5",
+    "text": "duty-free parcel flows behind its five-dollar dresses have ended in Europe",
+    "quote": "where the duty-free parcel flows that underpinned its five-dollar dresses have ended"
+   },
+   {
+    "id": "f6",
+    "text": "closed below the offer price on every trading day since listing",
+    "quote": "The shares have closed below the offer price on every trading day since listing."
+   },
+   {
+    "id": "f7",
+    "text": "value about 26.30 billion dollars at the offer price; 19.35 billion dollars at the December 23 close",
+    "quote": "or about 26.30 billion dollars. At the December 23 close, the company was worth 151.55 billion Hong Kong dollars, or 19.35 billion dollars"
+   },
+   {
+    "id": "f8",
+    "text": "rivals: Spain's Inditex rose 2.5%, Sweden's H&M broadly flat, Japan's Fast Retailing (owner of Uniqlo) gained 5.3%",
+    "quote": "shares in Spain's Inditex rose 2.5%, those in Sweden's H&M were broadly flat and Japan's Fast Retailing, owner of Uniqlo, gained 5.3%"
+   },
+   {
+    "id": "f9",
+    "text": "third-quarter figures published November 25: revenue fell 5.9% to 10.27 billion dollars",
+    "quote": "Third-quarter figures, published on November 25, showed the trade-off Shein has chosen. Revenue fell 5.9% to 10.27 billion dollars."
+   },
+   {
+    "id": "f10",
+    "text": "Europe revenue fell 27.6% to 2.98 billion dollars after Shein raised prices to cover the EU three-euro duty per item category on parcels worth less than 150 euros, in force since July 1, and cut online advertising",
+    "quote": "raised prices to cover the European Union's three-euro duty per item category on parcels worth less than 150 euros, in force since July 1, and cut online advertising"
+   },
+   {
+    "id": "f11",
+    "text": "US revenue fell 9.4%",
+    "quote": "US revenue fell 9.4% to 2.37 billion dollars"
+   },
+   {
+    "id": "f13",
+    "text": "operating income rose 17.4% to 743 million dollars, helped by a 41.5% cut in marketing spending",
+    "quote": "Operating income rose 17.4% to 743 million dollars, helped by a 41.5% cut in marketing spending"
+   },
+   {
+    "id": "f14",
+    "text": "CEO Sky Xu expects European demand to recover gradually from the second half of 2027, when most deliveries come from local stock rather than China (The Paper)",
+    "quote": "he expects European demand to recover gradually from the second half of 2027, when most deliveries in the region are to come from local stock rather than from China"
+   },
+   {
+    "id": "f15",
+    "text": "12 analysts polled by S&P Global: buy on average, mean 12-month target 46.05 Hong Kong dollars, about 30% above the current price",
+    "quote": "The 12 analysts polled by S&P Global rate the stock a buy on average, with a mean 12-month target of 46.05 Hong Kong dollars, about 30% above the current price."
+   },
+   {
+    "id": "f16",
+    "text": "UBS rates the stock neutral, 42 Hong Kong dollar target; wants US revenue to improve and European demand to stabilise first",
+    "quote": "UBS, which rates the stock neutral with a 42 Hong Kong dollar target, wants to see US revenue improve and European demand stabilise first."
+   },
+   {
+    "id": "f17",
+    "text": "13.83 billion dollars in cash and short-term investments at the end of September; no bank debt",
+    "quote": "Shein held 13.83 billion dollars in cash and short-term investments at the end of September and had no bank debt"
+   },
+   {
+    "id": "f18",
+    "text": "February 28: lock-ups on shares of cornerstone and many pre-IPO investors expire; more shares can come onto the market",
+    "quote": "The next date for shareholders is February 28, when lock-ups on shares held by cornerstone investors and many pre-IPO shareholders expire."
+   },
+   {
+    "id": "f19",
+    "text": "anyone who bought at the IPO carries the whole share price fall as a loss",
+    "quote": "Shein has not paid a dividend since listing, so the share price fall is the whole loss for anyone who bought at the IPO."
+   },
+   {
+    "id": "f20",
+    "text": "regulator pressure: agreed to pay 100 million dollars to settle a US Federal Trade Commission investigation; extra two-euro EU handling fee per item category since November 1, expected to weigh on European results in the near term",
+    "quote": "Shein agreed to pay 100 million dollars to settle a US Federal Trade Commission investigation, and an extra two-euro EU handling fee per item category took effect on November 1"
+   },
+   {
+    "id": "f21",
+    "text": "analyst targets range from 23 Hong Kong dollars at Jefferies to 62 Hong Kong dollars at Goldman Sachs",
+    "quote": "Their targets range from 23 Hong Kong dollars at Jefferies, which cut its target from 26 Hong Kong dollars on September 29, the day after the first results, to 62 Hong Kong dollars at Goldman Sachs."
+   },
+   {
+    "id": "f22",
+    "text": "no date yet for fourth-quarter results, which will show whether the profit recovery holds while sales fall",
+    "quote": "Shein has not yet set a date for its fourth-quarter results, which will show whether the profit recovery holds while sales fall."
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.908,
+  "effective": 0.961,
+  "tokens": 495,
+  "new_core": 8
+ },
+ "vocab": [
+  "bitter",
+  "translate",
+  "encounter",
+  "applicable",
+  "inquiry",
+  "sometime",
+  "spectrum",
+  "neutral",
+  "a bit",
+  "rely on",
+  "kind of",
+  "thanks to",
+  "according to"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "Shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "Have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "Lost",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "Quarter",
+      "l": "quarter",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "Value",
+      "l": "value",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "sells",
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": "very",
+      "l": "very",
+      "k": "known"
+     },
+     {
+      "w": "cheap",
+      "l": "cheap",
+      "k": "known"
+     },
+     {
+      "w": "clothes",
+      "l": "clothes",
+      "k": "known"
+     },
+     {
+      "w": "online",
+      "nsp": 1,
+      "l": "online",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "founded",
+      "l": "found",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "China",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "September",
+      "l": "september",
+      "k": "known"
+     },
+     {
+      "w": "1",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "started",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "trading",
+      "l": "trade",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "nsp": 1,
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "For",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "buyers",
+      "nsp": 1,
+      "l": "buyer",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "been",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "bitter",
+      "l": "bitter",
+      "k": "core"
+     },
+     {
+      "w": "autumn",
+      "nsp": 1,
+      "l": "autumn",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Buyers",
+      "l": "buyer",
+      "k": "known"
+     },
+     {
+      "w": "paid",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "48.56",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "share",
+      "nsp": 1,
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "23",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "closed",
+      "l": "close",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "35.58",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "decrease",
+      "l": "decrease",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "26.7",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "translates",
+      "l": "translate",
+      "k": "core"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "slide",
+      "l": "slide",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "value",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "26.30",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "19.35",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "billion",
+      "nsp": 1,
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "bitter",
+      "l": "bitter",
+      "k": "core"
+     },
+     {
+      "w": "result",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "anyone",
+      "l": "anyone",
+      "k": "known"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "bought",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "nsp": 1,
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "FashionUnited",
+      "nsp": 1,
+      "n": "FashionUnited",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "list",
+      "l": "list",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "100",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "big",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "fashion",
+      "l": "fashion",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "lost",
+      "l": "lose",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "8",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "period",
+      "nsp": 1,
+      "l": "period",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shein",
+      "nsp": 1,
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "biggest",
+      "l": "big",
+      "k": "known"
+     },
+     {
+      "w": "rivals",
+      "l": "rival",
+      "k": "core"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "better",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shares",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Inditex",
+      "n": "Inditex",
+      "k": "name"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Spain",
+      "k": "name"
+     },
+     {
+      "w": "rose",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "bit",
+      "nsp": 1,
+      "l": "a bit",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "2.5",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Fast",
+      "n": "Fast Retailing",
+      "k": "name"
+     },
+     {
+      "w": "Retailing",
+      "n": "Fast Retailing",
+      "k": "name"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Japan",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "owner",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Uniqlo",
+      "nsp": 1,
+      "n": "Uniqlo",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "climbed",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "5.3",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "weakness",
+      "l": "weakness",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "market",
+      "nsp": 1,
+      "l": "market",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "encountered",
+      "l": "encounter",
+      "k": "core"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "nsp": 1,
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "For",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "small",
+      "l": "small",
+      "k": "known"
+     },
+     {
+      "w": "packages",
+      "l": "package",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "overseas",
+      "l": "overseas",
+      "k": "core"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "enter",
+      "l": "enter",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "k": "name"
+     },
+     {
+      "w": "without",
+      "l": "without",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "nsp": 1,
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shein",
+      "nsp": 1,
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "five-dollar",
+      "l": "five-dollar",
+      "k": "known"
+     },
+     {
+      "w": "dresses",
+      "l": "dress",
+      "k": "known"
+     },
+     {
+      "w": "relied",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "rule",
+      "nsp": 1,
+      "l": "rule",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Since",
+      "l": "since",
+      "k": "known"
+     },
+     {
+      "w": "July",
+      "l": "july",
+      "k": "known"
+     },
+     {
+      "w": "1",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "European",
+      "n": "European Union",
+      "k": "name"
+     },
+     {
+      "w": "Union",
+      "n": "European Union",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "charged",
+      "l": "charge",
+      "k": "known"
+     },
+     {
+      "w": "three",
+      "l": "three",
+      "k": "known"
+     },
+     {
+      "w": "euros",
+      "l": "euro",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "kind",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "item",
+      "nsp": 1,
+      "l": "item",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "applicable",
+      "l": "applicable",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "packages",
+      "l": "package",
+      "k": "known"
+     },
+     {
+      "w": "worth",
+      "l": "worth",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "150",
+      "k": "plain",
+      "fig": "f10"
+     },
+     {
+      "w": "euros",
+      "nsp": 1,
+      "l": "euro",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "raised",
+      "l": "raise",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "cover",
+      "l": "cover",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "cost",
+      "nsp": 1,
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "third-quarter",
+      "l": "third-quarter",
+      "k": "known"
+     },
+     {
+      "w": "results",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "arrived",
+      "l": "arrive",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "25",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "5.9",
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "10.27",
+      "k": "plain",
+      "fig": "f9"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "translated",
+      "l": "translate",
+      "k": "core"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "fewer",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "nsp": 1,
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "fell",
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": "27.6",
+      "k": "plain",
+      "fig": "f10"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "2.98",
+      "k": "plain",
+      "fig": "f10"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Revenue",
+      "l": "revenue",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "United",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "States",
+      "n": "United States",
+      "k": "name"
+     },
+     {
+      "w": "showed",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "decrease",
+      "l": "decrease",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "9.4",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "profit",
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": "moved",
+      "l": "move",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "way",
+      "nsp": 1,
+      "l": "way",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Operating",
+      "l": "operate",
+      "k": "known"
+     },
+     {
+      "w": "income",
+      "l": "income",
+      "k": "known"
+     },
+     {
+      "w": "rose",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "17.4",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "743",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "partly",
+      "l": "partly",
+      "k": "known"
+     },
+     {
+      "w": "thanks",
+      "l": "thanks to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "thanks to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "41.5",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "cut",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "marketing",
+      "l": "marketing",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "nsp": 1,
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "encountered",
+      "l": "encounter",
+      "k": "core"
+     },
+     {
+      "w": "pressure",
+      "l": "pressure",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "governments",
+      "nsp": 1,
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "US",
+      "k": "name"
+     },
+     {
+      "w": "Federal",
+      "n": "Federal Trade Commission",
+      "k": "name"
+     },
+     {
+      "w": "Trade",
+      "n": "Federal Trade Commission",
+      "k": "name"
+     },
+     {
+      "w": "Commission",
+      "n": "Federal Trade Commission",
+      "k": "name"
+     },
+     {
+      "w": "opened",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "inquiry",
+      "l": "inquiry",
+      "k": "core"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "agreed",
+      "l": "agree",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "100",
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "settle",
+      "l": "settle",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "inquiry",
+      "nsp": 1,
+      "l": "inquiry",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "extra",
+      "l": "extra",
+      "k": "known"
+     },
+     {
+      "w": "fee",
+      "l": "fee",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "euros",
+      "l": "euro",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "kind",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "item",
+      "l": "item",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "been",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "applicable",
+      "l": "applicable",
+      "k": "core"
+     },
+     {
+      "w": "since",
+      "l": "since",
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": "1",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Sky",
+      "n": "Sky Xu",
+      "k": "name"
+     },
+     {
+      "w": "Xu",
+      "n": "Sky Xu",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "chief",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "executive",
+      "l": "executive",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Shein",
+      "nsp": 1,
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Chinese",
+      "l": "chinese",
+      "k": "known"
+     },
+     {
+      "w": "news",
+      "l": "news",
+      "k": "known"
+     },
+     {
+      "w": "site",
+      "l": "site",
+      "k": "known"
+     },
+     {
+      "w": "The",
+      "n": "The Paper",
+      "k": "name"
+     },
+     {
+      "w": "Paper",
+      "nsp": 1,
+      "n": "The Paper",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "expects",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "demand",
+      "l": "demand",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "k": "name"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "recover",
+      "l": "recover",
+      "k": "known"
+     },
+     {
+      "w": "gradually",
+      "nsp": 1,
+      "l": "gradually",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "should",
+      "l": "should",
+      "k": "known"
+     },
+     {
+      "w": "begin",
+      "l": "begin",
+      "k": "known"
+     },
+     {
+      "w": "sometime",
+      "l": "sometime",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "half",
+      "l": "half",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f14"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "By",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "then",
+      "nsp": 1,
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "most",
+      "l": "most",
+      "k": "known"
+     },
+     {
+      "w": "deliveries",
+      "l": "delivery",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Europe",
+      "k": "name"
+     },
+     {
+      "w": "should",
+      "l": "should",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "local",
+      "l": "local",
+      "k": "known"
+     },
+     {
+      "w": "stock",
+      "nsp": 1,
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "China",
+      "nsp": 1,
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Bank",
+      "l": "bank",
+      "k": "known"
+     },
+     {
+      "w": "experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "positive",
+      "l": "positive",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "share",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f15"
+     },
+     {
+      "w": "experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "asked",
+      "l": "ask",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "S&P",
+      "n": "S&P Global",
+      "k": "name"
+     },
+     {
+      "w": "Global",
+      "n": "S&P Global",
+      "k": "name"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "target",
+      "l": "target",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "46.05",
+      "k": "plain",
+      "fig": "f15"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "next",
+      "l": "next",
+      "k": "known"
+     },
+     {
+      "w": "12",
+      "k": "plain",
+      "fig": "f15"
+     },
+     {
+      "w": "months",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "30",
+      "k": "plain",
+      "fig": "f15"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "above",
+      "l": "above",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "current",
+      "l": "current",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "spectrum",
+      "l": "spectrum",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "opinions",
+      "l": "opinion",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "wide",
+      "nsp": 1,
+      "l": "wide",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "however",
+      "nsp": 1,
+      "l": "however",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "At",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "top",
+      "l": "top",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "spectrum",
+      "nsp": 1,
+      "l": "spectrum",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Goldman",
+      "n": "Goldman Sachs",
+      "k": "name"
+     },
+     {
+      "w": "Sachs",
+      "n": "Goldman Sachs",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "target",
+      "l": "target",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "62",
+      "k": "plain",
+      "fig": "f21"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "At",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bottom",
+      "nsp": 1,
+      "l": "bottom",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Jefferies",
+      "n": "Jefferies",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "target",
+      "l": "target",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "23",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "bank",
+      "l": "bank",
+      "k": "known"
+     },
+     {
+      "w": "UBS",
+      "n": "UBS",
+      "k": "name"
+     },
+     {
+      "w": "rates",
+      "l": "rate",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "stock",
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": "neutral",
+      "nsp": 1,
+      "l": "neutral",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "target",
+      "l": "target",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "42",
+      "k": "plain",
+      "fig": "f16"
+     },
+     {
+      "w": "Hong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "Kong",
+      "n": "Hong Kong",
+      "k": "name"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "neutral",
+      "l": "neutral",
+      "k": "core"
+     },
+     {
+      "w": "rating",
+      "l": "rating",
+      "k": "known"
+     },
+     {
+      "w": "means",
+      "l": "mean",
+      "k": "known"
+     },
+     {
+      "w": "neither",
+      "l": "neither",
+      "k": "known"
+     },
+     {
+      "w": "buy",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "nor",
+      "l": "nor",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "nsp": 1,
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "fourth-quarter",
+      "l": "fourth-quarter",
+      "k": "known"
+     },
+     {
+      "w": "results",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "sometime",
+      "l": "sometime",
+      "k": "core"
+     },
+     {
+      "w": "later",
+      "nsp": 1,
+      "l": "later",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shein",
+      "n": "Shein",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "yet",
+      "l": "yet",
+      "k": "known"
+     },
+     {
+      "w": "set",
+      "l": "set",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "date",
+      "nsp": 1,
+      "l": "date",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "results",
+      "l": "result",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "show",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "whether",
+      "l": "whether",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "profit",
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": "recovery",
+      "l": "recovery",
+      "k": "known"
+     },
+     {
+      "w": "holds",
+      "l": "hold",
+      "k": "known"
+     },
+     {
+      "w": "while",
+      "l": "while",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "fall",
+      "nsp": 1,
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "bitter": {
+   "ipa": "ˈbɪtɚ",
+   "pos": "adj",
+   "en": "making you feel sad or angry because something went badly",
+   "vi": "cay đắng, đáng buồn; (vị) đắng",
+   "band": 4
+  },
+  "translate": {
+   "ipa": "trænzˈleɪt",
+   "pos": "v",
+   "en": "to change into another form or result; to put words into another language",
+   "vi": "(translate into) chuyển thành, dẫn đến; dịch",
+   "band": 4
+  },
+  "anyone": {
+   "ipa": "ˈɛniˌwʌn",
+   "pos": "pron",
+   "en": "any person; it does not matter who",
+   "vi": "bất kỳ ai",
+   "band": 1
+  },
+  "weakness": {
+   "ipa": "ˈwiknəs",
+   "pos": "n",
+   "en": "the state of being weak; a weak point",
+   "vi": "sự yếu kém; điểm yếu",
+   "band": 4
+  },
+  "encounter": {
+   "ipa": "ɪnˈkaʊntɚ",
+   "pos": "v",
+   "en": "to meet something, often a problem that you did not expect",
+   "vi": "gặp phải, đối mặt với",
+   "band": 4
+  },
+  "five-dollar": {
+   "ipa": "ˌfaɪvˈdɑːlɚ",
+   "pos": "adj",
+   "en": "costing five dollars",
+   "vi": "giá năm đô la"
+  },
+  "applicable": {
+   "ipa": "ˈæpləkəbəl",
+   "pos": "adj",
+   "en": "used for a certain thing or group; in force",
+   "vi": "được áp dụng, có hiệu lực",
+   "band": 4
+  },
+  "third-quarter": {
+   "ipa": "ˌθɝːdˈkwɔːrtɚ",
+   "pos": "adj",
+   "en": "of the third three months of the business year",
+   "vi": "(thuộc) quý ba"
+  },
+  "thanks to": {
+   "ipa": "θæŋks tu",
+   "pos": "phr",
+   "en": "because of someone or something",
+   "vi": "nhờ, nhờ vào"
+  },
+  "inquiry": {
+   "ipa": "ˌɪnˈkwaɪˌri",
+   "pos": "n",
+   "en": "an official process to find out the facts about something",
+   "vi": "cuộc điều tra",
+   "band": 4
+  },
+  "settle": {
+   "ipa": "ˈsɛtəl",
+   "pos": "v",
+   "en": "to end a legal problem by agreement, often by paying money",
+   "vi": "dàn xếp, giải quyết (vụ việc)",
+   "band": 3
+  },
+  "chinese": {
+   "ipa": "tʃaɪˈniz",
+   "pos": "adj",
+   "en": "from China",
+   "vi": "(thuộc) Trung Quốc",
+   "band": 1
+  },
+  "sometime": {
+   "ipa": "ˈsʌmˌtaɪm",
+   "pos": "adv",
+   "en": "at a time that is not known or not yet decided",
+   "vi": "vào một lúc nào đó",
+   "band": 4
+  },
+  "current": {
+   "ipa": "ˈkɝənt",
+   "pos": "adj",
+   "en": "happening or existing now",
+   "vi": "hiện tại, hiện nay",
+   "band": 1
+  },
+  "spectrum": {
+   "ipa": "ˈspɛktrəm",
+   "pos": "n",
+   "en": "the full range of something, from one end to the other",
+   "vi": "dải, phổ (ý kiến, mức độ)",
+   "band": 4
+  },
+  "opinion": {
+   "ipa": "əˈpɪnjən",
+   "pos": "n",
+   "en": "what a person thinks about something",
+   "vi": "ý kiến, quan điểm",
+   "band": 1
+  },
+  "neutral": {
+   "ipa": "ˈnutrəl",
+   "pos": "adj",
+   "en": "not on one side or the other; in the middle",
+   "vi": "trung lập, trung tính",
+   "band": 4
+  },
+  "rating": {
+   "ipa": "ˈreɪtɪŋ",
+   "pos": "n",
+   "en": "a score or opinion that shows how good something is",
+   "vi": "xếp hạng, đánh giá",
+   "band": 3
+  },
+  "neither": {
+   "ipa": "ˈniðɚ",
+   "pos": "conj",
+   "en": "used with nor to say not one thing and not the other",
+   "vi": "(neither … nor) không … cũng không",
+   "band": 2
+  },
+  "nor": {
+   "ipa": "nɔr",
+   "pos": "conj",
+   "en": "used after neither; and not",
+   "vi": "cũng không",
+   "band": 2
+  },
+  "fourth-quarter": {
+   "ipa": "ˌfɔːrθˈkwɔːrtɚ",
+   "pos": "adj",
+   "en": "of the last three months of the business year",
+   "vi": "(thuộc) quý bốn"
+  }
+ },
+ "names": {
+  "Shein": {
+   "vi": "hãng thời trang nhanh giá rẻ bán qua mạng, thành lập ở Trung Quốc"
+  },
+  "Hong Kong": {
+   "vi": "Hồng Kông, nơi cổ phiếu Shein được giao dịch"
+  },
+  "FashionUnited": {
+   "vi": "trang tin về ngành thời trang"
+  },
+  "Inditex": {
+   "vi": "tập đoàn thời trang lớn của Tây Ban Nha"
+  },
+  "Fast Retailing": {
+   "vi": "tập đoàn Nhật Bản, chủ của Uniqlo"
+  },
+  "Uniqlo": {
+   "vi": "hãng quần áo Nhật Bản"
+  },
+  "European Union": {
+   "vi": "Liên minh châu Âu (EU)"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "Sky Xu": {
+   "vi": "tổng giám đốc (CEO) của Shein"
+  },
+  "The Paper": {
+   "vi": "trang tin của Trung Quốc"
+  },
+  "S&P Global": {
+   "vi": "công ty Mỹ chuyên về dữ liệu tài chính"
+  },
+  "UBS": {
+   "vi": "ngân hàng lớn của Thụy Sĩ"
+  },
+  "Goldman Sachs": {
+   "vi": "ngân hàng đầu tư lớn của Mỹ"
+  },
+  "Jefferies": {
+   "vi": "ngân hàng đầu tư của Mỹ"
+  },
+  "Federal Trade Commission": {
+   "vi": "Ủy ban Thương mại Liên bang Mỹ (FTC), cơ quan bảo vệ người tiêu dùng"
+  }
+ }
+}

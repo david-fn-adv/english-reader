@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-25",
+ "domain": "fashion",
+ "title": "Shein Shares Have Lost a Quarter of Their Value",
+ "source": {
+  "url": "https://fashionunited.uk/news/business/shein-shares-down-27-since-september-ipo/2026122491984",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Shein shares down 27% since September IPO",
+  "date": "2026-12-24",
+  "accessed": "2026-12-25",
+  "note": "Single source; the page says the article was written with the assistance of AI. 'Initial public offering / offer price' rendered as 'the price buyers paid at the start'; 'duty-free parcel flows' as 'small packages that entered Europe without tax'; 'per item category' as 'each kind of item'; 'analysts' as 'bank experts'; 'mean 12-month target' as 'average target for the next 12 months'; 'broadly flat' and 'stabilise' as 'steady'; 'lock-ups expire' explained as early investors being allowed to sell; 'neutral' rating explained in one added sentence; 'investigation' as 'inquiry'; 'pressure from regulators' as 'pressure from governments'; 'weigh on European results in the near term' as 'hurt its European results for some time'; 'targets range from … to …' as a 'spectrum'. Title: 26.7% (more than a quarter, per the source's subheading).",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "closed at 35.58 Hong Kong dollars on December 23, 26.7% below the 48.56 Hong Kong dollars paid in the IPO",
+    "quote": "closed at 35.58 Hong Kong dollars on December 23, 26.7% below the 48.56 Hong Kong dollars investors paid in its initial public offering (IPO)"
+   },
+   {
+    "id": "f2",
+    "text": "China-founded fast fashion retailer",
+    "quote": "Shares in the Singapore-headquartered, China-founded fast fashion retailer"
+   },
+   {
+    "id": "f3",
+    "text": "trading started September 1; average company in the FashionUnited Top 100 lost about 8%",
+    "quote": "Since the shares started trading on September 1, the average company in the FashionUnited Top 100 has lost about 8% of its value"
+   },
+   {
+    "id": "f4",
+    "text": "one of the weaker fashion investments of the autumn; gap says more about Shein's business model than the market",
+    "quote": "The gap says more about Shein's business model than about the market."
+   },
+   {
+    "id": "f5",
+    "text": "duty-free parcel flows behind its five-dollar dresses have ended in Europe",
+    "quote": "where the duty-free parcel flows that underpinned its five-dollar dresses have ended"
+   },
+   {
+    "id": "f6",
+    "text": "closed below the offer price on every trading day since listing",
+    "quote": "The shares have closed below the offer price on every trading day since listing."
+   },
+   {
+    "id": "f7",
+    "text": "value about 26.30 billion dollars at the offer price; 19.35 billion dollars at the December 23 close",
+    "quote": "or about 26.30 billion dollars. At the December 23 close, the company was worth 151.55 billion Hong Kong dollars, or 19.35 billion dollars"
+   },
+   {
+    "id": "f8",
+    "text": "rivals: Spain's Inditex rose 2.5%, Sweden's H&M broadly flat, Japan's Fast Retailing (owner of Uniqlo) gained 5.3%",
+    "quote": "shares in Spain's Inditex rose 2.5%, those in Sweden's H&M were broadly flat and Japan's Fast Retailing, owner of Uniqlo, gained 5.3%"
+   },
+   {
+    "id": "f9",
+    "text": "third-quarter figures published November 25: revenue fell 5.9% to 10.27 billion dollars",
+    "quote": "Third-quarter figures, published on November 25, showed the trade-off Shein has chosen. Revenue fell 5.9% to 10.27 billion dollars."
+   },
+   {
+    "id": "f10",
+    "text": "Europe revenue fell 27.6% to 2.98 billion dollars after Shein raised prices to cover the EU three-euro duty per item category on parcels worth less than 150 euros, in force since July 1, and cut online advertising",
+    "quote": "raised prices to cover the European Union's three-euro duty per item category on parcels worth less than 150 euros, in force since July 1, and cut online advertising"
+   },
+   {
+    "id": "f11",
+    "text": "US revenue fell 9.4%",
+    "quote": "US revenue fell 9.4% to 2.37 billion dollars"
+   },
+   {
+    "id": "f13",
+    "text": "operating income rose 17.4% to 743 million dollars, helped by a 41.5% cut in marketing spending",
+    "quote": "Operating income rose 17.4% to 743 million dollars, helped by a 41.5% cut in marketing spending"
+   },
+   {
+    "id": "f14",
+    "text": "CEO Sky Xu expects European demand to recover gradually from the second half of 2027, when most deliveries come from local stock rather than China (The Paper)",
+    "quote": "he expects European demand to recover gradually from the second half of 2027, when most deliveries in the region are to come from local stock rather than from China"
+   },
+   {
+    "id": "f15",
+    "text": "12 analysts polled by S&P Global: buy on average, mean 12-month target 46.05 Hong Kong dollars, about 30% above the current price",
+    "quote": "The 12 analysts polled by S&P Global rate the stock a buy on average, with a mean 12-month target of 46.05 Hong Kong dollars, about 30% above the current price."
+   },
+   {
+    "id": "f16",
+    "text": "UBS rates the stock neutral, 42 Hong Kong dollar target; wants US revenue to improve and European demand to stabilise first",
+    "quote": "UBS, which rates the stock neutral with a 42 Hong Kong dollar target, wants to see US revenue improve and European demand stabilise first."
+   },
+   {
+    "id": "f17",
+    "text": "13.83 billion dollars in cash and short-term investments at the end of September; no bank debt",
+    "quote": "Shein held 13.83 billion dollars in cash and short-term investments at the end of September and had no bank debt"
+   },
+   {
+    "id": "f18",
+    "text": "February 28: lock-ups on shares of cornerstone and many pre-IPO investors expire; more shares can come onto the market",
+    "quote": "The next date for shareholders is February 28, when lock-ups on shares held by cornerstone investors and many pre-IPO shareholders expire."
+   },
+   {
+    "id": "f19",
+    "text": "anyone who bought at the IPO carries the whole share price fall as a loss",
+    "quote": "Shein has not paid a dividend since listing, so the share price fall is the whole loss for anyone who bought at the IPO."
+   },
+   {
+    "id": "f20",
+    "text": "regulator pressure: agreed to pay 100 million dollars to settle a US Federal Trade Commission investigation; extra two-euro EU handling fee per item category since November 1, expected to weigh on European results in the near term",
+    "quote": "Shein agreed to pay 100 million dollars to settle a US Federal Trade Commission investigation, and an extra two-euro EU handling fee per item category took effect on November 1"
+   },
+   {
+    "id": "f21",
+    "text": "analyst targets range from 23 Hong Kong dollars at Jefferies to 62 Hong Kong dollars at Goldman Sachs",
+    "quote": "Their targets range from 23 Hong Kong dollars at Jefferies, which cut its target from 26 Hong Kong dollars on September 29, the day after the first results, to 62 Hong Kong dollars at Goldman Sachs."
+   },
+   {
+    "id": "f22",
+    "text": "no date yet for fourth-quarter results, which will show whether the profit recovery holds while sales fall",
+    "quote": "Shein has not yet set a date for its fourth-quarter results, which will show whether the profit recovery holds while sales fall."
+   }
+  ]
+ },
+ "paragraphs": [
+  "Shein sells very cheap clothes online. The company was founded in China. On September 1, its shares started trading in Hong Kong. For the first buyers, it has been a bitter autumn.",
+  "Buyers paid 48.56 Hong Kong dollars for each share. On December 23, the shares closed at 35.58 Hong Kong dollars. That is a decrease of 26.7 percent. In dollars, this translates into a slide in value from about 26.30 billion to 19.35 billion. It is a bitter result for anyone who bought on the first day.",
+  "The average company on FashionUnited's list of 100 big fashion companies lost about 8 percent in the same period. Shein's biggest rivals did better, however. Shares in Inditex of Spain rose a bit, by 2.5 percent. Fast Retailing of Japan, the owner of Uniqlo, climbed 5.3 percent. So the weakness is more about Shein than about the market.",
+  "In Europe, Shein has encountered a new tax. For years, small packages from overseas could enter Europe without tax. Shein's five-dollar dresses relied on that rule. Since July 1, however, the European Union has charged three euros for each kind of item. The tax is applicable to packages worth less than 150 euros. Shein raised its prices to cover the cost.",
+  "The third-quarter results arrived on November 25. Revenue fell 5.9 percent to 10.27 billion dollars. In Europe, higher prices translated into fewer sales. Revenue there fell 27.6 percent to 2.98 billion dollars. Revenue in the United States showed a decrease of 9.4 percent.",
+  "Nevertheless, profit moved the other way. Operating income rose 17.4 percent to 743 million dollars, partly thanks to a 41.5 percent cut in marketing spending.",
+  "Shein has also encountered pressure from governments. The US Federal Trade Commission opened an inquiry into the company. Shein agreed to pay 100 million dollars to settle the inquiry. In Europe, an extra fee of two euros for each kind of item has been applicable since November 1.",
+  "Sky Xu is the chief executive of Shein. According to the Chinese news site The Paper, he expects demand in Europe to recover gradually. That should begin sometime in the second half of 2027. By then, most deliveries in Europe should come from local stock, not from China.",
+  "Bank experts are more positive than the share price. The 12 experts asked by S&P Global have an average target of 46.05 Hong Kong dollars for the next 12 months. That is about 30 percent above the current price. The spectrum of opinions is wide, however. At the top of the spectrum, Goldman Sachs has a target of 62 Hong Kong dollars. At the bottom, Jefferies has a target of only 23. The bank UBS rates the stock neutral, with a target of 42 Hong Kong dollars. A neutral rating means neither buy nor sell.",
+  "The fourth-quarter results will come sometime later. Shein has not yet set a date. Those results will show whether the profit recovery holds while sales fall."
+ ],
+ "names": {
+  "Shein": {
+   "vi": "hãng thời trang nhanh giá rẻ bán qua mạng, thành lập ở Trung Quốc"
+  },
+  "Hong Kong": {
+   "vi": "Hồng Kông, nơi cổ phiếu Shein được giao dịch"
+  },
+  "FashionUnited": {
+   "vi": "trang tin về ngành thời trang"
+  },
+  "Inditex": {
+   "vi": "tập đoàn thời trang lớn của Tây Ban Nha"
+  },
+  "Fast Retailing": {
+   "vi": "tập đoàn Nhật Bản, chủ của Uniqlo"
+  },
+  "Uniqlo": {
+   "vi": "hãng quần áo Nhật Bản"
+  },
+  "European Union": {
+   "vi": "Liên minh châu Âu (EU)"
+  },
+  "United States": {
+   "vi": "nước Mỹ"
+  },
+  "Sky Xu": {
+   "vi": "tổng giám đốc (CEO) của Shein"
+  },
+  "The Paper": {
+   "vi": "trang tin của Trung Quốc"
+  },
+  "S&P Global": {
+   "vi": "công ty Mỹ chuyên về dữ liệu tài chính"
+  },
+  "UBS": {
+   "vi": "ngân hàng lớn của Thụy Sĩ"
+  },
+  "Goldman Sachs": {
+   "vi": "ngân hàng đầu tư lớn của Mỹ"
+  },
+  "Jefferies": {
+   "vi": "ngân hàng đầu tư của Mỹ"
+  },
+  "Federal Trade Commission": {
+   "vi": "Ủy ban Thương mại Liên bang Mỹ (FTC), cơ quan bảo vệ người tiêu dùng"
+  }
+ }
+}
