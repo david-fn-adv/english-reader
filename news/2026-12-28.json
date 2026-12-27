@@ -1,0 +1,3278 @@
+{
+ "id": "2026-12-28",
+ "domain": "business",
+ "title": "Few Companies Share Their Refunds With Customers",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/",
+  "outlet": "Fortune",
+  "author": "Nick Lichtenberg",
+  "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16%",
+  "date": "2026-12-27",
+  "accessed": "2026-12-28",
+  "note": "Single source. Not used: the median price rise (4%), November consumer inflation (3.7%), the average share for price cuts and rebates (8.5%), hiring and bonuses (under 1%), the Atlanta Fed's 17.2% / 14.8%, Walmart's 11,000 items, Target, the Sony class action, Peltzman's 2000 study, Robert Bacon's 1991 study and the 'rockets and feathers' label, the rebuilding of the duties under other laws. Out-of-level words rendered: 'tariffs' as 'tax on foreign goods'; 'rebate' as 'pay customers back'; 'imports hinges' as 'buys small metal parts from abroad'; 'economists' as 'experts'; 'lawsuits' as 'sued'; 'pushback' as 'fighting price increases harder than before'; 'incentive' as 'reason'; 'invest' (Costco) as 'devote'; 'offsetting rising costs' as 'covering its rising costs'. The source's example has the distributor borrow to pay the tariff and use the refund to pay off the loan; the loan is left out for length. 'A fortune' and 'logical' are the writer's wording ('logical' follows the source's 'The Fed explains the logic'). 'made a suggestion' paraphrases Bessent telling the club how he thought the refunds would go, and Goldman's 'similar call'. 'the next order ... still costs the same' paraphrases 'does nothing to reduce the cost of importing the next shipment'. 'a trade court' = U.S. Court of International Trade. 'Prices climb fast and come down gradually' paraphrases 'shoot up fast and float down slowly'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "February: Supreme Court threw out Trump's emergency tariffs; Treasury Secretary Scott Bessent spoke about the refunds",
+    "quote": "In February, after the Supreme Court threw out President Trump’s emergency tariffs, Treasury Secretary Scott Bessent told the Economic Club of Dallas"
+   },
+   {
+    "id": "f2",
+    "text": "Bessent quote",
+    "quote": "“I got a feeling the American people won’t see it,” he said."
+   },
+   {
+    "id": "f3",
+    "text": "Richmond Fed researchers prove Bessent correct",
+    "quote": "Researchers at the Richmond Fed have the receipts to prove Bessent sadly correct."
+   },
+   {
+    "id": "f4",
+    "text": "Of 69 companies in a quarterly survey of finance chiefs, just 11, about 16 percent, used or planned to use money to cut prices or give a rebate",
+    "quote": "Of 69 companies that told a quarterly survey of finance chiefs what they were doing with their refunds, just 11, or about 16%,"
+   },
+   {
+    "id": "f5",
+    "text": "(continued) cut prices or give customers a rebate; brief published Wednesday",
+    "quote": "had used or planned to use any of the money to cut prices or give customers a rebate, according to a brief published Wednesday."
+   },
+   {
+    "id": "f6",
+    "text": "130.94 billion dollars in refunds, including interest, sent by the end of November",
+    "quote": "The government had sent $130.94 billion in refunds, including interest, by the end of November."
+   },
+   {
+    "id": "f7",
+    "text": "survey run by Duke University and the Richmond and Atlanta Feds; finance chiefs expect to raise prices by an average of 4.4 percent in 2027, after 6 percent this year",
+    "quote": "run by Duke University and the Richmond and Atlanta Feds, expect to raise their own prices by an average of 4.4% in 2027, after 6% this year."
+   },
+   {
+    "id": "f8",
+    "text": "average company put about 43 percent of refund into cash and about 35 percent toward paying down debt",
+    "quote": "The average company put about 43% of its refund into cash and about 35% toward paying down debt, the Richmond Fed found."
+   },
+   {
+    "id": "f9",
+    "text": "69 companies is a small sample; Atlanta Fed got a similar answer in a separate survey in August",
+    "quote": "Sixty-nine companies is a small sample, but the Atlanta Fed got a similar answer when it asked in a separate survey in August."
+   },
+   {
+    "id": "f10",
+    "text": "Atlanta Fed survey: 70 percent planned to keep at least some of the money as cash",
+    "quote": "while 70% planned to keep at least some of the money as cash."
+   },
+   {
+    "id": "f11",
+    "text": "Walmart received about 3 billion dollars; significant portion into lowering prices and offsetting rising costs",
+    "quote": "Walmart, which received about $3 billion, has put a significant portion into lowering prices and offsetting rising costs"
+   },
+   {
+    "id": "f12",
+    "text": "Costco intends to invest the majority of its refunds in value for its members",
+    "quote": "Costco says it intends to invest the majority of its refunds in value for its members."
+   },
+   {
+    "id": "f13",
+    "text": "hinge example: distributor that imports hinges pays the tariff, then charged its furniture-maker customer more",
+    "quote": "a distributor that imports hinges might have borrowed to pay the tariff, then charged its furniture-maker customer more."
+   },
+   {
+    "id": "f14",
+    "text": "the Fed explains the logic; distributor may have little incentive to change its price",
+    "quote": "The distributor may therefore have little incentive to change its price."
+   },
+   {
+    "id": "f15",
+    "text": "even if every dollar were passed down the line, could reach shoppers as a one-time payment with price increases still in place",
+    "quote": "it could reach shoppers as a one-time payment, with the price increases still in place."
+   },
+   {
+    "id": "f16",
+    "text": "later paper on gas prices titled 'Prices Rise Faster Than They Fall'",
+    "quote": "according to a later paper on gas prices, titled “Prices Rise Faster Than They Fall.”"
+   },
+   {
+    "id": "f17",
+    "text": "gasoline prices shoot up fast and float down slowly",
+    "quote": "gasoline prices, which shoot up fast and float down slowly."
+   },
+   {
+    "id": "f18",
+    "text": "Goldman Sachs economists in February: did not expect companies to lower prices nearly as quickly as they had raised them",
+    "quote": "Goldman Sachs economists made a similar call on tariffs in February, saying they didn’t expect companies to lower prices nearly as quickly as they had raised them."
+   },
+   {
+    "id": "f19",
+    "text": "limit to how much more customers will take; retailers told Richmond Fed consumer pushback on price increases was strong and getting stronger",
+    "quote": "There may be a limit to how much more customers will take."
+   },
+   {
+    "id": "f20",
+    "text": "(continued)",
+    "quote": "retailers have told the Richmond Fed that consumer pushback on price increases was strong and getting stronger from 2025 to 2026."
+   },
+   {
+    "id": "f21",
+    "text": "Wilbur Ross, commerce secretary in Trump's first term, warned in March that consumers would be the losers; by October had a phrase for the winners",
+    "quote": "Wilbur Ross, commerce secretary in Trump’s first term, warned in March that consumers would be the losers in all this. By October he had a phrase for the winners."
+   },
+   {
+    "id": "f22",
+    "text": "Ross quote: 'picked up an extra profit'",
+    "quote": "Any importer that passed on part of the tariff and then got a refund, he told Fortune, “picked up an extra profit.”"
+   },
+   {
+    "id": "f23",
+    "text": "December 18: U.S. Court of International Trade ordered refunds for importers that never filed lawsuits; pool could top 30 billion dollars",
+    "quote": "On Dec. 18, the U.S. Court of International Trade ordered refunds for importers that never filed their own lawsuits, a pool the court said could top $30 billion."
+   },
+   {
+    "id": "f24",
+    "text": "refund does nothing to reduce the cost of the next shipment",
+    "quote": "“but the refund itself does nothing to reduce the cost of importing the next shipment of hinges.”"
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.922,
+  "effective": 0.964,
+  "tokens": 478,
+  "new_core": 8
+ },
+ "vocab": [
+  "suggestion",
+  "dig",
+  "fortune",
+  "devote",
+  "mechanism",
+  "logical",
+  "phrase",
+  "acceptable",
+  "by the end of",
+  "pay down",
+  "at least",
+  "come down"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Few",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "Companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "Share",
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": "Their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "Refunds",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "With",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "Customers",
+      "l": "customer",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "February",
+      "nsp": 1,
+      "l": "february",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Supreme",
+      "n": "Supreme Court",
+      "k": "name"
+     },
+     {
+      "w": "Court",
+      "n": "Supreme Court",
+      "k": "name"
+     },
+     {
+      "w": "canceled",
+      "l": "cancel",
+      "k": "core"
+     },
+     {
+      "w": "President",
+      "l": "president",
+      "k": "known"
+     },
+     {
+      "w": "Trump",
+      "nsp": 1,
+      "n": "Trump",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "emergency",
+      "l": "emergency",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "foreign",
+      "l": "foreign",
+      "k": "known"
+     },
+     {
+      "w": "goods",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "paid",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "then",
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": "get",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "refunds",
+      "nsp": 1,
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "That",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "month",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Scott",
+      "n": "Scott Bessent",
+      "k": "name"
+     },
+     {
+      "w": "Bessent",
+      "nsp": 1,
+      "n": "Scott Bessent",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Treasury",
+      "n": "Treasury Secretary",
+      "k": "name"
+     },
+     {
+      "w": "Secretary",
+      "nsp": 1,
+      "n": "Treasury Secretary",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "suggestion",
+      "l": "suggestion",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "nsp": 1,
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "I",
+      "l": "i",
+      "k": "known"
+     },
+     {
+      "w": "got",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "feeling",
+      "l": "feeling",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "American",
+      "l": "american",
+      "k": "known"
+     },
+     {
+      "w": "people",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "wo",
+      "nsp": 1,
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "n't",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "see",
+      "l": "see",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "nsp": 1,
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "New",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "research",
+      "l": "research",
+      "k": "known"
+     },
+     {
+      "w": "shows",
+      "l": "show",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "right",
+      "nsp": 1,
+      "l": "right",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Researchers",
+      "l": "researcher",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Richmond",
+      "n": "Richmond Fed",
+      "k": "name"
+     },
+     {
+      "w": "Fed",
+      "n": "Richmond Fed",
+      "k": "name"
+     },
+     {
+      "w": "dug",
+      "l": "dig",
+      "k": "core"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "survey",
+      "l": "survey",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "finance",
+      "l": "finance",
+      "k": "known"
+     },
+     {
+      "w": "chiefs",
+      "nsp": 1,
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "69",
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "answered",
+      "nsp": 1,
+      "l": "answer",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "just",
+      "l": "just",
+      "k": "known"
+     },
+     {
+      "w": "11",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "16",
+      "k": "plain",
+      "fig": "f4"
+     },
+     {
+      "w": "percent",
+      "nsp": 1,
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "used",
+      "l": "use",
+      "k": "known"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "planned",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "use",
+      "l": "use",
+      "k": "known"
+     },
+     {
+      "w": "any",
+      "l": "any",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "cut",
+      "l": "cut",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "or",
+      "l": "or",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "back",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "sum",
+      "l": "sum",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "fortune",
+      "nsp": 1,
+      "l": "fortune",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "By",
+      "l": "by the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "by the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "end",
+      "l": "by the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "by the end of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "November",
+      "nsp": 1,
+      "l": "november",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "government",
+      "l": "government",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "sent",
+      "l": "send",
+      "k": "known"
+     },
+     {
+      "w": "130.94",
+      "k": "plain",
+      "fig": "f6"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "refunds",
+      "nsp": 1,
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "including",
+      "l": "include",
+      "k": "known"
+     },
+     {
+      "w": "interest",
+      "nsp": 1,
+      "l": "interest",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "where",
+      "l": "where",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "fortune",
+      "l": "fortune",
+      "k": "core"
+     },
+     {
+      "w": "go",
+      "nsp": 1,
+      "l": "go",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "devoted",
+      "l": "devote",
+      "k": "core"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "43",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "refund",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "cash",
+      "l": "cash",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "35",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "paying",
+      "l": "pay down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "down",
+      "l": "pay down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "debt",
+      "nsp": 1,
+      "l": "debt",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "sample",
+      "l": "sample",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "small",
+      "nsp": 1,
+      "l": "small",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Atlanta",
+      "n": "Atlanta Fed",
+      "k": "name"
+     },
+     {
+      "w": "Fed",
+      "n": "Atlanta Fed",
+      "k": "name"
+     },
+     {
+      "w": "got",
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "similar",
+      "l": "similar",
+      "k": "known"
+     },
+     {
+      "w": "answer",
+      "l": "answer",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "separate",
+      "l": "separate",
+      "k": "known"
+     },
+     {
+      "w": "survey",
+      "l": "survey",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "August",
+      "nsp": 1,
+      "l": "august",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "There",
+      "nsp": 1,
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "70",
+      "k": "plain",
+      "fig": "f10"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "firms",
+      "l": "firm",
+      "k": "known"
+     },
+     {
+      "w": "planned",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "keep",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "least",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "cash",
+      "nsp": 1,
+      "l": "cash",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "researchers",
+      "l": "researcher",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "dug",
+      "l": "dig",
+      "k": "core"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "reasons",
+      "nsp": 1,
+      "l": "reason",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "explain",
+      "l": "explain",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "mechanism",
+      "l": "mechanism",
+      "k": "core"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "simple",
+      "l": "simple",
+      "k": "known"
+     },
+     {
+      "w": "example",
+      "nsp": 1,
+      "l": "example",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "buys",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "small",
+      "l": "small",
+      "k": "known"
+     },
+     {
+      "w": "metal",
+      "l": "metal",
+      "k": "known"
+     },
+     {
+      "w": "parts",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "abroad",
+      "l": "abroad",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "pays",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "tax",
+      "nsp": 1,
+      "l": "tax",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Then",
+      "l": "then",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "charges",
+      "l": "charge",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "customer",
+      "nsp": 1,
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "furniture",
+      "l": "furniture",
+      "k": "core"
+     },
+     {
+      "w": "maker",
+      "nsp": 1,
+      "l": "maker",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "more",
+      "nsp": 1,
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Later",
+      "nsp": 1,
+      "l": "later",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "refund",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "arrives",
+      "nsp": 1,
+      "l": "arrive",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "refund",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "does",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "nothing",
+      "l": "nothing",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "next",
+      "l": "next",
+      "k": "known"
+     },
+     {
+      "w": "order",
+      "l": "order",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "abroad",
+      "nsp": 1,
+      "l": "abroad",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "which",
+      "l": "which",
+      "k": "known"
+     },
+     {
+      "w": "still",
+      "l": "still",
+      "k": "known"
+     },
+     {
+      "w": "costs",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "nsp": 1,
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "little",
+      "l": "little",
+      "k": "known"
+     },
+     {
+      "w": "reason",
+      "l": "reason",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "nsp": 1,
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "From",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "company",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "side",
+      "nsp": 1,
+      "l": "side",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "logical",
+      "nsp": 1,
+      "l": "logical",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "mechanism",
+      "l": "mechanism",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "nsp": 1,
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "climb",
+      "l": "climb",
+      "k": "core"
+     },
+     {
+      "w": "fast",
+      "l": "fast",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "down",
+      "l": "come down",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "gradually",
+      "nsp": 1,
+      "l": "gradually",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "One",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "paper",
+      "l": "paper",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "gas",
+      "l": "gas",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "put",
+      "l": "put",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "idea",
+      "l": "idea",
+      "k": "known"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "single",
+      "l": "single",
+      "k": "known"
+     },
+     {
+      "w": "phrase",
+      "l": "phrase",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "title",
+      "nsp": 1,
+      "l": "title",
+      "k": "known"
+     },
+     {
+      "w": ":",
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "Prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "Rise",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "Faster",
+      "l": "fast",
+      "k": "known"
+     },
+     {
+      "w": "Than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "Fall",
+      "nsp": 1,
+      "l": "fall",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Experts",
+      "l": "expert",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "Goldman",
+      "n": "Goldman Sachs",
+      "k": "name"
+     },
+     {
+      "w": "Sachs",
+      "n": "Goldman Sachs",
+      "k": "name"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "similar",
+      "l": "similar",
+      "k": "known"
+     },
+     {
+      "w": "suggestion",
+      "l": "suggestion",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "February",
+      "nsp": 1,
+      "l": "february",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "expect",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "lower",
+      "l": "lower",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "quickly",
+      "l": "quickly",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "raised",
+      "l": "raise",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "nsp": 1,
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "giant",
+      "l": "giant",
+      "k": "known"
+     },
+     {
+      "w": "stores",
+      "l": "store",
+      "k": "known"
+     },
+     {
+      "w": "say",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "sharing",
+      "nsp": 1,
+      "l": "share",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Walmart",
+      "n": "Walmart",
+      "k": "name"
+     },
+     {
+      "w": "received",
+      "l": "receive",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "3",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "put",
+      "l": "put",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "significant",
+      "l": "significant",
+      "k": "known"
+     },
+     {
+      "w": "portion",
+      "l": "portion",
+      "k": "known"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "lower",
+      "l": "low",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "covering",
+      "l": "cover",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "rising",
+      "l": "rise",
+      "k": "known"
+     },
+     {
+      "w": "costs",
+      "nsp": 1,
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Costco",
+      "n": "Costco",
+      "k": "name"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "intends",
+      "l": "intend",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "devote",
+      "l": "devote",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "majority",
+      "l": "majority",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "refunds",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "value",
+      "l": "value",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "members",
+      "nsp": 1,
+      "l": "member",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Finance",
+      "l": "finance",
+      "k": "known"
+     },
+     {
+      "w": "chiefs",
+      "l": "chief",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "same",
+      "l": "same",
+      "k": "known"
+     },
+     {
+      "w": "survey",
+      "l": "survey",
+      "k": "known"
+     },
+     {
+      "w": "expect",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "raise",
+      "l": "raise",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "own",
+      "l": "own",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "4.4",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "after",
+      "l": "after",
+      "k": "known"
+     },
+     {
+      "w": "6",
+      "k": "plain",
+      "fig": "f7"
+     },
+     {
+      "w": "percent",
+      "l": "percent",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "year",
+      "nsp": 1,
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "higher",
+      "l": "high",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "becoming",
+      "l": "become",
+      "k": "known"
+     },
+     {
+      "w": "less",
+      "l": "less",
+      "k": "known"
+     },
+     {
+      "w": "acceptable",
+      "l": "acceptable",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "shoppers",
+      "nsp": 1,
+      "l": "shopper",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Stores",
+      "l": "store",
+      "k": "known"
+     },
+     {
+      "w": "told",
+      "l": "tell",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Richmond",
+      "n": "Richmond Fed",
+      "k": "name"
+     },
+     {
+      "w": "Fed",
+      "n": "Richmond Fed",
+      "k": "name"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "fighting",
+      "l": "fight",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "increases",
+      "l": "increase",
+      "k": "known"
+     },
+     {
+      "w": "harder",
+      "l": "hard",
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "than",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "nsp": 1,
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "logical",
+      "l": "logical",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "think",
+      "l": "think",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "limit",
+      "l": "limit",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "what",
+      "l": "what",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "find",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "acceptable",
+      "nsp": 1,
+      "l": "acceptable",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "March",
+      "nsp": 1,
+      "l": "march",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Wilbur",
+      "n": "Wilbur Ross",
+      "k": "name"
+     },
+     {
+      "w": "Ross",
+      "nsp": 1,
+      "n": "Wilbur Ross",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "commerce",
+      "l": "commerce",
+      "k": "known"
+     },
+     {
+      "w": "secretary",
+      "l": "secretary",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Trump",
+      "nsp": 1,
+      "n": "Trump",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "term",
+      "nsp": 1,
+      "l": "term",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "warned",
+      "l": "warn",
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "consumers",
+      "l": "consumer",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "losers",
+      "nsp": 1,
+      "l": "loser",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "By",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "October",
+      "nsp": 1,
+      "l": "october",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "he",
+      "l": "he",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "phrase",
+      "l": "phrase",
+      "k": "core"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "what",
+      "l": "what",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "winners",
+      "l": "winner",
+      "k": "known"
+     },
+     {
+      "w": "got",
+      "nsp": 1,
+      "l": "get",
+      "k": "known"
+     },
+     {
+      "w": ":",
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "extra",
+      "l": "extra",
+      "k": "known"
+     },
+     {
+      "w": "profit",
+      "nsp": 1,
+      "l": "profit",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "On",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "18",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f23"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "trade",
+      "l": "trade",
+      "k": "known"
+     },
+     {
+      "w": "court",
+      "l": "court",
+      "k": "known"
+     },
+     {
+      "w": "ordered",
+      "l": "order",
+      "k": "known"
+     },
+     {
+      "w": "refunds",
+      "l": "refund",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "those",
+      "l": "those",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "never",
+      "l": "never",
+      "k": "known"
+     },
+     {
+      "w": "sued",
+      "nsp": 1,
+      "l": "sue",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "court",
+      "l": "court",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "pool",
+      "l": "pool",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "top",
+      "l": "top",
+      "k": "known"
+     },
+     {
+      "w": "30",
+      "k": "plain",
+      "fig": "f23"
+     },
+     {
+      "w": "billion",
+      "l": "billion",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "suggestion": {
+   "ipa": "səˈdʒɛstʃən",
+   "pos": "n",
+   "en": "an idea or opinion that someone gives about what may happen or what to do",
+   "vi": "ý kiến đưa ra, lời gợi ý, sự phỏng đoán",
+   "band": 4
+  },
+  "dig": {
+   "ipa": "dɪɡ",
+   "pos": "v",
+   "en": "to look for information carefully; also, to make a hole in the ground",
+   "vi": "đào sâu tìm hiểu (dig into); đào (đất)",
+   "band": 4
+  },
+  "finance": {
+   "ipa": "fəˈnæns",
+   "pos": "n",
+   "en": "the control of money in a company or a government",
+   "vi": "tài chính",
+   "band": 2
+  },
+  "sum": {
+   "ipa": "sʌm",
+   "pos": "n",
+   "en": "an amount of money",
+   "vi": "khoản tiền, tổng số tiền",
+   "band": 3
+  },
+  "fortune": {
+   "ipa": "ˈfɔrtʃən",
+   "pos": "n",
+   "en": "a very large amount of money",
+   "vi": "một khoản tiền rất lớn, cả một gia tài",
+   "band": 4
+  },
+  "devote": {
+   "ipa": "dɪˈvoʊt",
+   "pos": "v",
+   "en": "to give money, time or work to one thing",
+   "vi": "dành (tiền, thời gian) cho việc gì",
+   "band": 4
+  },
+  "pay down": {
+   "ipa": "peɪ daʊn",
+   "pos": "phr",
+   "en": "to make a debt smaller by paying back part of it",
+   "vi": "trả bớt (nợ)",
+   "band": 1
+  },
+  "sample": {
+   "ipa": "ˈsæmpəl",
+   "pos": "n",
+   "en": "a small group that is studied to learn about a bigger group",
+   "vi": "mẫu (khảo sát)",
+   "band": 3
+  },
+  "separate": {
+   "ipa": "ˈsɛpɚˌeɪt",
+   "pos": "adj",
+   "en": "different and not joined to another thing",
+   "vi": "riêng, khác, tách biệt",
+   "band": 2
+  },
+  "mechanism": {
+   "ipa": "ˈmɛkəˌnɪzəm",
+   "pos": "n",
+   "en": "the way that something works, step by step",
+   "vi": "cơ chế, cách vận hành",
+   "band": 4
+  },
+  "example": {
+   "ipa": "ɪɡˈzæmpəl",
+   "pos": "n",
+   "en": "one thing that shows what others of the same kind are like",
+   "vi": "ví dụ",
+   "band": 1
+  },
+  "metal": {
+   "ipa": "ˈmɛtəl",
+   "pos": "n",
+   "en": "a hard material such as iron or gold",
+   "vi": "kim loại",
+   "band": 2
+  },
+  "logical": {
+   "ipa": "ˈlɑdʒɪkəl",
+   "pos": "adj",
+   "en": "based on good and clear thinking, so it makes sense",
+   "vi": "hợp lý, hợp lô-gic",
+   "band": 4
+  },
+  "come down": {
+   "ipa": "kʌm daʊn",
+   "pos": "phr",
+   "en": "to become lower in price or level",
+   "vi": "giảm xuống, hạ xuống",
+   "band": 1
+  },
+  "phrase": {
+   "ipa": "freɪz",
+   "pos": "n",
+   "en": "a small group of words that people use together",
+   "vi": "cụm từ, câu nói ngắn",
+   "band": 4
+  },
+  "title": {
+   "ipa": "ˈtaɪtəl",
+   "pos": "n",
+   "en": "the name of a book, a paper, a film or a song",
+   "vi": "tiêu đề, nhan đề",
+   "band": 1
+  },
+  "giant": {
+   "ipa": "ˈdʒaɪənt",
+   "pos": "adj",
+   "en": "very big",
+   "vi": "khổng lồ, rất lớn",
+   "band": 2
+  },
+  "portion": {
+   "ipa": "ˈpɔrʃən",
+   "pos": "n",
+   "en": "one part of a larger amount",
+   "vi": "phần, một phần",
+   "band": 3
+  },
+  "intend": {
+   "ipa": "ˌɪnˈtɛnd",
+   "pos": "v",
+   "en": "to plan to do something",
+   "vi": "có ý định, dự định",
+   "band": 2
+  },
+  "acceptable": {
+   "ipa": "ækˈsɛptəbəl",
+   "pos": "adj",
+   "en": "good enough, so people agree to it or allow it",
+   "vi": "chấp nhận được",
+   "band": 4
+  },
+  "commerce": {
+   "ipa": "ˈkɑmɚs",
+   "pos": "n",
+   "en": "the business of buying and selling things",
+   "vi": "thương mại",
+   "band": 3
+  },
+  "secretary": {
+   "ipa": "ˈsɛkrəˌtɛri",
+   "pos": "n",
+   "en": "in the United States, the head of a large government office",
+   "vi": "bộ trưởng (ở Mỹ); thư ký",
+   "band": 1
+  },
+  "loser": {
+   "ipa": "ˈluzɚ",
+   "pos": "n",
+   "en": "a person who does not win, or who ends with less than before",
+   "vi": "người thua, bên chịu thiệt",
+   "band": 7
+  },
+  "pool": {
+   "ipa": "pul",
+   "pos": "n",
+   "en": "an amount of money that is collected for one use",
+   "vi": "khoản tiền gộp lại; quỹ chung",
+   "band": 2
+  }
+ },
+ "names": {
+  "Supreme Court": {
+   "vi": "Tòa án Tối cao Mỹ"
+  },
+  "Trump": {
+   "vi": "Donald Trump, tổng thống Mỹ"
+  },
+  "Scott Bessent": {
+   "vi": "Bộ trưởng Tài chính Mỹ"
+  },
+  "Treasury Secretary": {
+   "vi": "Bộ trưởng Tài chính (Mỹ)"
+  },
+  "Richmond Fed": {
+   "vi": "chi nhánh Richmond của Cục Dự trữ Liên bang Mỹ (Fed — ngân hàng trung ương Mỹ)"
+  },
+  "Atlanta Fed": {
+   "vi": "chi nhánh Atlanta của Cục Dự trữ Liên bang Mỹ (Fed)"
+  },
+  "Goldman Sachs": {
+   "vi": "ngân hàng đầu tư lớn của Mỹ"
+  },
+  "Walmart": {
+   "vi": "chuỗi siêu thị bán lẻ lớn nhất nước Mỹ"
+  },
+  "Costco": {
+   "vi": "chuỗi siêu thị bán sỉ theo thẻ hội viên của Mỹ"
+  },
+  "Wilbur Ross": {
+   "vi": "Bộ trưởng Thương mại Mỹ trong nhiệm kỳ đầu của ông Trump"
+  }
+ }
+}

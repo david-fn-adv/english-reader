@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-28",
+  "domain": "business",
+  "title": "Few Companies Share Their Refunds With Customers",
+  "source": {
+    "url": "https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/",
+    "outlet": "Fortune",
+    "author": "Nick Lichtenberg",
+    "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16%",
+    "date": "2026-12-27",
+    "accessed": "2026-12-28",
+    "note": "Single source. Not used: the median price rise (4%), November consumer inflation (3.7%), the average share for price cuts and rebates (8.5%), hiring and bonuses (under 1%), the Atlanta Fed's 17.2% / 14.8%, Walmart's 11,000 items, Target, the Sony class action, Peltzman's 2000 study, Robert Bacon's 1991 study and the 'rockets and feathers' label, the rebuilding of the duties under other laws. Out-of-level words rendered: 'tariffs' as 'tax on foreign goods'; 'rebate' as 'pay customers back'; 'imports hinges' as 'buys small metal parts from abroad'; 'economists' as 'experts'; 'lawsuits' as 'sued'; 'pushback' as 'fighting price increases harder than before'; 'incentive' as 'reason'; 'invest' (Costco) as 'devote'; 'offsetting rising costs' as 'covering its rising costs'. The source's example has the distributor borrow to pay the tariff and use the refund to pay off the loan; the loan is left out for length. 'A fortune' and 'logical' are the writer's wording ('logical' follows the source's 'The Fed explains the logic'). 'made a suggestion' paraphrases Bessent telling the club how he thought the refunds would go, and Goldman's 'similar call'. 'the next order ... still costs the same' paraphrases 'does nothing to reduce the cost of importing the next shipment'. 'a trade court' = U.S. Court of International Trade. 'Prices climb fast and come down gradually' paraphrases 'shoot up fast and float down slowly'.",
+    "figures": [
+      {
+        "id": "f1",
+        "text": "February: Supreme Court threw out Trump's emergency tariffs; Treasury Secretary Scott Bessent spoke about the refunds",
+        "quote": "In February, after the Supreme Court threw out President Trump’s emergency tariffs, Treasury Secretary Scott Bessent told the Economic Club of Dallas"
+      },
+      {
+        "id": "f2",
+        "text": "Bessent quote",
+        "quote": "“I got a feeling the American people won’t see it,” he said."
+      },
+      {
+        "id": "f3",
+        "text": "Richmond Fed researchers prove Bessent correct",
+        "quote": "Researchers at the Richmond Fed have the receipts to prove Bessent sadly correct."
+      },
+      {
+        "id": "f4",
+        "text": "Of 69 companies in a quarterly survey of finance chiefs, just 11, about 16 percent, used or planned to use money to cut prices or give a rebate",
+        "quote": "Of 69 companies that told a quarterly survey of finance chiefs what they were doing with their refunds, just 11, or about 16%,"
+      },
+      {
+        "id": "f5",
+        "text": "(continued) cut prices or give customers a rebate; brief published Wednesday",
+        "quote": "had used or planned to use any of the money to cut prices or give customers a rebate, according to a brief published Wednesday."
+      },
+      {
+        "id": "f6",
+        "text": "130.94 billion dollars in refunds, including interest, sent by the end of November",
+        "quote": "The government had sent $130.94 billion in refunds, including interest, by the end of November."
+      },
+      {
+        "id": "f7",
+        "text": "survey run by Duke University and the Richmond and Atlanta Feds; finance chiefs expect to raise prices by an average of 4.4 percent in 2027, after 6 percent this year",
+        "quote": "run by Duke University and the Richmond and Atlanta Feds, expect to raise their own prices by an average of 4.4% in 2027, after 6% this year."
+      },
+      {
+        "id": "f8",
+        "text": "average company put about 43 percent of refund into cash and about 35 percent toward paying down debt",
+        "quote": "The average company put about 43% of its refund into cash and about 35% toward paying down debt, the Richmond Fed found."
+      },
+      {
+        "id": "f9",
+        "text": "69 companies is a small sample; Atlanta Fed got a similar answer in a separate survey in August",
+        "quote": "Sixty-nine companies is a small sample, but the Atlanta Fed got a similar answer when it asked in a separate survey in August."
+      },
+      {
+        "id": "f10",
+        "text": "Atlanta Fed survey: 70 percent planned to keep at least some of the money as cash",
+        "quote": "while 70% planned to keep at least some of the money as cash."
+      },
+      {
+        "id": "f11",
+        "text": "Walmart received about 3 billion dollars; significant portion into lowering prices and offsetting rising costs",
+        "quote": "Walmart, which received about $3 billion, has put a significant portion into lowering prices and offsetting rising costs"
+      },
+      {
+        "id": "f12",
+        "text": "Costco intends to invest the majority of its refunds in value for its members",
+        "quote": "Costco says it intends to invest the majority of its refunds in value for its members."
+      },
+      {
+        "id": "f13",
+        "text": "hinge example: distributor that imports hinges pays the tariff, then charged its furniture-maker customer more",
+        "quote": "a distributor that imports hinges might have borrowed to pay the tariff, then charged its furniture-maker customer more."
+      },
+      {
+        "id": "f14",
+        "text": "the Fed explains the logic; distributor may have little incentive to change its price",
+        "quote": "The distributor may therefore have little incentive to change its price."
+      },
+      {
+        "id": "f15",
+        "text": "even if every dollar were passed down the line, could reach shoppers as a one-time payment with price increases still in place",
+        "quote": "it could reach shoppers as a one-time payment, with the price increases still in place."
+      },
+      {
+        "id": "f16",
+        "text": "later paper on gas prices titled 'Prices Rise Faster Than They Fall'",
+        "quote": "according to a later paper on gas prices, titled “Prices Rise Faster Than They Fall.”"
+      },
+      {
+        "id": "f17",
+        "text": "gasoline prices shoot up fast and float down slowly",
+        "quote": "gasoline prices, which shoot up fast and float down slowly."
+      },
+      {
+        "id": "f18",
+        "text": "Goldman Sachs economists in February: did not expect companies to lower prices nearly as quickly as they had raised them",
+        "quote": "Goldman Sachs economists made a similar call on tariffs in February, saying they didn’t expect companies to lower prices nearly as quickly as they had raised them."
+      },
+      {
+        "id": "f19",
+        "text": "limit to how much more customers will take; retailers told Richmond Fed consumer pushback on price increases was strong and getting stronger",
+        "quote": "There may be a limit to how much more customers will take."
+      },
+      {
+        "id": "f20",
+        "text": "(continued)",
+        "quote": "retailers have told the Richmond Fed that consumer pushback on price increases was strong and getting stronger from 2025 to 2026."
+      },
+      {
+        "id": "f21",
+        "text": "Wilbur Ross, commerce secretary in Trump's first term, warned in March that consumers would be the losers; by October had a phrase for the winners",
+        "quote": "Wilbur Ross, commerce secretary in Trump’s first term, warned in March that consumers would be the losers in all this. By October he had a phrase for the winners."
+      },
+      {
+        "id": "f22",
+        "text": "Ross quote: 'picked up an extra profit'",
+        "quote": "Any importer that passed on part of the tariff and then got a refund, he told Fortune, “picked up an extra profit.”"
+      },
+      {
+        "id": "f23",
+        "text": "December 18: U.S. Court of International Trade ordered refunds for importers that never filed lawsuits; pool could top 30 billion dollars",
+        "quote": "On Dec. 18, the U.S. Court of International Trade ordered refunds for importers that never filed their own lawsuits, a pool the court said could top $30 billion."
+      },
+      {
+        "id": "f24",
+        "text": "refund does nothing to reduce the cost of the next shipment",
+        "quote": "“but the refund itself does nothing to reduce the cost of importing the next shipment of hinges.”"
+      }
+    ]
+  },
+  "paragraphs": [
+    "In February, the Supreme Court canceled President Trump's emergency tax on foreign goods. Companies that had paid this tax could then get refunds. That same month, Scott Bessent, the Treasury Secretary, made a suggestion about the money. \"I got a feeling the American people won't see it,\" he said.",
+    "New research shows that he was right. Researchers at the Richmond Fed dug into a survey of company finance chiefs. Of 69 companies that answered, just 11, or about 16 percent, had used or planned to use any of the money to cut prices or pay customers back. The total sum is a fortune. By the end of November, the government had sent 130.94 billion dollars in refunds, including interest.",
+    "So where did this fortune go? The average company devoted about 43 percent of its refund to cash and about 35 percent to paying down debt. The sample is small. Nevertheless, the Atlanta Fed got a similar answer in a separate survey in August. There, 70 percent of firms planned to keep at least some of the money as cash.",
+    "The researchers also dug into the reasons, and they explain the mechanism with a simple example. A company buys small metal parts from abroad and pays the tax. Then it charges its customer, a furniture maker, more. Later, the refund arrives. But the refund does nothing for the next order from abroad, which still costs the same. So the company has little reason to change its price. From the company's side, this is logical.",
+    "This mechanism is not new. Prices climb fast and come down gradually. One paper on gas prices put the idea into a single phrase in its title: \"Prices Rise Faster Than They Fall.\" Experts at Goldman Sachs made a similar suggestion in February. They did not expect companies to lower prices as quickly as they had raised them.",
+    "Some giant stores say they are sharing. Walmart received about 3 billion dollars. It has put a significant portion into lower prices and into covering its rising costs. Costco says it intends to devote the majority of its refunds to value for its members.",
+    "Finance chiefs in the same survey expect to raise their own prices by an average of 4.4 percent in 2027, after 6 percent this year. But higher prices are becoming less acceptable to shoppers. Stores told the Richmond Fed that customers are fighting price increases harder than before. It is logical to think there is a limit to what customers find acceptable.",
+    "In March, Wilbur Ross, a commerce secretary in Trump's first term, warned that consumers would be the losers. By October, he had a phrase for what the winners got: \"an extra profit.\" On December 18, a trade court ordered refunds for more companies, those that never sued. The court said this pool could top 30 billion dollars."
+  ],
+  "names": {
+    "Supreme Court": {
+      "vi": "Tòa án Tối cao Mỹ"
+    },
+    "Trump": {
+      "vi": "Donald Trump, tổng thống Mỹ"
+    },
+    "Scott Bessent": {
+      "vi": "Bộ trưởng Tài chính Mỹ"
+    },
+    "Treasury Secretary": {
+      "vi": "Bộ trưởng Tài chính (Mỹ)"
+    },
+    "Richmond Fed": {
+      "vi": "chi nhánh Richmond của Cục Dự trữ Liên bang Mỹ (Fed — ngân hàng trung ương Mỹ)"
+    },
+    "Atlanta Fed": {
+      "vi": "chi nhánh Atlanta của Cục Dự trữ Liên bang Mỹ (Fed)"
+    },
+    "Goldman Sachs": {
+      "vi": "ngân hàng đầu tư lớn của Mỹ"
+    },
+    "Walmart": {
+      "vi": "chuỗi siêu thị bán lẻ lớn nhất nước Mỹ"
+    },
+    "Costco": {
+      "vi": "chuỗi siêu thị bán sỉ theo thẻ hội viên của Mỹ"
+    },
+    "Wilbur Ross": {
+      "vi": "Bộ trưởng Thương mại Mỹ trong nhiệm kỳ đầu của ông Trump"
+    }
+  }
+}
