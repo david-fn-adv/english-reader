@@ -1,0 +1,3467 @@
+{
+ "id": "2026-12-30",
+ "domain": "travel",
+ "title": "Investors Left, So She Paid for Her Beach Resort Herself",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fortune.com/2026/12/28/njs-royale-beach-resort-lagos-nicole-shuler/",
+  "outlet": "Fortune",
+  "author": "Martie Bowser",
+  "title": "Investors walked away from this $34.5 million Lagos beach resort. Its founder kept building with her own money",
+  "date": "2026-12-28",
+  "accessed": "2026-12-30",
+  "note": "Single source. 'A place to relax on the roof' renders 'rooftop lounge'. 'Utilities' renders 'independent power generation, water treatment and wastewater management'. 'Bold' is the adapter's word for 'bet' and 'deliberately bypassed'. Left out: Shuler's remark that luxury is not about price, her hope that the resort becomes a sought-after stay, the restaurant names (Yahweh Heights, Voyage), the 11 accommodation categories, the infinity pool, cabanas and outdoor cinema, the marketing channels, the 'daycation' label, Shuler's closing remark on the brand. 'Homes' renders 'residences'. 'Builders' renders 'developers'. 'A new coastal highway' is the Lagos-Calabar Coastal Highway. 'Customs costs and shipping' renders 'customs duties and import and freight charges'. 'A power grid that always works' renders 'reliable electricity'; 'separate from the public grid' renders 'independent power generation'. 'Stand useless' and 'an empty venue is useless, and an open one earns money' render 'little sense to leave completed, revenue-generating facilities sitting idle'. 'Customers' habits' renders 'customer preferences'.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "headline: investors walked away from 34.5 million dollar Lagos beach resort; founder kept building with her own money",
+    "quote": "Investors walked away from this $34.5 million Lagos beach resort. Its founder kept building with her own money"
+   },
+   {
+    "id": "f2",
+    "text": "Dec. 19 (December 19): NJS Royale Beach Resort opened first phase; will be 262-room property in Ibeju-Lekki, on Lagos's Atlantic coast",
+    "quote": "On Dec. 19, NJS Royale Beach Resort opened the first phase of what will become a 262-room property in Ibeju-Lekki, on Lagos’s Atlantic coast."
+   },
+   {
+    "id": "f3",
+    "text": "guests can't stay overnight yet; accommodations to be unveiled July 23, 2027",
+    "quote": "Guests can’t stay overnight yet. The resort’s luxury accommodations are slated to be unveiled on July 23, 2027."
+   },
+   {
+    "id": "f4",
+    "text": "34.5 million dollar bet that founder and owner Nicole Shuler is funding herself",
+    "quote": "It is also a $34.5 million bet that founder and owner Nicole Shuler is funding herself."
+   },
+   {
+    "id": "f5",
+    "text": "Shuler bypassed Lagos's commercial districts, crowded with luxury and business hotels, for the Ibeju-Lekki coastline",
+    "quote": "Shuler deliberately bypassed Lagos’s established commercial districts, crowded with branded luxury and business hotels, in favor of the Ibeju-Lekki coastline."
+   },
+   {
+    "id": "f6",
+    "text": "quote: create a destination rather than simply build another hotel; told Fortune",
+    "quote": "“I wanted to create a destination rather than simply build another hotel within an established commercial district,” she told Fortune in a recent interview."
+   },
+   {
+    "id": "f7",
+    "text": "Lagos-Calabar Coastal Highway under development; shows the area's long-term potential",
+    "quote": "She pointed to the ongoing development of the Lagos-Calabar Coastal Highway as reinforcement of the area’s long-term potential."
+   },
+   {
+    "id": "f8",
+    "text": "budget privately funded through reinvested proceeds from her other businesses; about 28 million dollars spent so far",
+    "quote": "privately funded through reinvested proceeds from her other businesses. She reports that she has spent about $28 million of it so far."
+   },
+   {
+    "id": "f9",
+    "text": "self-financing began as a necessity, became a deliberate choice",
+    "quote": "Self-financing “began as a necessity but ultimately became a deliberate choice,” she said."
+   },
+   {
+    "id": "f10",
+    "text": "private investors dropped out: return expectations didn't match the long timeline of a hotel project",
+    "quote": "prospective private investors, whose return expectations didn’t match the long timeline of a hotel project, dropped out"
+   },
+   {
+    "id": "f11",
+    "text": "construction labor, customs duties, import and freight charges drove up costs",
+    "quote": "Construction labor, customs duties and burdensome import and freight charges drove up costs."
+   },
+   {
+    "id": "f12",
+    "text": "like many developers in Nigeria she had to fund her own power generation, water treatment",
+    "quote": "Like many developers in Nigeria, she also had to fund independent power generation, water treatment and wastewater management."
+   },
+   {
+    "id": "f13",
+    "text": "rooftop lounge, several restaurants and bars, swimming pool, entertainment open to the public daily 11 a.m. to midnight; 'daycation'",
+    "quote": "A rooftop lounge, several restaurants and bars, a swimming pool and entertainment facilities will be open to the public daily from 11 a.m. to midnight."
+   },
+   {
+    "id": "f14",
+    "text": "dining: a Nigerian cuisine restaurant and one with internationally inspired fare",
+    "quote": "Yahweh Heights, an elevated Nigerian cuisine restaurant, and Voyage, which serves internationally inspired fare"
+   },
+   {
+    "id": "f15",
+    "text": "venues designed to attract visitors who are not staying overnight; more than amenities",
+    "quote": "They are designed to attract visitors who are not staying overnight, creating diversified revenue streams."
+   },
+   {
+    "id": "f16",
+    "text": "dining, entertainment and leisure facilities close to 30% of her total spend",
+    "quote": "Shuler says the dining, entertainment and leisure facilities account for close to 30% of her total spend."
+   },
+   {
+    "id": "f17",
+    "text": "262 rooms, suites and residences; two-night minimum stay",
+    "quote": "The completed property will offer 262 rooms, suites and residences across 11 accommodation categories, with a two-night minimum stay."
+   },
+   {
+    "id": "f18",
+    "text": "introductory nightly rates from 250,000 naira (about 179 dollars) for a standard room to 2 million naira (about 1,432 dollars) for a Presidential Suite",
+    "quote": "Listed introductory nightly rates run from ₦250,000 (about $179) for a standard Royale Room to ₦2 million (about $1,432) for a Presidential Suite."
+   },
+   {
+    "id": "f19",
+    "text": "quote: luxury should not simply be about how expensive something is",
+    "quote": "“Luxury should not simply be about how expensive something is,” she said."
+   },
+   {
+    "id": "f20",
+    "text": "phased launch not the original plan; construction revisions and delays, financing challenges, unforeseen costs, import delays",
+    "quote": "A phased launch was not part of the original plan. Shuler said construction revisions and delays, financing challenges, unforeseen costs and import delays forced"
+   },
+   {
+    "id": "f21",
+    "text": "little sense to leave completed, revenue-generating facilities idle while waiting for the entire resort",
+    "quote": "“It made little sense to leave completed, revenue-generating facilities sitting idle while waiting for the entire resort to be finished,” she said."
+   },
+   {
+    "id": "f22",
+    "text": "seven months before rooms open: study customer preferences, refine pricing, train staff",
+    "quote": "She will use the seven months before the rooms open to study customer preferences, refine pricing, strengthen operations and train staff"
+   },
+   {
+    "id": "f23",
+    "text": "at full operation about 400 direct jobs",
+    "quote": "At full operation, NJS Royale expects to create about 400 direct jobs"
+   },
+   {
+    "id": "f24",
+    "text": "domestic travelers the foundation in early stages; Nigerian diaspora a major target around festival and holiday seasons",
+    "quote": "Shuler expects domestic travelers to form the business’s foundation in its early stages. The Nigerian diaspora is also a major target"
+   },
+   {
+    "id": "f25",
+    "text": "diaspora travel season: Nigerians living abroad return for holidays and festivals",
+    "quote": "diaspora travel season, when Nigerians living abroad return for holidays and festivals"
+   },
+   {
+    "id": "f26",
+    "text": "hopes NJS becomes a sought-after stay for those returning home or visiting for the first time",
+    "quote": "Shuler hopes NJS will become a sought-after stay for those returning home or visiting for the first time."
+   },
+   {
+    "id": "f27",
+    "text": "hopes project encourages other entrepreneurs to invest in Nigerian tourism; issues: reliable electricity, better transportation, efficient customs, security, consistent regulation",
+    "quote": "She listed reliable electricity, better transportation, efficient customs procedures, security and consistent regulation."
+   },
+   {
+    "id": "f28",
+    "text": "hopes to encourage other entrepreneurs to invest in Nigerian tourism and hospitality",
+    "quote": "She also hopes the project will encourage other entrepreneurs to invest in Nigerian tourism and hospitality"
+   },
+   {
+    "id": "f29",
+    "text": "Nigeria needs more patient capital; financing built for the long recovery cycles of hospitality projects",
+    "quote": "Nigeria “needs more patient capital,” she said, along with financing built for the long recovery cycles of hospitality projects."
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.923,
+  "effective": 0.966,
+  "tokens": 495,
+  "new_core": 8
+ },
+ "vocab": [
+  "beside",
+  "bold",
+  "coastal",
+  "utility",
+  "grid",
+  "dish",
+  "useless",
+  "suite",
+  "pay back",
+  "so far",
+  "rather than",
+  "around the world",
+  "close to",
+  "at least",
+  "rely on",
+  "kind of"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Investors",
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": "Left",
+      "nsp": 1,
+      "l": "leave",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "So",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "She",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "Paid",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "Her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "Beach",
+      "l": "beach",
+      "k": "known"
+     },
+     {
+      "w": "Resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "Herself",
+      "l": "herself",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "beach",
+      "l": "beach",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "opened",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "beside",
+      "l": "beside",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "Atlantic",
+      "n": "Atlantic",
+      "k": "name"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Lagos",
+      "nsp": 1,
+      "n": "Lagos",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Nigeria",
+      "nsp": 1,
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "called",
+      "l": "call",
+      "k": "known"
+     },
+     {
+      "w": "NJS",
+      "n": "NJS Royale Beach Resort",
+      "k": "name"
+     },
+     {
+      "w": "Royale",
+      "n": "NJS Royale Beach Resort",
+      "k": "name"
+     },
+     {
+      "w": "Beach",
+      "n": "NJS Royale Beach Resort",
+      "k": "name"
+     },
+     {
+      "w": "Resort",
+      "nsp": 1,
+      "n": "NJS Royale Beach Resort",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": "part",
+      "l": "part",
+      "k": "known"
+     },
+     {
+      "w": "opened",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": "19",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "guests",
+      "l": "guest",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "nsp": 1,
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "stay",
+      "l": "stay",
+      "k": "known"
+     },
+     {
+      "w": "overnight",
+      "l": "overnight",
+      "k": "core"
+     },
+     {
+      "w": "yet",
+      "nsp": 1,
+      "l": "yet",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "rooms",
+      "l": "room",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "open",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "until",
+      "l": "until",
+      "k": "known"
+     },
+     {
+      "w": "July",
+      "l": "july",
+      "k": "known"
+     },
+     {
+      "w": "23",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "2027",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f3"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "project",
+      "l": "project",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "bold",
+      "l": "bold",
+      "k": "core"
+     },
+     {
+      "w": "bet",
+      "l": "bet",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "34.5",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "founder",
+      "l": "founder",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "owner",
+      "nsp": 1,
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Nicole",
+      "n": "Nicole Shuler",
+      "k": "name"
+     },
+     {
+      "w": "Shuler",
+      "nsp": 1,
+      "n": "Nicole Shuler",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "paying",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "herself",
+      "nsp": 1,
+      "l": "herself",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Private",
+      "l": "private",
+      "k": "known"
+     },
+     {
+      "w": "investors",
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": "came",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "but",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "hotel",
+      "l": "hotel",
+      "k": "known"
+     },
+     {
+      "w": "takes",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "pay back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "wanted",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "sooner",
+      "nsp": 1,
+      "l": "soon",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "left",
+      "nsp": 1,
+      "l": "leave",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Shuler",
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "kept",
+      "l": "keep",
+      "k": "known"
+     },
+     {
+      "w": "building",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "businesses",
+      "nsp": 1,
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "She",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "spent",
+      "l": "spend",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "28",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "so",
+      "l": "so far",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "far",
+      "nsp": 1,
+      "l": "so far",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Financing",
+      "l": "finance",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "herself",
+      "l": "herself",
+      "k": "known"
+     },
+     {
+      "w": "began",
+      "l": "begin",
+      "k": "known"
+     },
+     {
+      "w": "as",
+      "l": "as",
+      "k": "known"
+     },
+     {
+      "w": "something",
+      "l": "something",
+      "k": "known"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "do",
+      "nsp": 1,
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "told",
+      "l": "tell",
+      "k": "known"
+     },
+     {
+      "w": "Fortune",
+      "nsp": 1,
+      "n": "Fortune",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Later",
+      "l": "later",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "became",
+      "l": "become",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "own",
+      "l": "own",
+      "k": "known"
+     },
+     {
+      "w": "choice",
+      "nsp": 1,
+      "l": "choice",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "choice",
+      "l": "choice",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "bold",
+      "l": "bold",
+      "k": "core"
+     },
+     {
+      "w": "too",
+      "nsp": 1,
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Most",
+      "l": "most",
+      "k": "known"
+     },
+     {
+      "w": "luxury",
+      "l": "luxury",
+      "k": "known"
+     },
+     {
+      "w": "hotels",
+      "l": "hotel",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Lagos",
+      "n": "Lagos",
+      "k": "name"
+     },
+     {
+      "w": "stand",
+      "l": "stand",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "busy",
+      "l": "busy",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "areas",
+      "l": "area",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "city",
+      "nsp": 1,
+      "l": "city",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shuler",
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "built",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "coastal",
+      "l": "coastal",
+      "k": "core"
+     },
+     {
+      "w": "area",
+      "l": "area",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Ibeju-Lekki",
+      "k": "name"
+     },
+     {
+      "w": "instead",
+      "nsp": 1,
+      "l": "instead",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "I",
+      "l": "i",
+      "k": "known"
+     },
+     {
+      "w": "wanted",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "create",
+      "l": "create",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "destination",
+      "l": "destination",
+      "k": "core"
+     },
+     {
+      "w": "rather",
+      "l": "rather than",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "than",
+      "l": "rather than",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "simply",
+      "l": "simply",
+      "k": "known"
+     },
+     {
+      "w": "build",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "hotel",
+      "nsp": 1,
+      "l": "hotel",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "said",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "A",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "coastal",
+      "l": "coastal",
+      "k": "core"
+     },
+     {
+      "w": "highway",
+      "l": "highway",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "being",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "built",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "nsp": 1,
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Building",
+      "l": "build",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Nigeria",
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "easy",
+      "nsp": 1,
+      "l": "easy",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Workers",
+      "nsp": 1,
+      "l": "worker",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "customs",
+      "l": "custom",
+      "k": "known"
+     },
+     {
+      "w": "costs",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shipping",
+      "l": "shipping",
+      "k": "known"
+     },
+     {
+      "w": "all",
+      "l": "all",
+      "k": "known"
+     },
+     {
+      "w": "became",
+      "l": "become",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "expensive",
+      "nsp": 1,
+      "l": "expensive",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Like",
+      "l": "like",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "builders",
+      "l": "builder",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "nsp": 1,
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Shuler",
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "own",
+      "l": "own",
+      "k": "known"
+     },
+     {
+      "w": "utilities",
+      "nsp": 1,
+      "l": "utility",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "utilities",
+      "l": "utility",
+      "k": "core"
+     },
+     {
+      "w": "include",
+      "l": "include",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "own",
+      "l": "own",
+      "k": "known"
+     },
+     {
+      "w": "power",
+      "nsp": 1,
+      "l": "power",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "separate",
+      "l": "separate",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "public",
+      "l": "public",
+      "k": "known"
+     },
+     {
+      "w": "grid",
+      "nsp": 1,
+      "l": "grid",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "clean",
+      "l": "clean",
+      "k": "known"
+     },
+     {
+      "w": "water",
+      "nsp": 1,
+      "l": "water",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "For",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "now",
+      "nsp": 1,
+      "l": "now",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "public",
+      "l": "public",
+      "k": "known"
+     },
+     {
+      "w": "can",
+      "l": "can",
+      "k": "known"
+     },
+     {
+      "w": "visit",
+      "l": "visit",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "swimming",
+      "l": "swimming",
+      "k": "known"
+     },
+     {
+      "w": "pool",
+      "nsp": 1,
+      "l": "pool",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "place",
+      "l": "place",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "relax",
+      "l": "relax",
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "roof",
+      "nsp": 1,
+      "l": "roof",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "several",
+      "l": "several",
+      "k": "known"
+     },
+     {
+      "w": "restaurants",
+      "l": "restaurant",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "bars",
+      "nsp": 1,
+      "l": "bar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "One",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "restaurant",
+      "l": "restaurant",
+      "k": "known"
+     },
+     {
+      "w": "serves",
+      "l": "serve",
+      "k": "known"
+     },
+     {
+      "w": "dishes",
+      "l": "dish",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "Nigeria",
+      "nsp": 1,
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "serves",
+      "l": "serve",
+      "k": "known"
+     },
+     {
+      "w": "dishes",
+      "l": "dish",
+      "k": "core"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "around",
+      "l": "around the world",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "around the world",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "world",
+      "nsp": 1,
+      "l": "around the world",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "venues",
+      "l": "venue",
+      "k": "core"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "open",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "every",
+      "l": "every",
+      "k": "known"
+     },
+     {
+      "w": "day",
+      "l": "day",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "11",
+      "k": "plain",
+      "fig": "f13"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "morning",
+      "l": "morning",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "midnight",
+      "nsp": 1,
+      "l": "midnight",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "small",
+      "l": "small",
+      "k": "known"
+     },
+     {
+      "w": "extras",
+      "nsp": 1,
+      "l": "extra",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "dining",
+      "l": "dining",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "entertainment",
+      "l": "entertainment",
+      "k": "known"
+     },
+     {
+      "w": "venues",
+      "l": "venue",
+      "k": "core"
+     },
+     {
+      "w": "took",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "close",
+      "l": "close to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "close to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "30",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f16"
+     },
+     {
+      "w": "%",
+      "k": "plain"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Shuler",
+      "nsp": 1,
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "'s",
+      "k": "plain"
+     },
+     {
+      "w": "total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "spending",
+      "nsp": 1,
+      "l": "spending",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Opening",
+      "l": "opening",
+      "k": "known"
+     },
+     {
+      "w": "gradually",
+      "l": "gradually",
+      "k": "core"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "plan",
+      "nsp": 1,
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Building",
+      "l": "building",
+      "k": "known"
+     },
+     {
+      "w": "delays",
+      "nsp": 1,
+      "l": "delay",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "financing",
+      "l": "finance",
+      "k": "known"
+     },
+     {
+      "w": "problems",
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "late",
+      "l": "late",
+      "k": "known"
+     },
+     {
+      "w": "deliveries",
+      "l": "delivery",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "overseas",
+      "l": "overseas",
+      "k": "core"
+     },
+     {
+      "w": "forced",
+      "l": "force",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "change",
+      "nsp": 1,
+      "l": "change",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "Shuler",
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "want",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "ready",
+      "l": "ready",
+      "k": "known"
+     },
+     {
+      "w": "restaurants",
+      "l": "restaurant",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "stand",
+      "l": "stand",
+      "k": "known"
+     },
+     {
+      "w": "useless",
+      "l": "useless",
+      "k": "core"
+     },
+     {
+      "w": "beside",
+      "l": "beside",
+      "k": "core"
+     },
+     {
+      "w": "rooms",
+      "l": "room",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "ready",
+      "nsp": 1,
+      "l": "ready",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "An",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "empty",
+      "l": "empty",
+      "k": "known"
+     },
+     {
+      "w": "venue",
+      "l": "venue",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "useless",
+      "nsp": 1,
+      "l": "useless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "open",
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": "one",
+      "l": "one",
+      "k": "known"
+     },
+     {
+      "w": "earns",
+      "l": "earn",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "nsp": 1,
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "next",
+      "l": "next",
+      "k": "known"
+     },
+     {
+      "w": "seven",
+      "l": "seven",
+      "k": "known"
+     },
+     {
+      "w": "months",
+      "nsp": 1,
+      "l": "month",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "study",
+      "l": "study",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "customers",
+      "nsp": 1,
+      "l": "customer",
+      "k": "known"
+     },
+     {
+      "w": "'",
+      "k": "plain"
+     },
+     {
+      "w": "habits",
+      "nsp": 1,
+      "l": "habit",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "test",
+      "l": "test",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "train",
+      "l": "train",
+      "k": "known"
+     },
+     {
+      "w": "her",
+      "l": "her",
+      "k": "known"
+     },
+     {
+      "w": "staff",
+      "nsp": 1,
+      "l": "staff",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "complete",
+      "l": "complete",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "have",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "262",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "rooms",
+      "nsp": 1,
+      "l": "room",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "suites",
+      "l": "suite",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "homes",
+      "nsp": 1,
+      "l": "home",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Guests",
+      "l": "guest",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "stay",
+      "l": "stay",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "least",
+      "l": "at least",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "nights",
+      "nsp": 1,
+      "l": "night",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Early",
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": "prices",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "start",
+      "l": "start",
+      "k": "known"
+     },
+     {
+      "w": "at",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "250,000",
+      "k": "plain",
+      "fig": "f18"
+     },
+     {
+      "w": "naira",
+      "n": "naira",
+      "k": "name"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "night",
+      "nsp": 1,
+      "l": "night",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "179",
+      "k": "plain",
+      "fig": "f18"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "standard",
+      "l": "standard",
+      "k": "known"
+     },
+     {
+      "w": "room",
+      "nsp": 1,
+      "l": "room",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "most",
+      "l": "most",
+      "k": "known"
+     },
+     {
+      "w": "expensive",
+      "l": "expensive",
+      "k": "known"
+     },
+     {
+      "w": "suite",
+      "l": "suite",
+      "k": "core"
+     },
+     {
+      "w": "costs",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "2",
+      "k": "plain",
+      "fig": "f18"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "naira",
+      "nsp": 1,
+      "n": "naira",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "1,432",
+      "k": "plain",
+      "fig": "f18"
+     },
+     {
+      "w": "dollars",
+      "nsp": 1,
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "At",
+      "l": "at",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "rely",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "travelers",
+      "l": "traveler",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "inside",
+      "l": "inside",
+      "k": "known"
+     },
+     {
+      "w": "Nigeria",
+      "nsp": 1,
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "People",
+      "l": "people",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "Nigeria",
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": "who",
+      "l": "who",
+      "k": "known"
+     },
+     {
+      "w": "live",
+      "l": "live",
+      "k": "known"
+     },
+     {
+      "w": "overseas",
+      "l": "overseas",
+      "k": "core"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "another",
+      "l": "another",
+      "k": "known"
+     },
+     {
+      "w": "important",
+      "l": "important",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "nsp": 1,
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "come",
+      "l": "come",
+      "k": "known"
+     },
+     {
+      "w": "home",
+      "l": "home",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "holidays",
+      "nsp": 1,
+      "l": "holiday",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "When",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "fully",
+      "l": "fully",
+      "k": "known"
+     },
+     {
+      "w": "open",
+      "nsp": 1,
+      "l": "open",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "expects",
+      "l": "expect",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "create",
+      "l": "create",
+      "k": "known"
+     },
+     {
+      "w": "about",
+      "l": "about",
+      "k": "known"
+     },
+     {
+      "w": "400",
+      "k": "plain",
+      "fig": "f23"
+     },
+     {
+      "w": "jobs",
+      "nsp": 1,
+      "l": "job",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Shuler",
+      "n": "Shuler",
+      "k": "name"
+     },
+     {
+      "w": "hopes",
+      "l": "hope",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "owners",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "will",
+      "l": "will",
+      "k": "known"
+     },
+     {
+      "w": "put",
+      "l": "put",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "into",
+      "l": "into",
+      "k": "known"
+     },
+     {
+      "w": "tourism",
+      "l": "tourism",
+      "k": "core"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "Nigeria",
+      "nsp": 1,
+      "n": "Nigeria",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "But",
+      "l": "but",
+      "k": "known"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "country",
+      "l": "country",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "fix",
+      "l": "fix",
+      "k": "known"
+     },
+     {
+      "w": "some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "problems",
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": "first",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "needs",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "power",
+      "l": "power",
+      "k": "known"
+     },
+     {
+      "w": "grid",
+      "l": "grid",
+      "k": "core"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "always",
+      "l": "always",
+      "k": "known"
+     },
+     {
+      "w": "works",
+      "nsp": 1,
+      "l": "work",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "better",
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": "transport",
+      "nsp": 1,
+      "l": "transport",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "faster",
+      "l": "fast",
+      "k": "known"
+     },
+     {
+      "w": "customs",
+      "l": "custom",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "better",
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": "security",
+      "nsp": 1,
+      "l": "security",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Tourism",
+      "l": "tourism",
+      "k": "core"
+     },
+     {
+      "w": "projects",
+      "l": "project",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "need",
+      "l": "need",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "different",
+      "l": "different",
+      "k": "known"
+     },
+     {
+      "w": "kind",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "kind of",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "financing",
+      "nsp": 1,
+      "l": "financing",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "she",
+      "l": "she",
+      "k": "known"
+     },
+     {
+      "w": "says",
+      "nsp": 1,
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Investors",
+      "l": "investor",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "be",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "patient",
+      "nsp": 1,
+      "l": "patient",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "hotels",
+      "l": "hotel",
+      "k": "known"
+     },
+     {
+      "w": "take",
+      "l": "take",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "long",
+      "l": "long",
+      "k": "known"
+     },
+     {
+      "w": "time",
+      "l": "time",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "pay",
+      "l": "pay back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "back",
+      "nsp": 1,
+      "l": "pay back",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "herself": {
+   "ipa": "hɚˈsɛlf",
+   "pos": "pron",
+   "en": "the same woman or girl; used to show she does something alone",
+   "vi": "chính cô ấy, tự cô ấy",
+   "band": 2
+  },
+  "beside": {
+   "ipa": "bɪˈsaɪd",
+   "pos": "prep",
+   "en": "next to something or someone",
+   "vi": "bên cạnh, ngay cạnh",
+   "band": 4
+  },
+  "bold": {
+   "ipa": "boʊld",
+   "pos": "adj",
+   "en": "not afraid to take a big risk",
+   "vi": "táo bạo, dám làm",
+   "band": 4
+  },
+  "private": {
+   "ipa": "ˈpraɪvət",
+   "pos": "adj",
+   "en": "owned by people or companies, not by the government",
+   "vi": "tư nhân; riêng tư",
+   "band": 1
+  },
+  "pay back": {
+   "ipa": "peɪ bæk",
+   "pos": "phr",
+   "en": "to return money that someone gave or spent",
+   "vi": "hoàn vốn; trả lại tiền",
+   "band": 1
+  },
+  "soon": {
+   "ipa": "sun",
+   "pos": "adv",
+   "en": "in a short time from now",
+   "vi": "sớm, chẳng bao lâu",
+   "band": 1
+  },
+  "something": {
+   "ipa": "ˈsʌmθɪŋ",
+   "pos": "pron",
+   "en": "a thing that is not named",
+   "vi": "một điều gì đó, một thứ gì đó",
+   "band": 1
+  },
+  "stand": {
+   "ipa": "stænd",
+   "pos": "v",
+   "en": "to be in a place; to be on your feet",
+   "vi": "nằm ở, tọa lạc; đứng",
+   "band": 1
+  },
+  "coastal": {
+   "ipa": "ˈkoʊstəl",
+   "pos": "adj",
+   "en": "on or near the land beside the sea",
+   "vi": "ven biển",
+   "band": 4
+  },
+  "highway": {
+   "ipa": "ˈhaɪˌweɪ",
+   "pos": "n",
+   "en": "a big, wide road between cities",
+   "vi": "đường cao tốc, quốc lộ",
+   "band": 3
+  },
+  "shipping": {
+   "ipa": "ˈʃɪpɪŋ",
+   "pos": "n",
+   "en": "the business of moving goods from one place to another",
+   "vi": "vận chuyển hàng hóa",
+   "band": 3
+  },
+  "builder": {
+   "ipa": "ˈbɪldɚ",
+   "pos": "n",
+   "en": "a person or company that builds houses or hotels",
+   "vi": "nhà xây dựng, chủ đầu tư xây dựng",
+   "band": 7
+  },
+  "utility": {
+   "ipa": "juˈtɪləti",
+   "pos": "n",
+   "en": "a service everyone needs, such as power or water",
+   "vi": "dịch vụ tiện ích (điện, nước)",
+   "band": 4
+  },
+  "grid": {
+   "ipa": "ɡrɪd",
+   "pos": "n",
+   "en": "the system of lines that carries power across a country",
+   "vi": "lưới điện",
+   "band": 4
+  },
+  "clean": {
+   "ipa": "klin",
+   "pos": "adj",
+   "en": "not dirty; safe to use or drink",
+   "vi": "sạch",
+   "band": 1
+  },
+  "roof": {
+   "ipa": "ruf",
+   "pos": "n",
+   "en": "the top part that covers a building",
+   "vi": "mái nhà, sân thượng",
+   "band": 3
+  },
+  "serve": {
+   "ipa": "sɝv",
+   "pos": "v",
+   "en": "to give food or drink to people",
+   "vi": "phục vụ (món ăn, đồ uống)",
+   "band": 2
+  },
+  "dish": {
+   "ipa": "dɪʃ",
+   "pos": "n",
+   "en": "food that is cooked in one way and served as part of a meal",
+   "vi": "món ăn; cái đĩa",
+   "band": 4
+  },
+  "midnight": {
+   "ipa": "ˈmɪdˌnaɪt",
+   "pos": "n",
+   "en": "12 at night, when one day ends and the next begins",
+   "vi": "nửa đêm",
+   "band": 3
+  },
+  "useless": {
+   "ipa": "ˈjusləs",
+   "pos": "adj",
+   "en": "not helping at all; having no use",
+   "vi": "vô ích, không dùng được",
+   "band": 4
+  },
+  "complete": {
+   "ipa": "kəmˈplit",
+   "pos": "adj",
+   "en": "with all its parts; not missing anything",
+   "vi": "hoàn chỉnh, đầy đủ",
+   "band": 1
+  },
+  "suite": {
+   "ipa": "swit",
+   "pos": "n",
+   "en": "a set of rooms in a hotel, bigger and more expensive than one room",
+   "vi": "phòng suite (phòng hạng sang nhiều buồng)",
+   "band": 4
+  },
+  "patient": {
+   "ipa": "ˈpeɪʃənt",
+   "pos": "adj",
+   "en": "able to wait a long time without getting angry",
+   "vi": "kiên nhẫn; (n) bệnh nhân",
+   "band": 2
+  }
+ },
+ "names": {
+  "Lagos": {
+   "vi": "thành phố lớn nhất Nigeria, nằm bên bờ Đại Tây Dương"
+  },
+  "Nigeria": {
+   "vi": "nước đông dân nhất châu Phi, ở Tây Phi"
+  },
+  "Atlantic": {
+   "vi": "Đại Tây Dương"
+  },
+  "NJS Royale Beach Resort": {
+   "vi": "khu nghỉ dưỡng biển mới ở Lagos, Nigeria"
+  },
+  "Nicole Shuler": {
+   "vi": "người sáng lập và chủ khu nghỉ dưỡng NJS Royale"
+  },
+  "Shuler": {
+   "vi": "Nicole Shuler, người sáng lập và chủ khu nghỉ dưỡng NJS Royale"
+  },
+  "Fortune": {
+   "vi": "tạp chí kinh doanh của Mỹ"
+  },
+  "naira": {
+   "vi": "đồng naira — tiền của Nigeria"
+  }
+ }
+}
