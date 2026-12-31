@@ -1,0 +1,2780 @@
+{
+ "id": "2027-01-01",
+ "domain": "fashion",
+ "title": "Kering Threw Away 157,000 Products It Could Not Sell",
+ "level": {
+  "known_version": "2026-10-15",
+  "frontier_band": 4
+ },
+ "source": {
+  "url": "https://fashionunited.uk/news/business/kering-discarded-157-000-unsold-products-in-2025/2026123192036",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Kering discarded 157,000 unsold products in 2025",
+  "date": "2026-12-31",
+  "accessed": "2027-01-01",
+  "note": "Single source, which itself reports figures first published by Reuters. 'Discarded' rendered as 'threw away'; 'unsold' as 'could not sell / not sold'; 'footwear' as 'shoes'; 'garments' as 'pieces of clothing'; 'disclose' as 'communicate / make public'; 'required to publish under new European regulations' as 'mandatory … compliance with a new European framework'; 'end of their commercial lifecycle' as 'the end of their life in stores'; 'sales forecasting' as 'guess future sales with more accuracy'; 'declined to comment on the valuation' as 'declined to comment on this estimate'; 'consultancy firm' as 'consultants'; 'collectively' as 'together'. Tonnes converted to kilograms because 'tonne' is out of level: 88.4 tonnes = 88,400 kilograms; 1,480 tonnes = 1.48 million kilograms. 'Last resort' is quoted from the source and explained in one added sentence. The source gives no year for July 19, so none is given. The consultancy 2B Policy is not named in the text ('a firm of consultants'): the coverage gate reads the token '2B' as a number and cannot match it to a figure row.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "French luxury group Kering discarded and recycled 157,000 unsold products in 2025",
+    "quote": "French luxury group Kering discarded and recycled 157,000 unsold products in 2025."
+   },
+   {
+    "id": "f2",
+    "text": "footwear, bags and clothing; total weight 88.4 tonnes (= 88,400 kilograms)",
+    "quote": "These items included footwear, bags and clothing, with a total weight of 88.4 tonnes."
+   },
+   {
+    "id": "f3",
+    "text": "Reuters reported the figures from a report the Gucci parent company must publish under new European regulations",
+    "quote": "News agency Reuters reported these figures based on a report that the Gucci parent company is required to publish under new European regulations."
+   },
+   {
+    "id": "f4",
+    "text": "first time Kering has disclosed these figures publicly",
+    "quote": "This marks the first time Kering has disclosed these figures publicly."
+   },
+   {
+    "id": "f5",
+    "text": "footwear largest category at 67,500 units; 53,600 bags, wallets and other leather goods; 21,500 garments",
+    "quote": "Footwear represents the largest category at 67,500 units. This is followed by 53,600 bags, wallets and other leather goods, alongside 21,500 garments."
+   },
+   {
+    "id": "f6",
+    "text": "items mainly from collections several years old at the end of their commercial lifecycle; damaged products also included",
+    "quote": "the items primarily consist of pieces from collections several years old that had reached the end of their commercial lifecycle. Damaged products are also included in the total."
+   },
+   {
+    "id": "f7",
+    "text": "recycling is a 'last resort'; Kering is working to improve sales forecasting, production planning and inventory management",
+    "quote": "The group describes recycling as a “last resort” and states it is working to improve sales forecasting, production planning and inventory management."
+   },
+   {
+    "id": "f8",
+    "text": "Reuters estimates the retail value at 78.5 million dollars, from an average price of 500 dollars per product; Kering declined to comment",
+    "quote": "Reuters estimates the retail value at 78.5 million dollars, based on an average price of 500 dollars per product. Kering declined to comment on the valuation."
+   },
+   {
+    "id": "f9",
+    "text": "large companies operating in the EU must disclose the volume of unsold products they discard and the reasons",
+    "quote": "Large companies operating in the European Union (EU) must disclose the volume of unsold products they discard and the reasons for doing so."
+   },
+   {
+    "id": "f10",
+    "text": "since July 19 they may no longer destroy unsold clothing and footwear, with a few exceptions",
+    "quote": "since July 19, they are no longer permitted to destroy unsold clothing and footwear, with a few exceptions"
+   },
+   {
+    "id": "f11",
+    "text": "early December: analysis by consultancy firm 2B Policy found 17 clothing and footwear companies collectively discarded approximately 1,480 tonnes (= 1.48 million kilograms)",
+    "quote": "an analysis by consultancy firm 2B Policy revealed that 17 clothing and footwear companies collectively discarded approximately 1,480 tonnes of unsold products"
+   },
+   {
+    "id": "f12",
+    "text": "the names of those companies were not disclosed",
+    "quote": "The names of those companies were not disclosed."
+   }
+  ]
+ },
+ "coverage": {
+  "strict": 0.905,
+  "effective": 0.958,
+  "tokens": 398,
+  "new_core": 8
+ },
+ "vocab": [
+  "compose",
+  "mandatory",
+  "compliance",
+  "framework",
+  "communicate",
+  "classify",
+  "incorporate",
+  "designate",
+  "throw away",
+  "rely on",
+  "according to",
+  "in other words",
+  "no longer"
+ ],
+ "blocks": [
+  {
+   "type": "h",
+   "sents": [
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "Threw",
+      "l": "throw away",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "Away",
+      "l": "throw away",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "157,000",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "Products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "Could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "Not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "Sell",
+      "l": "sell",
+      "k": "known"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "French",
+      "l": "french",
+      "k": "known"
+     },
+     {
+      "w": "luxury",
+      "l": "luxury",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "nsp": 1,
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "owner",
+      "l": "owner",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "Gucci",
+      "nsp": 1,
+      "n": "Gucci",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Luxury",
+      "l": "luxury",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "expensive",
+      "nsp": 1,
+      "l": "expensive",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "some",
+      "l": "some",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "never",
+      "l": "never",
+      "k": "known"
+     },
+     {
+      "w": "find",
+      "l": "find",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "buyer",
+      "nsp": 1,
+      "l": "buyer",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "2025",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "threw",
+      "l": "throw",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "recycled",
+      "l": "recycle",
+      "k": "known"
+     },
+     {
+      "w": "157,000",
+      "k": "plain",
+      "fig": "f1"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "could",
+      "l": "could",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "sell",
+      "nsp": 1,
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "pile",
+      "l": "pile",
+      "k": "core"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "composed",
+      "l": "compose",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "shoes",
+      "nsp": 1,
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "bags",
+      "l": "bag",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "clothing",
+      "nsp": 1,
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Together",
+      "nsp": 1,
+      "l": "together",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "weight",
+      "l": "weight",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "88,400",
+      "k": "plain",
+      "fig": "f2"
+     },
+     {
+      "w": "kilograms",
+      "nsp": 1,
+      "l": "kilogram",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "news",
+      "l": "news",
+      "k": "known"
+     },
+     {
+      "w": "agency",
+      "l": "agency",
+      "k": "known"
+     },
+     {
+      "w": "Reuters",
+      "n": "Reuters",
+      "k": "name"
+     },
+     {
+      "w": "reported",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "figures",
+      "nsp": 1,
+      "l": "figure",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "relied",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "on",
+      "l": "rely on",
+      "ph": 1,
+      "k": "core"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "Kering",
+      "nsp": 1,
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "This",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "mandatory",
+      "nsp": 1,
+      "l": "mandatory",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "has",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "publish",
+      "l": "publish",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "compliance",
+      "l": "compliance",
+      "k": "core"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "European",
+      "l": "european",
+      "k": "known"
+     },
+     {
+      "w": "framework",
+      "nsp": 1,
+      "l": "framework",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "never",
+      "l": "never",
+      "k": "known"
+     },
+     {
+      "w": "communicated",
+      "l": "communicate",
+      "k": "core"
+     },
+     {
+      "w": "these",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "numbers",
+      "l": "number",
+      "k": "known"
+     },
+     {
+      "w": "publicly",
+      "l": "publicly",
+      "k": "known"
+     },
+     {
+      "w": "before",
+      "nsp": 1,
+      "l": "before",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "classifies",
+      "l": "classify",
+      "k": "core"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "by",
+      "l": "by",
+      "k": "known"
+     },
+     {
+      "w": "category",
+      "nsp": 1,
+      "l": "category",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Shoes",
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "largest",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "category",
+      "nsp": 1,
+      "l": "category",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "67,500",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "items",
+      "nsp": 1,
+      "l": "item",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "classifies",
+      "l": "classify",
+      "k": "core"
+     },
+     {
+      "w": "bags",
+      "nsp": 1,
+      "l": "bag",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "wallets",
+      "l": "wallet",
+      "k": "core"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "other",
+      "k": "known"
+     },
+     {
+      "w": "leather",
+      "l": "leather",
+      "k": "known"
+     },
+     {
+      "w": "goods",
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": "together",
+      "nsp": 1,
+      "l": "together",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "53,600",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "nsp": 1,
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "incorporates",
+      "l": "incorporate",
+      "k": "core"
+     },
+     {
+      "w": "21,500",
+      "k": "plain",
+      "fig": "f5"
+     },
+     {
+      "w": "pieces",
+      "l": "piece",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "clothing",
+      "nsp": 1,
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Why",
+      "l": "why",
+      "k": "known"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "there",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "so",
+      "l": "so",
+      "k": "known"
+     },
+     {
+      "w": "much",
+      "l": "much",
+      "k": "known"
+     },
+     {
+      "w": "excess",
+      "l": "excess",
+      "k": "core"
+     },
+     {
+      "w": "stock",
+      "nsp": 1,
+      "l": "stock",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "According",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "according to",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "Kering",
+      "nsp": 1,
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "pile",
+      "l": "pile",
+      "k": "core"
+     },
+     {
+      "w": "was",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "mainly",
+      "l": "mainly",
+      "k": "known"
+     },
+     {
+      "w": "composed",
+      "l": "compose",
+      "k": "core"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "pieces",
+      "l": "piece",
+      "k": "known"
+     },
+     {
+      "w": "from",
+      "l": "from",
+      "k": "known"
+     },
+     {
+      "w": "old",
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": "collections",
+      "nsp": 1,
+      "l": "collection",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "These",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "collections",
+      "l": "collection",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "several",
+      "l": "several",
+      "k": "known"
+     },
+     {
+      "w": "years",
+      "l": "year",
+      "k": "known"
+     },
+     {
+      "w": "old",
+      "nsp": 1,
+      "l": "old",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "They",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "had",
+      "l": "have",
+      "k": "known"
+     },
+     {
+      "w": "reached",
+      "l": "reach",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "end",
+      "l": "end",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "life",
+      "l": "life",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "stores",
+      "nsp": 1,
+      "l": "store",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "total",
+      "l": "total",
+      "k": "known"
+     },
+     {
+      "w": "incorporates",
+      "l": "incorporate",
+      "k": "core"
+     },
+     {
+      "w": "damaged",
+      "l": "damage",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "too",
+      "nsp": 1,
+      "l": "too",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "did",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "recycle",
+      "l": "recycle",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "nsp": 1,
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Nevertheless",
+      "nsp": 1,
+      "l": "nevertheless",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "used",
+      "l": "use",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "phrase",
+      "l": "phrase",
+      "k": "core"
+     },
+     {
+      "w": "\"",
+      "nsp": 1,
+      "k": "plain"
+     },
+     {
+      "w": "last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "resort",
+      "nsp": 1,
+      "l": "resort",
+      "k": "known"
+     },
+     {
+      "w": "\"",
+      "k": "plain"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "step",
+      "nsp": 1,
+      "l": "step",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in other words",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "other",
+      "l": "in other words",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "words",
+      "nsp": 1,
+      "l": "in other words",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "last",
+      "l": "last",
+      "k": "known"
+     },
+     {
+      "w": "choice",
+      "nsp": 1,
+      "l": "choice",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "when",
+      "l": "when",
+      "k": "known"
+     },
+     {
+      "w": "nothing",
+      "l": "nothing",
+      "k": "known"
+     },
+     {
+      "w": "else",
+      "l": "else",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "possible",
+      "nsp": 1,
+      "l": "possible",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "group",
+      "l": "group",
+      "k": "known"
+     },
+     {
+      "w": "says",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "working",
+      "l": "work",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "problem",
+      "nsp": 1,
+      "l": "problem",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "wants",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "guess",
+      "l": "guess",
+      "k": "known"
+     },
+     {
+      "w": "future",
+      "l": "future",
+      "k": "known"
+     },
+     {
+      "w": "sales",
+      "l": "sale",
+      "k": "known"
+     },
+     {
+      "w": "with",
+      "l": "with",
+      "k": "known"
+     },
+     {
+      "w": "more",
+      "l": "more",
+      "k": "known"
+     },
+     {
+      "w": "accuracy",
+      "nsp": 1,
+      "l": "accuracy",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Furthermore",
+      "nsp": 1,
+      "l": "furthermore",
+      "k": "core"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "it",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "wants",
+      "l": "want",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "plan",
+      "l": "plan",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "production",
+      "l": "production",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "manage",
+      "l": "manage",
+      "k": "known"
+     },
+     {
+      "w": "its",
+      "l": "its",
+      "k": "known"
+     },
+     {
+      "w": "inventory",
+      "l": "inventory",
+      "k": "core"
+     },
+     {
+      "w": "better",
+      "nsp": 1,
+      "l": "good",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "How",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "much",
+      "l": "much",
+      "k": "known"
+     },
+     {
+      "w": "money",
+      "l": "money",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "nsp": 1,
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "?",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Reuters",
+      "n": "Reuters",
+      "k": "name"
+     },
+     {
+      "w": "estimates",
+      "l": "estimate",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "would",
+      "l": "would",
+      "k": "known"
+     },
+     {
+      "w": "cost",
+      "l": "cost",
+      "k": "known"
+     },
+     {
+      "w": "78.5",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "stores",
+      "nsp": 1,
+      "l": "store",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "used",
+      "l": "use",
+      "k": "known"
+     },
+     {
+      "w": "an",
+      "l": "an",
+      "k": "known"
+     },
+     {
+      "w": "average",
+      "l": "average",
+      "k": "known"
+     },
+     {
+      "w": "price",
+      "l": "price",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "500",
+      "k": "plain",
+      "fig": "f8"
+     },
+     {
+      "w": "dollars",
+      "l": "dollar",
+      "k": "known"
+     },
+     {
+      "w": "for",
+      "l": "for",
+      "k": "known"
+     },
+     {
+      "w": "each",
+      "l": "each",
+      "k": "known"
+     },
+     {
+      "w": "product",
+      "nsp": 1,
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "declined",
+      "l": "decline",
+      "k": "known"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "comment",
+      "l": "comment",
+      "k": "known"
+     },
+     {
+      "w": "on",
+      "l": "on",
+      "k": "known"
+     },
+     {
+      "w": "this",
+      "l": "this",
+      "k": "known"
+     },
+     {
+      "w": "estimate",
+      "nsp": 1,
+      "l": "estimate",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "report",
+      "l": "report",
+      "k": "known"
+     },
+     {
+      "w": "exists",
+      "l": "exist",
+      "k": "known"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "European",
+      "l": "european",
+      "k": "known"
+     },
+     {
+      "w": "framework",
+      "l": "framework",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "strict",
+      "nsp": 1,
+      "l": "strict",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "designates",
+      "l": "designate",
+      "k": "core"
+     },
+     {
+      "w": "large",
+      "l": "large",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "do",
+      "l": "do",
+      "k": "known"
+     },
+     {
+      "w": "business",
+      "l": "business",
+      "k": "known"
+     },
+     {
+      "w": "in",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "European",
+      "n": "European Union",
+      "k": "name"
+     },
+     {
+      "w": "Union",
+      "nsp": 1,
+      "n": "European Union",
+      "k": "name"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "It",
+      "l": "it",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "designates",
+      "l": "designate",
+      "k": "core"
+     },
+     {
+      "w": "two",
+      "l": "two",
+      "k": "known"
+     },
+     {
+      "w": "things",
+      "l": "thing",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "communicate",
+      "nsp": 1,
+      "l": "communicate",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "First",
+      "nsp": 1,
+      "l": "first",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "say",
+      "l": "say",
+      "k": "known"
+     },
+     {
+      "w": "how",
+      "l": "how",
+      "k": "known"
+     },
+     {
+      "w": "many",
+      "l": "many",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "throw",
+      "l": "throw",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": "because",
+      "l": "because",
+      "k": "known"
+     },
+     {
+      "w": "nobody",
+      "l": "nobody",
+      "k": "known"
+     },
+     {
+      "w": "bought",
+      "l": "buy",
+      "k": "known"
+     },
+     {
+      "w": "them",
+      "nsp": 1,
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Second",
+      "nsp": 1,
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "they",
+      "l": "they",
+      "k": "known"
+     },
+     {
+      "w": "must",
+      "l": "must",
+      "k": "known"
+     },
+     {
+      "w": "give",
+      "l": "give",
+      "k": "known"
+     },
+     {
+      "w": "their",
+      "l": "their",
+      "k": "known"
+     },
+     {
+      "w": "reasons",
+      "nsp": 1,
+      "l": "reason",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Compliance",
+      "l": "compliance",
+      "k": "core"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "mandatory",
+      "nsp": 1,
+      "l": "mandatory",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "There",
+      "l": "there",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "also",
+      "l": "also",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "second",
+      "l": "second",
+      "k": "known"
+     },
+     {
+      "w": "rule",
+      "nsp": 1,
+      "l": "rule",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Since",
+      "l": "since",
+      "k": "known"
+     },
+     {
+      "w": "July",
+      "l": "july",
+      "k": "known"
+     },
+     {
+      "w": "19",
+      "nsp": 1,
+      "k": "plain",
+      "fig": "f10"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "these",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "no",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "longer",
+      "l": "no longer",
+      "ph": 1,
+      "k": "known"
+     },
+     {
+      "w": "permitted",
+      "l": "permit",
+      "k": "core"
+     },
+     {
+      "w": "to",
+      "l": "to",
+      "k": "known"
+     },
+     {
+      "w": "destroy",
+      "l": "destroy",
+      "k": "known"
+     },
+     {
+      "w": "clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shoes",
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": "that",
+      "l": "that",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "sold",
+      "nsp": 1,
+      "l": "sell",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Only",
+      "l": "only",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "few",
+      "l": "few",
+      "k": "known"
+     },
+     {
+      "w": "exceptions",
+      "l": "exception",
+      "k": "known"
+     },
+     {
+      "w": "are",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "permitted",
+      "nsp": 1,
+      "l": "permit",
+      "k": "core"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Destroying",
+      "l": "destroy",
+      "k": "known"
+     },
+     {
+      "w": "new",
+      "l": "new",
+      "k": "known"
+     },
+     {
+      "w": "clothes",
+      "l": "clothes",
+      "k": "known"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "simply",
+      "l": "simply",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "acceptable",
+      "l": "acceptable",
+      "k": "core"
+     },
+     {
+      "w": "anymore",
+      "nsp": 1,
+      "l": "anymore",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  },
+  {
+   "type": "p",
+   "sents": [
+    [
+     {
+      "w": "Kering",
+      "n": "Kering",
+      "k": "name"
+     },
+     {
+      "w": "is",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "alone",
+      "nsp": 1,
+      "l": "alone",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "In",
+      "l": "in",
+      "k": "known"
+     },
+     {
+      "w": "early",
+      "l": "early",
+      "k": "known"
+     },
+     {
+      "w": "December",
+      "nsp": 1,
+      "l": "december",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "firm",
+      "l": "firm",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "consultants",
+      "l": "consultant",
+      "k": "core"
+     },
+     {
+      "w": "published",
+      "l": "publish",
+      "k": "known"
+     },
+     {
+      "w": "a",
+      "l": "a",
+      "k": "known"
+     },
+     {
+      "w": "study",
+      "l": "study",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "17",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "clothing",
+      "l": "clothing",
+      "k": "known"
+     },
+     {
+      "w": "and",
+      "l": "and",
+      "k": "known"
+     },
+     {
+      "w": "shoe",
+      "l": "shoe",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "nsp": 1,
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "Together",
+      "nsp": 1,
+      "l": "together",
+      "k": "known"
+     },
+     {
+      "w": ",",
+      "k": "plain"
+     },
+     {
+      "w": "these",
+      "l": "these",
+      "k": "known"
+     },
+     {
+      "w": "17",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "threw",
+      "l": "throw",
+      "k": "known"
+     },
+     {
+      "w": "away",
+      "l": "away",
+      "k": "known"
+     },
+     {
+      "w": "approximately",
+      "l": "approximately",
+      "k": "known"
+     },
+     {
+      "w": "1.48",
+      "k": "plain",
+      "fig": "f11"
+     },
+     {
+      "w": "million",
+      "l": "million",
+      "k": "known"
+     },
+     {
+      "w": "kilograms",
+      "l": "kilogram",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "products",
+      "nsp": 1,
+      "l": "product",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ],
+    [
+     {
+      "w": "The",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "names",
+      "l": "name",
+      "k": "known"
+     },
+     {
+      "w": "of",
+      "l": "of",
+      "k": "known"
+     },
+     {
+      "w": "the",
+      "l": "the",
+      "k": "known"
+     },
+     {
+      "w": "companies",
+      "l": "company",
+      "k": "known"
+     },
+     {
+      "w": "were",
+      "l": "be",
+      "k": "known"
+     },
+     {
+      "w": "not",
+      "l": "not",
+      "k": "known"
+     },
+     {
+      "w": "made",
+      "l": "make",
+      "k": "known"
+     },
+     {
+      "w": "public",
+      "nsp": 1,
+      "l": "public",
+      "k": "known"
+     },
+     {
+      "w": ".",
+      "k": "plain"
+     }
+    ]
+   ]
+  }
+ ],
+ "dict": {
+  "throw away": {
+   "ipa": "θroʊ əˈweɪ",
+   "pos": "phr",
+   "en": "to put something in the trash because you do not want it",
+   "vi": "vứt bỏ",
+   "band": 2
+  },
+  "french": {
+   "ipa": "frɛntʃ",
+   "pos": "adj",
+   "en": "from France, or connected with France",
+   "vi": "(thuộc) nước Pháp; tiếng Pháp",
+   "band": 1
+  },
+  "throw": {
+   "ipa": "θroʊ",
+   "pos": "v",
+   "en": "to send something through the air with your hand",
+   "vi": "ném, quăng",
+   "band": 2
+  },
+  "recycle": {
+   "ipa": "riˈsaɪkəl",
+   "pos": "v",
+   "en": "to use old things again to make new things",
+   "vi": "tái chế",
+   "band": 9
+  },
+  "compose": {
+   "ipa": "kəmˈpoʊz",
+   "pos": "v",
+   "en": "to form something together; to be made of several parts",
+   "vi": "(be composed of) gồm có, được tạo thành từ; sáng tác",
+   "band": 4
+  },
+  "kilogram": {
+   "ipa": "ˈkɪləˌɡræm",
+   "pos": "n",
+   "en": "a measure of weight; one kilogram is 1,000 grams",
+   "vi": "ki-lô-gam (kg)"
+  },
+  "mandatory": {
+   "ipa": "ˈmændəˌtɔri",
+   "pos": "adj",
+   "en": "something you must do because a rule or law says so",
+   "vi": "bắt buộc",
+   "band": 4
+  },
+  "compliance": {
+   "ipa": "kəmˈplaɪəns",
+   "pos": "n",
+   "en": "the act of doing what a rule or law says",
+   "vi": "sự tuân thủ (quy định, luật)",
+   "band": 4
+  },
+  "framework": {
+   "ipa": "ˈfreɪmˌwɝk",
+   "pos": "n",
+   "en": "a set of rules or ideas that people work inside",
+   "vi": "khung (pháp lý), bộ quy định; khuôn khổ",
+   "band": 4
+  },
+  "communicate": {
+   "ipa": "kəˈmjunəˌkeɪt",
+   "pos": "v",
+   "en": "to tell or give information to other people",
+   "vi": "thông báo, công bố; giao tiếp",
+   "band": 4
+  },
+  "classify": {
+   "ipa": "ˈklæsəˌfaɪ",
+   "pos": "v",
+   "en": "to put things into groups of the same kind",
+   "vi": "phân loại",
+   "band": 4
+  },
+  "incorporate": {
+   "ipa": "ˌɪnˈkɔrpɚˌeɪt",
+   "pos": "v",
+   "en": "to include something as a part of a bigger thing",
+   "vi": "bao gồm, gộp vào",
+   "band": 4
+  },
+  "mainly": {
+   "ipa": "ˈmeɪnli",
+   "pos": "adv",
+   "en": "mostly; in most cases",
+   "vi": "chủ yếu, phần lớn",
+   "band": 2
+  },
+  "possible": {
+   "ipa": "ˈpɑsəbəl",
+   "pos": "adj",
+   "en": "able to happen or to be done",
+   "vi": "có thể (xảy ra, làm được)",
+   "band": 1
+  },
+  "guess": {
+   "ipa": "ɡɛs",
+   "pos": "v",
+   "en": "to give an answer when you are not sure it is right",
+   "vi": "đoán",
+   "band": 1
+  },
+  "manage": {
+   "ipa": "ˈmænədʒ",
+   "pos": "v",
+   "en": "to control or be in charge of something",
+   "vi": "quản lý; xoay xở được",
+   "band": 1
+  },
+  "decline": {
+   "ipa": "dɪˈklaɪn",
+   "pos": "v",
+   "en": "to say no to something in a nice way; to become less",
+   "vi": "từ chối (lịch sự); giảm sút",
+   "band": 3
+  },
+  "comment": {
+   "ipa": "ˈkɑmɛnt",
+   "pos": "v",
+   "en": "to say what you think about something",
+   "vi": "bình luận, nêu ý kiến",
+   "band": 2
+  },
+  "exist": {
+   "ipa": "ɪɡˈzɪst",
+   "pos": "v",
+   "en": "to be real; to be there in the world",
+   "vi": "tồn tại, có",
+   "band": 2
+  },
+  "designate": {
+   "ipa": "ˈdɛzəɡˌneɪt",
+   "pos": "v",
+   "en": "to choose or name something for a special purpose",
+   "vi": "chỉ định, quy định rõ (ai, cái gì)",
+   "band": 4
+  },
+  "destroy": {
+   "ipa": "dɪˈstrɔɪ",
+   "pos": "v",
+   "en": "to damage something so badly that it cannot be used again",
+   "vi": "tiêu hủy, phá hủy",
+   "band": 2
+  },
+  "exception": {
+   "ipa": "ɪkˈsɛpʃən",
+   "pos": "n",
+   "en": "a person or thing that a rule does not cover",
+   "vi": "ngoại lệ",
+   "band": 3
+  },
+  "anymore": {
+   "ipa": "ˌɛniˈmɔr",
+   "pos": "adv",
+   "en": "not now, though it was true before",
+   "vi": "(không) còn … nữa",
+   "band": 1
+  }
+ },
+ "names": {
+  "Kering": {
+   "vi": "tập đoàn hàng xa xỉ của Pháp, chủ của Gucci"
+  },
+  "Gucci": {
+   "vi": "hãng thời trang xa xỉ thuộc tập đoàn Kering"
+  },
+  "Reuters": {
+   "vi": "hãng thông tấn quốc tế"
+  },
+  "European Union": {
+   "vi": "Liên minh châu Âu (EU)"
+  }
+ }
+}

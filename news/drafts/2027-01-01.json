@@ -1,0 +1,101 @@
+{
+ "id": "2027-01-01",
+ "domain": "fashion",
+ "title": "Kering Threw Away 157,000 Products It Could Not Sell",
+ "source": {
+  "url": "https://fashionunited.uk/news/business/kering-discarded-157-000-unsold-products-in-2025/2026123192036",
+  "outlet": "FashionUnited",
+  "author": "FashionUnited",
+  "title": "Kering discarded 157,000 unsold products in 2025",
+  "date": "2026-12-31",
+  "accessed": "2027-01-01",
+  "note": "Single source, which itself reports figures first published by Reuters. 'Discarded' rendered as 'threw away'; 'unsold' as 'could not sell / not sold'; 'footwear' as 'shoes'; 'garments' as 'pieces of clothing'; 'disclose' as 'communicate / make public'; 'required to publish under new European regulations' as 'mandatory … compliance with a new European framework'; 'end of their commercial lifecycle' as 'the end of their life in stores'; 'sales forecasting' as 'guess future sales with more accuracy'; 'declined to comment on the valuation' as 'declined to comment on this estimate'; 'consultancy firm' as 'consultants'; 'collectively' as 'together'. Tonnes converted to kilograms because 'tonne' is out of level: 88.4 tonnes = 88,400 kilograms; 1,480 tonnes = 1.48 million kilograms. 'Last resort' is quoted from the source and explained in one added sentence. The source gives no year for July 19, so none is given. The consultancy 2B Policy is not named in the text ('a firm of consultants'): the coverage gate reads the token '2B' as a number and cannot match it to a figure row.",
+  "figures": [
+   {
+    "id": "f1",
+    "text": "French luxury group Kering discarded and recycled 157,000 unsold products in 2025",
+    "quote": "French luxury group Kering discarded and recycled 157,000 unsold products in 2025."
+   },
+   {
+    "id": "f2",
+    "text": "footwear, bags and clothing; total weight 88.4 tonnes (= 88,400 kilograms)",
+    "quote": "These items included footwear, bags and clothing, with a total weight of 88.4 tonnes."
+   },
+   {
+    "id": "f3",
+    "text": "Reuters reported the figures from a report the Gucci parent company must publish under new European regulations",
+    "quote": "News agency Reuters reported these figures based on a report that the Gucci parent company is required to publish under new European regulations."
+   },
+   {
+    "id": "f4",
+    "text": "first time Kering has disclosed these figures publicly",
+    "quote": "This marks the first time Kering has disclosed these figures publicly."
+   },
+   {
+    "id": "f5",
+    "text": "footwear largest category at 67,500 units; 53,600 bags, wallets and other leather goods; 21,500 garments",
+    "quote": "Footwear represents the largest category at 67,500 units. This is followed by 53,600 bags, wallets and other leather goods, alongside 21,500 garments."
+   },
+   {
+    "id": "f6",
+    "text": "items mainly from collections several years old at the end of their commercial lifecycle; damaged products also included",
+    "quote": "the items primarily consist of pieces from collections several years old that had reached the end of their commercial lifecycle. Damaged products are also included in the total."
+   },
+   {
+    "id": "f7",
+    "text": "recycling is a 'last resort'; Kering is working to improve sales forecasting, production planning and inventory management",
+    "quote": "The group describes recycling as a “last resort” and states it is working to improve sales forecasting, production planning and inventory management."
+   },
+   {
+    "id": "f8",
+    "text": "Reuters estimates the retail value at 78.5 million dollars, from an average price of 500 dollars per product; Kering declined to comment",
+    "quote": "Reuters estimates the retail value at 78.5 million dollars, based on an average price of 500 dollars per product. Kering declined to comment on the valuation."
+   },
+   {
+    "id": "f9",
+    "text": "large companies operating in the EU must disclose the volume of unsold products they discard and the reasons",
+    "quote": "Large companies operating in the European Union (EU) must disclose the volume of unsold products they discard and the reasons for doing so."
+   },
+   {
+    "id": "f10",
+    "text": "since July 19 they may no longer destroy unsold clothing and footwear, with a few exceptions",
+    "quote": "since July 19, they are no longer permitted to destroy unsold clothing and footwear, with a few exceptions"
+   },
+   {
+    "id": "f11",
+    "text": "early December: analysis by consultancy firm 2B Policy found 17 clothing and footwear companies collectively discarded approximately 1,480 tonnes (= 1.48 million kilograms)",
+    "quote": "an analysis by consultancy firm 2B Policy revealed that 17 clothing and footwear companies collectively discarded approximately 1,480 tonnes of unsold products"
+   },
+   {
+    "id": "f12",
+    "text": "the names of those companies were not disclosed",
+    "quote": "The names of those companies were not disclosed."
+   }
+  ]
+ },
+ "paragraphs": [
+  "Kering is a French luxury group. It is the owner of Gucci. Luxury products are expensive, and some of them never find a buyer. In 2025, Kering threw away and recycled 157,000 products that it could not sell.",
+  "The pile was composed of shoes, bags and clothing. Together, the products had a weight of 88,400 kilograms. The news agency Reuters reported the figures. It relied on a report from Kering. This report is mandatory. Kering has to publish it in compliance with a new European framework. The group had never communicated these numbers publicly before.",
+  "The report classifies the products by category. Shoes were the largest category, with 67,500 items. It classifies bags, wallets and other leather goods together, and there were 53,600 of them. The total also incorporates 21,500 pieces of clothing.",
+  "Why was there so much excess stock? According to Kering, the pile was mainly composed of pieces from old collections. These collections were several years old. They had reached the end of their life in stores. The total incorporates damaged products too.",
+  "Kering did recycle products. Nevertheless, it used the phrase \"last resort\" for this step. In other words, it is the last choice, when nothing else is possible. The group says it is working on the problem. It wants to guess future sales with more accuracy. Furthermore, it wants to plan its production and manage its inventory better.",
+  "How much money is this? Reuters estimates that the products would cost 78.5 million dollars in stores. It used an average price of 500 dollars for each product. Kering declined to comment on this estimate.",
+  "The report exists because the European framework is strict. It designates large companies that do business in the European Union. It also designates two things that they must communicate. First, they must say how many products they throw away because nobody bought them. Second, they must give their reasons. Compliance is mandatory.",
+  "There is also a second rule. Since July 19, these companies are no longer permitted to destroy clothing and shoes that were not sold. Only a few exceptions are permitted. Destroying new clothes is simply not acceptable anymore.",
+  "Kering is not alone. In early December, a firm of consultants published a study of 17 clothing and shoe companies. Together, these 17 companies threw away approximately 1.48 million kilograms of products. The names of the companies were not made public."
+ ],
+ "names": {
+  "Kering": {
+   "vi": "tập đoàn hàng xa xỉ của Pháp, chủ của Gucci"
+  },
+  "Gucci": {
+   "vi": "hãng thời trang xa xỉ thuộc tập đoàn Kering"
+  },
+  "Reuters": {
+   "vi": "hãng thông tấn quốc tế"
+  },
+  "European Union": {
+   "vi": "Liên minh châu Âu (EU)"
+  }
+ }
+}
